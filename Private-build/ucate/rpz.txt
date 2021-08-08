@@ -1,10 +1,10 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 1100200 Rules
+; Rule Counter : 1100199 Rules
 ; Format : RPZ
 ; Licenses : MIT
-; Compiled Date : 2021-08-08 04:42:59.702214+00:00
+; Compiled Date : 2021-08-08 04:59:39.119879+00:00
 
 $TTL 12h
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -903359,7 +903359,6 @@ www.demiurg.site CNAME .
 www.demius.zapto.org CNAME .
 www.demizhe.com CNAME .
 www.demo.interlab.online CNAME .
-www.demo.meeting-app.events CNAME .
 www.demo.website.pl CNAME .
 www.demoad.com CNAME .
 www.demoads.com CNAME .

@@ -1,3 +1,11 @@
+# Title : Minoplhy Personal Blocklist
+# Description : My Very Personal DNS Blocklist plus crawling from the source
+# Source : Resources/Source.txt
+# Rule Counter : 1100199 Rules
+# Format : Domains
+# Licenses : MIT
+# Compiled Date : 2021-08-08 04:59:39.120559+00:00
+
 
 *.-.fr
 *.-24bpautomentes.hu
@@ -903347,7 +903355,6 @@ www.demiurg.site
 www.demius.zapto.org
 www.demizhe.com
 www.demo.interlab.online
-www.demo.meeting-app.events
 www.demo.website.pl
 www.demoad.com
 www.demoads.com
