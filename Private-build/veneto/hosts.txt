@@ -4,7 +4,7 @@
 # Rule Counter : 8852 Rules
 # Format : Hosts
 # Licenses : MIT
-# Compiled Date : 2021-08-17 11:46:05.957542+00:00
+# Compiled Date : 2021-08-17 12:18:32.083474+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
