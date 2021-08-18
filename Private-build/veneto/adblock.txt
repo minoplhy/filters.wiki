@@ -4,7 +4,7 @@
 ! Rule Counter : 8852 Rules
 ! Format : AdblockPlus
 ! Licenses : MIT
-! Compiled Date : 2021-08-18 00:37:30.894976+00:00
+! Compiled Date : 2021-08-18 05:00:07.042154+00:00
 
 ||01.auth.ams1.appnexus.net^ 
 ||01.auth.lax1.appnexus.net^ 

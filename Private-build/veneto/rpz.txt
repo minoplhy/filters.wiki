@@ -4,12 +4,12 @@
 ; Rule Counter : 8852 Rules
 ; Format : RPZ
 ; Licenses : MIT
-; Compiled Date : 2021-08-18 00:37:30.892648+00:00
-
+; Compiled Date : 2021-08-18 05:00:07.040156+00:00
+;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
  NS  localhost.
-
+;
 01.auth.ams1.appnexus.net CNAME .
 01.auth.lax1.appnexus.net CNAME .
 01.auth.nym1.appnexus.net CNAME .
