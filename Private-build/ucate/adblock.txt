@@ -1,10 +1,10 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 166808 Rules
+! Rule Counter : 166798 Rules
 ! Format : AdblockPlus
 ! Licenses : MIT
-! Compiled Date : 2021-08-18 05:43:07.390806+00:00
+! Compiled Date : 2021-08-18 05:59:12.510981+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -15824,6 +15824,7 @@
 ||agbmcom.112.2o7.net^ 
 ||agcdn.com^ 
 ||agcs-knowledge.allianz.com^ 
+||agcsupplychain.com^ 
 ||agd.p.360.cn^ 
 ||agd2.p.360.cn^ 
 ||agdeer.com^ 
@@ -27264,7 +27265,6 @@
 ||bloglag.com^ 
 ||bloglife24.com^ 
 ||blogmeetsbrand.com^ 
-||blognoticiasdeagora.com^ 
 ||blogoinfosphera.com^ 
 ||blogonews.com^ 
 ||blogouillates.xyz^ 
@@ -63615,7 +63615,6 @@
 ||hotelkrome.com^ 
 ||hotellwowlublin.lubuskie.lu^ 
 ||hotelmontblanc.com^ 
-||hotelorangesuites.com^ 
 ||hotelperacapitol.com^ 
 ||hotelpushkarlegacy.com^ 
 ||hotelroyalshelter.com^ 
@@ -69968,7 +69967,6 @@
 ||islamgiftsshop.nl^ 
 ||islamicanews.com^ 
 ||islamiccenter.nl^ 
-||islamiccentre.nl^ 
 ||islamicinterior.com^ 
 ||islamicmarketing.net^ 
 ||islamipedia.org^ 
@@ -73401,7 +73399,6 @@
 ||ktplay.com^ 
 ||ktrackdata.com^ 
 ||ktracker.kumparan.com^ 
-||ktsoft.vn^ 
 ||ktu.sv2.biz^ 
 ||ktva.112.2o7.net^ 
 ||ktxlytics.io^ 
@@ -90296,7 +90293,6 @@
 ||nobius.org^ 
 ||noblebart.de^ 
 ||noblefun.net^ 
-||noblel.cn^ 
 ||nobrain.dk^ 
 ||nobroker.moengage.com^ 
 ||nobuomo.it^ 
@@ -102904,6 +102900,7 @@
 ||promclickapp.biz^ 
 ||promdressesshop.com^ 
 ||promeblemania.pl^ 
+||promeeting.ir^ 
 ||promesa.moonfruit.com^ 
 ||prometheusintelligencetechnology.com^ 
 ||promio-mail.com^ 
@@ -108764,7 +108761,6 @@
 ||rps-p2.rockpapershotgun.com^ 
 ||rps-uk.rockpapershotgun.com^ 
 ||rps.eads.lt^ 
-||rpsexpress.com^ 
 ||rpt.anchorfree.net^ 
 ||rpt.cedexis.com^ 
 ||rpt.hpplay.cn^ 
@@ -111394,7 +111390,6 @@
 ||sci.quickbooks.com^ 
 ||sciamcom.112.2o7.net^ 
 ||sciamglobal.112.2o7.net^ 
-||sciassist.ir^ 
 ||scibids.com^ 
 ||science.jburroughs.org^ 
 ||science.news^ 
@@ -114655,7 +114650,6 @@
 ||sf-tb-sg.ibytedtos.com^ 
 ||sf-unpm-upaas.ucweb.com^ 
 ||sf.bizible.com^ 
-||sf12a.com^ 
 ||sf14g.com^ 
 ||sf19-scmcdn-va.ibytedtos.com^ 
 ||sf3-ttcdn-tos.pstatp.com^ 
@@ -115915,7 +115909,6 @@
 ||siwi.com.pl^ 
 ||sixapart.112.2o7.net^ 
 ||sixapart.adbureau.net^ 
-||sixcosmetic.com^ 
 ||sixft-apart.com^ 
 ||sixide.com^ 
 ||siximpatientway.com^ 
@@ -135262,6 +135255,7 @@
 ||ushooque.net^ 
 ||usial.anewageforoldage.com^ 
 ||usicdn.com^ 
+||usign.com.do^ 
 ||usinesmycete.info^ 
 ||usingde.com^ 
 ||usingirritatecordial.com^ 
@@ -137666,7 +137660,6 @@
 ||vulkanvegas-offers.com^ 
 ||vulkanvegas-pl.com^ 
 ||vulkanvegasbonus.helpinghandimmigration.com^ 
-||vulkanvegasbonus.theglobeitsolution.co.za^ 
 ||vulkanvegasonline.katchpurcity.com^ 
 ||vulnerabletan.com^ 
 ||vultispotus.com^ 
@@ -143876,7 +143869,6 @@
 ||www.bentyluses.com^ 
 ||www.benzkartel.duckdns.org^ 
 ||www.berich.eu^ 
-||www.berita1.bahagiaselalu.com^ 
 ||www.beritainspirasii.xyz^ 
 ||www.berlingerhaus.pl^ 
 ||www.berryen.com^ 
@@ -144052,7 +144044,6 @@
 ||www.bigbrandpromotions.com^ 
 ||www.bigbrandrewards.com^ 
 ||www.bigdater.me^ 
-||www.bigdesign.top^ 
 ||www.biggestgiftrewards.com^ 
 ||www.bighairynews.com^ 
 ||www.bighop.com^ 
@@ -144378,6 +144369,7 @@
 ||www.bringinyourparents.linkedin.com^ 
 ||www.britgehanutvo.ga^ 
 ||www.british-laryngology-journal.eu^ 
+||www.britishlawcentre.co.uk^ 
 ||www.britney.com.pl^ 
 ||www.britneyspears.website.pl^ 
 ||www.broadcaster.com^ 
@@ -144617,6 +144609,7 @@
 ||www.californiastateparks.com^ 
 ||www.calipeoplemeet.com^ 
 ||www.calistenix.pl^ 
+||www.callandget.co.in^ 
 ||www.callthecops.net^ 
 ||www.caloriemania.com^ 
 ||www.calvinkleinpolska.pl^ 
@@ -145009,7 +145002,6 @@
 ||www.classicequipment.com^ 
 ||www.classiclimb.com^ 
 ||www.classifieds1000.com^ 
-||www.classworkhelper.com^ 
 ||www.claus.drehteile-rieche.de^ 
 ||www.clck-now.com^ 
 ||www.clck.ru^ 
@@ -145247,7 +145239,6 @@
 ||www.conservativeinfidel.com^ 
 ||www.conservativeoutfitters.com^ 
 ||www.consityr600.xyz^ 
-||www.consorciojoinville.com^ 
 ||www.consquarters1.live^ 
 ||www.consquarters10.live^ 
 ||www.consquarters11.live^ 
@@ -145441,6 +145432,7 @@
 ||www.creamsoda-queen.site^ 
 ||www.creasoftware.net^ 
 ||www.create-tracking.com^ 
+||www.creative-software.biz^ 
 ||www.creativedeno.com^ 
 ||www.creativemindhacks.com^ 
 ||www.creativesolutionspa.com^ 
@@ -146731,7 +146723,6 @@
 ||www.dev.apps.co.pl^ 
 ||www.dev.cenov.fr^ 
 ||www.developer.team1global.com.au^ 
-||www.development.gloriadecor.com.pk^ 
 ||www.devenney.plus.com^ 
 ||www.devis-abri-de-piscine.fr^ 
 ||www.devon38.plus.com^ 
@@ -146983,7 +146974,6 @@
 ||www.domgoralskispa.pl^ 
 ||www.domki-kopalino.com.pl^ 
 ||www.domniespodzianek.com^ 
-||www.domo4.com^ 
 ||www.domobile.com^ 
 ||www.domodi-sklep.pl^ 
 ||www.domowe-kino.pl^ 
@@ -149280,6 +149270,7 @@
 ||www.gologfbb.tcp4.me^ 
 ||www.golovne.xyz^ 
 ||www.golp4elik.com^ 
+||www.gomaxits.com^ 
 ||www.gome.com.cn^ 
 ||www.gommoneusato.it^ 
 ||www.goo1.org^ 
@@ -149653,6 +149644,7 @@
 ||www.hentai-heroes.es^ 
 ||www.hentaidatabase.com^ 
 ||www.hentaiheroes.com^ 
+||www.heracleumpro.ru^ 
 ||www.herbalife.pl^ 
 ||www.here-adult-games1.com^ 
 ||www.here-best-dating2.com^ 
@@ -152003,6 +151995,7 @@
 ||www.lecoqsportifbuty.com^ 
 ||www.leczeniepadaczki.pl^ 
 ||www.leelakrishnamobiles.com^ 
+||www.leelaughead.com^ 
 ||www.leenlife.com.pl^ 
 ||www.leeu.pl^ 
 ||www.leffler.pl^ 
@@ -153251,7 +153244,6 @@
 ||www.mr-mondial.com^ 
 ||www.mrcblog.com^ 
 ||www.mrgugu.com^ 
-||www.mrpancake.cn^ 
 ||www.mrs-charming4.com^ 
 ||www.ms-mvp.org^ 
 ||www.ms.hotu.xyz^ 
@@ -157715,6 +157707,7 @@
 ||www.redditmedia.com^ 
 ||www.redemptionengine.com^ 
 ||www.redflagnews.com^ 
+||www.redhafashion.com^ 
 ||www.redhotchilli.co.uk^ 
 ||www.redirad.de^ 
 ||www.redirect.ero-advertising.com^ 
@@ -159591,7 +159584,6 @@
 ||www.tanja-christina.blogspot.com^ 
 ||www.tankescape.com^ 
 ||www.tankhoi.vn^ 
-||www.tantales.com^ 
 ||www.tao123.com^ 
 ||www.tapad.com^ 
 ||www.tapair.com^ 
@@ -159718,7 +159710,6 @@
 ||www.tesssla-pl.website^ 
 ||www.test--na--iq.blogspot.com^ 
 ||www.test.maciejdudek.com.pl^ 
-||www.test.resourcefulafrica.com^ 
 ||www.testaprofit-pl.website^ 
 ||www.testargames.cl^ 
 ||www.testclub.pl^ 
@@ -162074,7 +162065,6 @@
 ||www.zgkszczebrzeszyn.pl^ 
 ||www.zhainantu.com^ 
 ||www.zhaoyouxiu.com^ 
-||www.zhengtiankai.com^ 
 ||www.zhshang.top^ 
 ||www.zielonewariacje.pl^ 
 ||www.zielony-bazarek.pl^ 

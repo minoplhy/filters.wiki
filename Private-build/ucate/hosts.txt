@@ -1,10 +1,10 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 166808 Rules
+# Rule Counter : 166798 Rules
 # Format : Hosts
 # Licenses : MIT
-# Compiled Date : 2021-08-18 05:43:07.390216+00:00
+# Compiled Date : 2021-08-18 05:59:12.510487+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -15839,6 +15839,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 agbmcom.112.2o7.net
 0.0.0.0 agcdn.com
 0.0.0.0 agcs-knowledge.allianz.com
+0.0.0.0 agcsupplychain.com
 0.0.0.0 agd.p.360.cn
 0.0.0.0 agd2.p.360.cn
 0.0.0.0 agdeer.com
@@ -27279,7 +27280,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 bloglag.com
 0.0.0.0 bloglife24.com
 0.0.0.0 blogmeetsbrand.com
-0.0.0.0 blognoticiasdeagora.com
 0.0.0.0 blogoinfosphera.com
 0.0.0.0 blogonews.com
 0.0.0.0 blogouillates.xyz
@@ -63630,7 +63630,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 hotelkrome.com
 0.0.0.0 hotellwowlublin.lubuskie.lu
 0.0.0.0 hotelmontblanc.com
-0.0.0.0 hotelorangesuites.com
 0.0.0.0 hotelperacapitol.com
 0.0.0.0 hotelpushkarlegacy.com
 0.0.0.0 hotelroyalshelter.com
@@ -69983,7 +69982,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 islamgiftsshop.nl
 0.0.0.0 islamicanews.com
 0.0.0.0 islamiccenter.nl
-0.0.0.0 islamiccentre.nl
 0.0.0.0 islamicinterior.com
 0.0.0.0 islamicmarketing.net
 0.0.0.0 islamipedia.org
@@ -73416,7 +73414,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 ktplay.com
 0.0.0.0 ktrackdata.com
 0.0.0.0 ktracker.kumparan.com
-0.0.0.0 ktsoft.vn
 0.0.0.0 ktu.sv2.biz
 0.0.0.0 ktva.112.2o7.net
 0.0.0.0 ktxlytics.io
@@ -90311,7 +90308,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 nobius.org
 0.0.0.0 noblebart.de
 0.0.0.0 noblefun.net
-0.0.0.0 noblel.cn
 0.0.0.0 nobrain.dk
 0.0.0.0 nobroker.moengage.com
 0.0.0.0 nobuomo.it
@@ -102919,6 +102915,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 promclickapp.biz
 0.0.0.0 promdressesshop.com
 0.0.0.0 promeblemania.pl
+0.0.0.0 promeeting.ir
 0.0.0.0 promesa.moonfruit.com
 0.0.0.0 prometheusintelligencetechnology.com
 0.0.0.0 promio-mail.com
@@ -108779,7 +108776,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 rps-p2.rockpapershotgun.com
 0.0.0.0 rps-uk.rockpapershotgun.com
 0.0.0.0 rps.eads.lt
-0.0.0.0 rpsexpress.com
 0.0.0.0 rpt.anchorfree.net
 0.0.0.0 rpt.cedexis.com
 0.0.0.0 rpt.hpplay.cn
@@ -111409,7 +111405,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 sci.quickbooks.com
 0.0.0.0 sciamcom.112.2o7.net
 0.0.0.0 sciamglobal.112.2o7.net
-0.0.0.0 sciassist.ir
 0.0.0.0 scibids.com
 0.0.0.0 science.jburroughs.org
 0.0.0.0 science.news
@@ -114670,7 +114665,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 sf-tb-sg.ibytedtos.com
 0.0.0.0 sf-unpm-upaas.ucweb.com
 0.0.0.0 sf.bizible.com
-0.0.0.0 sf12a.com
 0.0.0.0 sf14g.com
 0.0.0.0 sf19-scmcdn-va.ibytedtos.com
 0.0.0.0 sf3-ttcdn-tos.pstatp.com
@@ -115930,7 +115924,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 siwi.com.pl
 0.0.0.0 sixapart.112.2o7.net
 0.0.0.0 sixapart.adbureau.net
-0.0.0.0 sixcosmetic.com
 0.0.0.0 sixft-apart.com
 0.0.0.0 sixide.com
 0.0.0.0 siximpatientway.com
@@ -135277,6 +135270,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 ushooque.net
 0.0.0.0 usial.anewageforoldage.com
 0.0.0.0 usicdn.com
+0.0.0.0 usign.com.do
 0.0.0.0 usinesmycete.info
 0.0.0.0 usingde.com
 0.0.0.0 usingirritatecordial.com
@@ -137681,7 +137675,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 vulkanvegas-offers.com
 0.0.0.0 vulkanvegas-pl.com
 0.0.0.0 vulkanvegasbonus.helpinghandimmigration.com
-0.0.0.0 vulkanvegasbonus.theglobeitsolution.co.za
 0.0.0.0 vulkanvegasonline.katchpurcity.com
 0.0.0.0 vulnerabletan.com
 0.0.0.0 vultispotus.com
@@ -143891,7 +143884,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.bentyluses.com
 0.0.0.0 www.benzkartel.duckdns.org
 0.0.0.0 www.berich.eu
-0.0.0.0 www.berita1.bahagiaselalu.com
 0.0.0.0 www.beritainspirasii.xyz
 0.0.0.0 www.berlingerhaus.pl
 0.0.0.0 www.berryen.com
@@ -144067,7 +144059,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.bigbrandpromotions.com
 0.0.0.0 www.bigbrandrewards.com
 0.0.0.0 www.bigdater.me
-0.0.0.0 www.bigdesign.top
 0.0.0.0 www.biggestgiftrewards.com
 0.0.0.0 www.bighairynews.com
 0.0.0.0 www.bighop.com
@@ -144393,6 +144384,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.bringinyourparents.linkedin.com
 0.0.0.0 www.britgehanutvo.ga
 0.0.0.0 www.british-laryngology-journal.eu
+0.0.0.0 www.britishlawcentre.co.uk
 0.0.0.0 www.britney.com.pl
 0.0.0.0 www.britneyspears.website.pl
 0.0.0.0 www.broadcaster.com
@@ -144632,6 +144624,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.californiastateparks.com
 0.0.0.0 www.calipeoplemeet.com
 0.0.0.0 www.calistenix.pl
+0.0.0.0 www.callandget.co.in
 0.0.0.0 www.callthecops.net
 0.0.0.0 www.caloriemania.com
 0.0.0.0 www.calvinkleinpolska.pl
@@ -145024,7 +145017,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.classicequipment.com
 0.0.0.0 www.classiclimb.com
 0.0.0.0 www.classifieds1000.com
-0.0.0.0 www.classworkhelper.com
 0.0.0.0 www.claus.drehteile-rieche.de
 0.0.0.0 www.clck-now.com
 0.0.0.0 www.clck.ru
@@ -145262,7 +145254,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.conservativeinfidel.com
 0.0.0.0 www.conservativeoutfitters.com
 0.0.0.0 www.consityr600.xyz
-0.0.0.0 www.consorciojoinville.com
 0.0.0.0 www.consquarters1.live
 0.0.0.0 www.consquarters10.live
 0.0.0.0 www.consquarters11.live
@@ -145456,6 +145447,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.creamsoda-queen.site
 0.0.0.0 www.creasoftware.net
 0.0.0.0 www.create-tracking.com
+0.0.0.0 www.creative-software.biz
 0.0.0.0 www.creativedeno.com
 0.0.0.0 www.creativemindhacks.com
 0.0.0.0 www.creativesolutionspa.com
@@ -146746,7 +146738,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.dev.apps.co.pl
 0.0.0.0 www.dev.cenov.fr
 0.0.0.0 www.developer.team1global.com.au
-0.0.0.0 www.development.gloriadecor.com.pk
 0.0.0.0 www.devenney.plus.com
 0.0.0.0 www.devis-abri-de-piscine.fr
 0.0.0.0 www.devon38.plus.com
@@ -146998,7 +146989,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.domgoralskispa.pl
 0.0.0.0 www.domki-kopalino.com.pl
 0.0.0.0 www.domniespodzianek.com
-0.0.0.0 www.domo4.com
 0.0.0.0 www.domobile.com
 0.0.0.0 www.domodi-sklep.pl
 0.0.0.0 www.domowe-kino.pl
@@ -149295,6 +149285,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.gologfbb.tcp4.me
 0.0.0.0 www.golovne.xyz
 0.0.0.0 www.golp4elik.com
+0.0.0.0 www.gomaxits.com
 0.0.0.0 www.gome.com.cn
 0.0.0.0 www.gommoneusato.it
 0.0.0.0 www.goo1.org
@@ -149668,6 +149659,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.hentai-heroes.es
 0.0.0.0 www.hentaidatabase.com
 0.0.0.0 www.hentaiheroes.com
+0.0.0.0 www.heracleumpro.ru
 0.0.0.0 www.herbalife.pl
 0.0.0.0 www.here-adult-games1.com
 0.0.0.0 www.here-best-dating2.com
@@ -152018,6 +152010,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.lecoqsportifbuty.com
 0.0.0.0 www.leczeniepadaczki.pl
 0.0.0.0 www.leelakrishnamobiles.com
+0.0.0.0 www.leelaughead.com
 0.0.0.0 www.leenlife.com.pl
 0.0.0.0 www.leeu.pl
 0.0.0.0 www.leffler.pl
@@ -153266,7 +153259,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.mr-mondial.com
 0.0.0.0 www.mrcblog.com
 0.0.0.0 www.mrgugu.com
-0.0.0.0 www.mrpancake.cn
 0.0.0.0 www.mrs-charming4.com
 0.0.0.0 www.ms-mvp.org
 0.0.0.0 www.ms.hotu.xyz
@@ -157730,6 +157722,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.redditmedia.com
 0.0.0.0 www.redemptionengine.com
 0.0.0.0 www.redflagnews.com
+0.0.0.0 www.redhafashion.com
 0.0.0.0 www.redhotchilli.co.uk
 0.0.0.0 www.redirad.de
 0.0.0.0 www.redirect.ero-advertising.com
@@ -159606,7 +159599,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.tanja-christina.blogspot.com
 0.0.0.0 www.tankescape.com
 0.0.0.0 www.tankhoi.vn
-0.0.0.0 www.tantales.com
 0.0.0.0 www.tao123.com
 0.0.0.0 www.tapad.com
 0.0.0.0 www.tapair.com
@@ -159733,7 +159725,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.tesssla-pl.website
 0.0.0.0 www.test--na--iq.blogspot.com
 0.0.0.0 www.test.maciejdudek.com.pl
-0.0.0.0 www.test.resourcefulafrica.com
 0.0.0.0 www.testaprofit-pl.website
 0.0.0.0 www.testargames.cl
 0.0.0.0 www.testclub.pl
@@ -162089,7 +162080,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.zgkszczebrzeszyn.pl
 0.0.0.0 www.zhainantu.com
 0.0.0.0 www.zhaoyouxiu.com
-0.0.0.0 www.zhengtiankai.com
 0.0.0.0 www.zhshang.top
 0.0.0.0 www.zielonewariacje.pl
 0.0.0.0 www.zielony-bazarek.pl

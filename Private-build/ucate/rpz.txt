@@ -1,10 +1,10 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 166808 Rules
+; Rule Counter : 166798 Rules
 ; Format : RPZ
 ; Licenses : MIT
-; Compiled Date : 2021-08-18 05:43:07.388802+00:00
+; Compiled Date : 2021-08-18 05:59:12.509297+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -15828,6 +15828,7 @@ agazinethede.biz CNAME .
 agbmcom.112.2o7.net CNAME .
 agcdn.com CNAME .
 agcs-knowledge.allianz.com CNAME .
+agcsupplychain.com CNAME .
 agd.p.360.cn CNAME .
 agd2.p.360.cn CNAME .
 agdeer.com CNAME .
@@ -27268,7 +27269,6 @@ blogkiemtien.club CNAME .
 bloglag.com CNAME .
 bloglife24.com CNAME .
 blogmeetsbrand.com CNAME .
-blognoticiasdeagora.com CNAME .
 blogoinfosphera.com CNAME .
 blogonews.com CNAME .
 blogouillates.xyz CNAME .
@@ -63619,7 +63619,6 @@ hotelikbej.pl CNAME .
 hotelkrome.com CNAME .
 hotellwowlublin.lubuskie.lu CNAME .
 hotelmontblanc.com CNAME .
-hotelorangesuites.com CNAME .
 hotelperacapitol.com CNAME .
 hotelpushkarlegacy.com CNAME .
 hotelroyalshelter.com CNAME .
@@ -69972,7 +69971,6 @@ isl.punchh.com CNAME .
 islamgiftsshop.nl CNAME .
 islamicanews.com CNAME .
 islamiccenter.nl CNAME .
-islamiccentre.nl CNAME .
 islamicinterior.com CNAME .
 islamicmarketing.net CNAME .
 islamipedia.org CNAME .
@@ -73405,7 +73403,6 @@ ktpay.site CNAME .
 ktplay.com CNAME .
 ktrackdata.com CNAME .
 ktracker.kumparan.com CNAME .
-ktsoft.vn CNAME .
 ktu.sv2.biz CNAME .
 ktva.112.2o7.net CNAME .
 ktxlytics.io CNAME .
@@ -90300,7 +90297,6 @@ nobhere.com CNAME .
 nobius.org CNAME .
 noblebart.de CNAME .
 noblefun.net CNAME .
-noblel.cn CNAME .
 nobrain.dk CNAME .
 nobroker.moengage.com CNAME .
 nobuomo.it CNAME .
@@ -102908,6 +102904,7 @@ promappdev.com CNAME .
 promclickapp.biz CNAME .
 promdressesshop.com CNAME .
 promeblemania.pl CNAME .
+promeeting.ir CNAME .
 promesa.moonfruit.com CNAME .
 prometheusintelligencetechnology.com CNAME .
 promio-mail.com CNAME .
@@ -108768,7 +108765,6 @@ rpptrk.com CNAME .
 rps-p2.rockpapershotgun.com CNAME .
 rps-uk.rockpapershotgun.com CNAME .
 rps.eads.lt CNAME .
-rpsexpress.com CNAME .
 rpt.anchorfree.net CNAME .
 rpt.cedexis.com CNAME .
 rpt.hpplay.cn CNAME .
@@ -111398,7 +111394,6 @@ sci.intuit.com CNAME .
 sci.quickbooks.com CNAME .
 sciamcom.112.2o7.net CNAME .
 sciamglobal.112.2o7.net CNAME .
-sciassist.ir CNAME .
 scibids.com CNAME .
 science.jburroughs.org CNAME .
 science.news CNAME .
@@ -114659,7 +114654,6 @@ sf-cmmp-sf-05.sf.ad.ssa.gov CNAME .
 sf-tb-sg.ibytedtos.com CNAME .
 sf-unpm-upaas.ucweb.com CNAME .
 sf.bizible.com CNAME .
-sf12a.com CNAME .
 sf14g.com CNAME .
 sf19-scmcdn-va.ibytedtos.com CNAME .
 sf3-ttcdn-tos.pstatp.com CNAME .
@@ -115919,7 +115913,6 @@ siwhausy.net CNAME .
 siwi.com.pl CNAME .
 sixapart.112.2o7.net CNAME .
 sixapart.adbureau.net CNAME .
-sixcosmetic.com CNAME .
 sixft-apart.com CNAME .
 sixide.com CNAME .
 siximpatientway.com CNAME .
@@ -135266,6 +135259,7 @@ ushoofop.com CNAME .
 ushooque.net CNAME .
 usial.anewageforoldage.com CNAME .
 usicdn.com CNAME .
+usign.com.do CNAME .
 usinesmycete.info CNAME .
 usingde.com CNAME .
 usingirritatecordial.com CNAME .
@@ -137670,7 +137664,6 @@ vulkanvegas-de.katchpurcity.com CNAME .
 vulkanvegas-offers.com CNAME .
 vulkanvegas-pl.com CNAME .
 vulkanvegasbonus.helpinghandimmigration.com CNAME .
-vulkanvegasbonus.theglobeitsolution.co.za CNAME .
 vulkanvegasonline.katchpurcity.com CNAME .
 vulnerabletan.com CNAME .
 vultispotus.com CNAME .
@@ -143880,7 +143873,6 @@ www.benlandscaping.co.uk CNAME .
 www.bentyluses.com CNAME .
 www.benzkartel.duckdns.org CNAME .
 www.berich.eu CNAME .
-www.berita1.bahagiaselalu.com CNAME .
 www.beritainspirasii.xyz CNAME .
 www.berlingerhaus.pl CNAME .
 www.berryen.com CNAME .
@@ -144056,7 +144048,6 @@ www.bigbangempire.com CNAME .
 www.bigbrandpromotions.com CNAME .
 www.bigbrandrewards.com CNAME .
 www.bigdater.me CNAME .
-www.bigdesign.top CNAME .
 www.biggestgiftrewards.com CNAME .
 www.bighairynews.com CNAME .
 www.bighop.com CNAME .
@@ -144382,6 +144373,7 @@ www.brikee.com CNAME .
 www.bringinyourparents.linkedin.com CNAME .
 www.britgehanutvo.ga CNAME .
 www.british-laryngology-journal.eu CNAME .
+www.britishlawcentre.co.uk CNAME .
 www.britney.com.pl CNAME .
 www.britneyspears.website.pl CNAME .
 www.broadcaster.com CNAME .
@@ -144621,6 +144613,7 @@ www.calibreelectronics.com CNAME .
 www.californiastateparks.com CNAME .
 www.calipeoplemeet.com CNAME .
 www.calistenix.pl CNAME .
+www.callandget.co.in CNAME .
 www.callthecops.net CNAME .
 www.caloriemania.com CNAME .
 www.calvinkleinpolska.pl CNAME .
@@ -145013,7 +145006,6 @@ www.classicbuilthomes.info CNAME .
 www.classicequipment.com CNAME .
 www.classiclimb.com CNAME .
 www.classifieds1000.com CNAME .
-www.classworkhelper.com CNAME .
 www.claus.drehteile-rieche.de CNAME .
 www.clck-now.com CNAME .
 www.clck.ru CNAME .
@@ -145251,7 +145243,6 @@ www.conpewitedes.ga CNAME .
 www.conservativeinfidel.com CNAME .
 www.conservativeoutfitters.com CNAME .
 www.consityr600.xyz CNAME .
-www.consorciojoinville.com CNAME .
 www.consquarters1.live CNAME .
 www.consquarters10.live CNAME .
 www.consquarters11.live CNAME .
@@ -145445,6 +145436,7 @@ www.cream-add-inches.life CNAME .
 www.creamsoda-queen.site CNAME .
 www.creasoftware.net CNAME .
 www.create-tracking.com CNAME .
+www.creative-software.biz CNAME .
 www.creativedeno.com CNAME .
 www.creativemindhacks.com CNAME .
 www.creativesolutionspa.com CNAME .
@@ -146735,7 +146727,6 @@ www.deu30xlzc2by3.cloudfront.net CNAME .
 www.dev.apps.co.pl CNAME .
 www.dev.cenov.fr CNAME .
 www.developer.team1global.com.au CNAME .
-www.development.gloriadecor.com.pk CNAME .
 www.devenney.plus.com CNAME .
 www.devis-abri-de-piscine.fr CNAME .
 www.devon38.plus.com CNAME .
@@ -146987,7 +146978,6 @@ www.domen.intertrad.xyz CNAME .
 www.domgoralskispa.pl CNAME .
 www.domki-kopalino.com.pl CNAME .
 www.domniespodzianek.com CNAME .
-www.domo4.com CNAME .
 www.domobile.com CNAME .
 www.domodi-sklep.pl CNAME .
 www.domowe-kino.pl CNAME .
@@ -149284,6 +149274,7 @@ www.goleta105.com CNAME .
 www.gologfbb.tcp4.me CNAME .
 www.golovne.xyz CNAME .
 www.golp4elik.com CNAME .
+www.gomaxits.com CNAME .
 www.gome.com.cn CNAME .
 www.gommoneusato.it CNAME .
 www.goo1.org CNAME .
@@ -149657,6 +149648,7 @@ www.henok.org CNAME .
 www.hentai-heroes.es CNAME .
 www.hentaidatabase.com CNAME .
 www.hentaiheroes.com CNAME .
+www.heracleumpro.ru CNAME .
 www.herbalife.pl CNAME .
 www.here-adult-games1.com CNAME .
 www.here-best-dating2.com CNAME .
@@ -152007,6 +151999,7 @@ www.lecimyasztymdalej.website CNAME .
 www.lecoqsportifbuty.com CNAME .
 www.leczeniepadaczki.pl CNAME .
 www.leelakrishnamobiles.com CNAME .
+www.leelaughead.com CNAME .
 www.leenlife.com.pl CNAME .
 www.leeu.pl CNAME .
 www.leffler.pl CNAME .
@@ -153255,7 +153248,6 @@ www.mpxxtrk.com CNAME .
 www.mr-mondial.com CNAME .
 www.mrcblog.com CNAME .
 www.mrgugu.com CNAME .
-www.mrpancake.cn CNAME .
 www.mrs-charming4.com CNAME .
 www.ms-mvp.org CNAME .
 www.ms.hotu.xyz CNAME .
@@ -157719,6 +157711,7 @@ www.redditinc.com CNAME .
 www.redditmedia.com CNAME .
 www.redemptionengine.com CNAME .
 www.redflagnews.com CNAME .
+www.redhafashion.com CNAME .
 www.redhotchilli.co.uk CNAME .
 www.redirad.de CNAME .
 www.redirect.ero-advertising.com CNAME .
@@ -159595,7 +159588,6 @@ www.tanietesteryperfum.pl CNAME .
 www.tanja-christina.blogspot.com CNAME .
 www.tankescape.com CNAME .
 www.tankhoi.vn CNAME .
-www.tantales.com CNAME .
 www.tao123.com CNAME .
 www.tapad.com CNAME .
 www.tapair.com CNAME .
@@ -159722,7 +159714,6 @@ www.tesler.today CNAME .
 www.tesssla-pl.website CNAME .
 www.test--na--iq.blogspot.com CNAME .
 www.test.maciejdudek.com.pl CNAME .
-www.test.resourcefulafrica.com CNAME .
 www.testaprofit-pl.website CNAME .
 www.testargames.cl CNAME .
 www.testclub.pl CNAME .
@@ -162078,7 +162069,6 @@ www.zgcslam.apnet.pl CNAME .
 www.zgkszczebrzeszyn.pl CNAME .
 www.zhainantu.com CNAME .
 www.zhaoyouxiu.com CNAME .
-www.zhengtiankai.com CNAME .
 www.zhshang.top CNAME .
 www.zielonewariacje.pl CNAME .
 www.zielony-bazarek.pl CNAME .
