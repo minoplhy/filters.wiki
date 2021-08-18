@@ -4,7 +4,7 @@
 # Rule Counter : 714634 Rules
 # Format : Domains
 # Licenses : MIT
-# Compiled Date : 2021-08-18 05:59:12.509889+00:00
+# Compiled Date : 2021-08-18 12:19:04.784540+00:00
 
 0-0-----------------------------------------------------------0.com
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -282836,6 +282836,7 @@ goasrv.com
 goassignmenthelp.com.au
 goastairliftkey.live
 goat.aicontentdojo.com
+goat.blahdns.com
 goat.codeofar.ms
 goat.cx
 goat.studiobruikbaar.nl
@@ -588086,7 +588087,6 @@ suggestedcreditcards.com
 suggestedgge.org
 suggestingsax.work
 suggestmeajob.com
-suggestqueries-clients6.youtube.com
 sugh8yami.com
 sugicijykeqoreg.info
 sugilicali.zbel50.now.sh

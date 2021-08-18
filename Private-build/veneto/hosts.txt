@@ -4,7 +4,7 @@
 # Rule Counter : 714634 Rules
 # Format : Hosts
 # Licenses : MIT
-# Compiled Date : 2021-08-18 05:59:12.510487+00:00
+# Compiled Date : 2021-08-18 12:19:04.785235+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -282851,6 +282851,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 goassignmenthelp.com.au
 0.0.0.0 goastairliftkey.live
 0.0.0.0 goat.aicontentdojo.com
+0.0.0.0 goat.blahdns.com
 0.0.0.0 goat.codeofar.ms
 0.0.0.0 goat.cx
 0.0.0.0 goat.studiobruikbaar.nl
@@ -588101,7 +588102,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 suggestedgge.org
 0.0.0.0 suggestingsax.work
 0.0.0.0 suggestmeajob.com
-0.0.0.0 suggestqueries-clients6.youtube.com
 0.0.0.0 sugh8yami.com
 0.0.0.0 sugicijykeqoreg.info
 0.0.0.0 sugilicali.zbel50.now.sh
