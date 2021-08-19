@@ -4,7 +4,7 @@
 ; Rule Counter : 714557 Rules
 ; Format : RPZ
 ; Licenses : MIT
-; Compiled Date : 2021-08-19 00:33:13.925547+00:00
+; Compiled Date : 2021-08-19 12:19:38.569068+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
