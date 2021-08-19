@@ -1,10 +1,10 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 714634 Rules
+! Rule Counter : 714557 Rules
 ! Format : AdblockPlus
 ! Licenses : MIT
-! Compiled Date : 2021-08-18 12:19:04.785809+00:00
+! Compiled Date : 2021-08-19 00:33:13.927556+00:00
 
 ||0-0-----------------------------------------------------------0.com^ 
 ||0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info^ 
@@ -9828,7 +9828,6 @@
 ||333dm.com^ 
 ||333eth.ga^ 
 ||333eth.io^ 
-||333s998.com^ 
 ||333sebas.no-ip.biz^ 
 ||334.tenstarrealtor.com^ 
 ||3340263361.qzone.qq.com^ 
@@ -23882,7 +23881,6 @@
 ||abbifferwe.desi^ 
 ||abbigliamentomoto.net^ 
 ||abbitiomer.tk^ 
-||abbjvbdopiz.abbjvbdopiz^ 
 ||abbkwutyin.us^ 
 ||abblm.com^ 
 ||abbmedikal.com^ 
@@ -27443,7 +27441,6 @@
 ||accountsalert.com^ 
 ||accountsbay.com^ 
 ||accountsbills.com^ 
-||accountsdomainsupport.ga^ 
 ||accountsecureid.serveirc.com^ 
 ||accountsecuressupport.com^ 
 ||accountsecureverify.redirectme.net^ 
@@ -42977,7 +42974,6 @@
 ||adsl-internet-basvuru-net.blogspot.com^ 
 ||adsl-internet-kampanya-net.blogspot.com^ 
 ||adsl196iam.sytes.net^ 
-||adslab.site^ 
 ||adslidango.com^ 
 ||adslim.com^ 
 ||adslingers.com^ 
@@ -49213,7 +49209,6 @@
 ||afytdwbtesjnqpk.su^ 
 ||afyukleme.22web.org^ 
 ||afyvjupqxqynafp.cn^ 
-||afyz-jf7y.net^ 
 ||afzmkpmecz.duckdns.org^ 
 ||ag-agency.pl^ 
 ||ag-church.com^ 
@@ -65861,7 +65856,6 @@
 ||an-biz.com^ 
 ||an-crimea.ru^ 
 ||an-donut.com^ 
-||an-food.net^ 
 ||an-inconvenient-truth.com^ 
 ||an-it-schizophrenia-run.live^ 
 ||an-m.ru^ 
@@ -67989,7 +67983,6 @@
 ||anewcarweb.com^ 
 ||anewceremonies.com.au^ 
 ||anewdimensions.com^ 
-||anewdistraction.com^ 
 ||anewlow.us^ 
 ||anewmanned.top^ 
 ||anewpointofview.info^ 
@@ -72061,7 +72054,6 @@
 ||api.186078.com^ 
 ||api.22lianmeng.com^ 
 ||api.24kidea.com^ 
-||api.2ip.ua^ 
 ||api.2nd-weibo.com^ 
 ||api.52youtu.com^ 
 ||api.557400.com^ 
@@ -72479,7 +72471,6 @@
 ||api.sail-personalize.com^ 
 ||api.sail-track.com^ 
 ||api.sailthru.com^ 
-||api.samp-loader.ru^ 
 ||api.saypromo.net^ 
 ||api.scorecardresearch.com^ 
 ||api.screensharp.kr^ 
@@ -81092,7 +81083,6 @@
 ||arktupala.com^ 
 ||arktyp.ca^ 
 ||arktysn.000webhostapp.com^ 
-||arku.xyz^ 
 ||arkun.net^ 
 ||arkzitfink.com^ 
 ||arlacretan.ru^ 
@@ -84448,7 +84438,6 @@
 ||asshidiqiyyah.org^ 
 ||asshost.duckdns.org^ 
 ||asshost.ydns.eu^ 
-||asshytariu.site^ 
 ||assi.st^ 
 ||assiaulthg.cam^ 
 ||assic.co.za^ 
@@ -103426,7 +103415,6 @@
 ||beneficialjay.com^ 
 ||beneficialroom.com^ 
 ||beneficials.cf^ 
-||beneficiodemedicare.com^ 
 ||beneficios.davivienda.cr^ 
 ||beneficios.davivienda.hn^ 
 ||beneficioslatam.com^ 
@@ -106934,7 +106922,6 @@
 ||bgznnfzn.pw^ 
 ||bgzyrt.monetnik.ru^ 
 ||bgzzglwrgvmfpbug-dot-millinium.ey.r.appspot.com^ 
-||bh-16.webhostbox.net^ 
 ||bh-china.cn^ 
 ||bh.7eer.net^ 
 ||bh.cmu.edu.tw^ 
@@ -113022,7 +113009,6 @@
 ||blackblack.no-ip.biz^ 
 ||blackblackice.no-ip.biz^ 
 ||blackblackicing.no-ip.biz^ 
-||blackbladeinc52.ddns.net^ 
 ||blackblinkdagger.top^ 
 ||blackblocke.com^ 
 ||blackblodd.no-ip.biz^ 
@@ -115709,7 +115695,6 @@
 ||blutvsiolanvarmiii.com^ 
 ||bluvenie.com^ 
 ||bluvnake.us^ 
-||bluzelle.money^ 
 ||bluzelle.network^ 
 ||bluzelle.site^ 
 ||blvbogxtak.duckdns.org^ 
@@ -120701,7 +120686,6 @@
 ||brasilmulticonfig.top^ 
 ||brasilprocycling.com^ 
 ||brasilrecarga.net^ 
-||brasilvioleiro.com.br^ 
 ||brasilweb3.com.br^ 
 ||brasimoveis.com.br^ 
 ||braska.zapto.org^ 
@@ -126810,7 +126794,6 @@
 ||buylinkedinfollowersreviews.com^ 
 ||buylionkingtickets.com^ 
 ||buylnk.com^ 
-||buylocalclub.info^ 
 ||buylortabonline.7h.com^ 
 ||buylowdrugs.com^ 
 ||buyma-2013.com^ 
@@ -128017,7 +128000,6 @@
 ||bywebsite.com^ 
 ||bywinners.men^ 
 ||bywtxt.site^ 
-||byx.z86.ru^ 
 ||byxkqkbw.xyz^ 
 ||byyanmaor.com^ 
 ||byygw.csb.app^ 
@@ -132639,7 +132621,6 @@
 ||capturek.cam^ 
 ||capturemedia.network^ 
 ||capturephoto.work^ 
-||captureq.com^ 
 ||capturesp.com^ 
 ||capturetheark.com^ 
 ||capturethmoment.com^ 
@@ -138747,7 +138728,6 @@
 ||centerforimmigrants.com^ 
 ||centerforpatientwellness.com^ 
 ||centerforreproductivesupport.com^ 
-||centergolosinas.com^ 
 ||centergreatergood.com^ 
 ||centerhelp-confirm.com^ 
 ||centerhelp-customize.com^ 
@@ -167156,7 +167136,6 @@
 ||corokumoznaproboowac.club^ 
 ||corolatv.duckdns.org^ 
 ||corolbugan.com^ 
-||corollabeachsetups.com^ 
 ||corollapro.com^ 
 ||coromandelhistory.co.nz^ 
 ||corona-antivirus.com^ 
@@ -174461,7 +174440,6 @@
 ||ct6b.addthis.com^ 
 ||ct6p.awaykart.com^ 
 ||ct6z.addthis.com^ 
-||ct76181.tmweb.ru^ 
 ||ct77.duckdns.org^ 
 ||ct84846.tmweb.ru^ 
 ||cta-redirect.playbuzz.com^ 
@@ -175411,7 +175389,6 @@
 ||cummers.stream^ 
 ||cummhuriyatkartiadieademiz-2020.com^ 
 ||cummingjuly4parade.com^ 
-||cummingsforum.com^ 
 ||cummonboys.com^ 
 ||cumonboy.com^ 
 ||cump.stream^ 
@@ -183850,7 +183827,6 @@
 ||davidtpl.no-ip.biz^ 
 ||davidverro.com^ 
 ||davidveyossef.com^ 
-||davidwarburg.com^ 
 ||davie-mcculloch.com^ 
 ||daviidbender.github.io^ 
 ||daviik.iad-03.braze.com^ 
@@ -191791,7 +191767,6 @@
 ||detached-diamonds.000webhostapp.com^ 
 ||detachedbates.com^ 
 ||detachedringer.com^ 
-||detacher.xyz^ 
 ||detachingbolt.pw^ 
 ||detail-apple.com^ 
 ||detail-appleid.com^ 
@@ -195352,7 +195327,6 @@
 ||digitronixworld.com^ 
 ||digitru.st^ 
 ||digitrust.intentiq.com^ 
-||digits.com^ 
 ||digitscash.top^ 
 ||digitscoins.top^ 
 ||digitsinvest.top^ 
@@ -196424,6 +196398,7 @@
 ||discopathy.us^ 
 ||discoplacenta.us^ 
 ||discorcl.link^ 
+||discord-nitro.link^ 
 ||discord-nitro.su^ 
 ||discord.kim^ 
 ||discord.linkpc.net^ 
@@ -204282,7 +204257,6 @@
 ||dpqmfuzqfi.duckdns.org^ 
 ||dpqqeeiaap.duckdns.org^ 
 ||dpqr1u7wtylrd.cloudfront.net^ 
-||dpqw-avira.bot.nu^ 
 ||dpr-pro-scan.ga^ 
 ||dprd.gresikkab.go.id^ 
 ||dprisuzavkaurlea-dot-millinium.ey.r.appspot.com^ 
@@ -213639,7 +213613,6 @@
 ||eafifa19.club^ 
 ||eafifa19.live^ 
 ||eafjh.pw^ 
-||eafovanaud.xyz^ 
 ||eafuebdbedbedggg.to^ 
 ||eafuebdbedbedggk.ws^ 
 ||eafuebdbedbedggm.top^ 
@@ -236683,7 +236656,6 @@
 ||everydayresumes.com^ 
 ||everydaysupp.tk^ 
 ||everydaysupportcenter.com^ 
-||everydaywegrind.tk^ 
 ||everydey.xyz^ 
 ||everydresses.com^ 
 ||everyevery.gq^ 
@@ -241277,7 +241249,6 @@
 ||facebook-singiin.myiphost.com^ 
 ||facebook-singin.myiphost.com^ 
 ||facebook-spaces.com^ 
-||facebook-sports.publicvm.com^ 
 ||facebook-supostt.myiphost.com^ 
 ||facebook-support-online.xyz^ 
 ||facebook-support-realestate.casrimarket.com^ 
@@ -253812,7 +253783,6 @@
 ||fine-tv.net^ 
 ||fine.azsportsent.info^ 
 ||fine.biz.st^ 
-||fine.le-pearl.com^ 
 ||fine.toothlessapp.com^ 
 ||fine2013.com^ 
 ||fineable.us^ 
@@ -253870,7 +253840,6 @@
 ||finerbook.com^ 
 ||finereplica.ru.com^ 
 ||fineries.us^ 
-||finerthings.duckdns.org^ 
 ||fines-dvla.co.uk^ 
 ||finesewingservices.com^ 
 ||finesk.com^ 
@@ -257478,7 +257447,6 @@
 ||flyfast.com.br^ 
 ||flyff-penya.virdeal.com^ 
 ||flyff1990.no-ip.org^ 
-||flyfishingdaily.com^ 
 ||flyflapper.top^ 
 ||flyflyaway.net^ 
 ||flyforenergy.com^ 
@@ -257976,7 +257944,6 @@
 ||foamidsputt.com^ 
 ||foaming-indication.000webhostapp.com^ 
 ||foaminsulationalabama.com^ 
-||foamiran.su^ 
 ||foammedic.ru.com^ 
 ||foamsantosa.com^ 
 ||foamy-glitter-punishment.glitch.me^ 
@@ -267286,7 +267253,6 @@
 ||gaietyswamp.com^ 
 ||gaieufhaefuefh.su^ 
 ||gaigo.ru^ 
-||gaigoilaocai.com^ 
 ||gaihethu.net^ 
 ||gaihotnhat18.byethost7.com^ 
 ||gaihunuo.cn^ 
@@ -271516,7 +271482,6 @@
 ||gatorleads.co.uk^ 
 ||gatorscafeti.com^ 
 ||gatorusa.com^ 
-||gatoveorjo.xyz^ 
 ||gatq.com^ 
 ||gatq.qot.guidegoods.net^ 
 ||gatsbylady.com^ 
@@ -313139,7 +313104,6 @@
 ||hotsearchbar.com^ 
 ||hotsearchbox.com^ 
 ||hotserver1.no-ip.biz^ 
-||hotsexfreevideos.club^ 
 ||hotsextoys.co^ 
 ||hotsexwhatsapp.com^ 
 ||hotsexy-dating.club^ 
@@ -335420,7 +335384,6 @@
 ||intowncontracting.com^ 
 ||intowow.com^ 
 ||intoxicater.com^ 
-||intoxickiss.com^ 
 ||intoxicpluss.com^ 
 ||intoyesterday.com^ 
 ||intpharmacy.com^ 
@@ -337491,7 +337454,6 @@
 ||iqpager.quid.eu^ 
 ||iqpazzjvscehavos-dot-millinium.ey.r.appspot.com^ 
 ||iqpixaqmri.duckdns.org^ 
-||iqpt.info^ 
 ||iqq.one^ 
 ||iqqjsnrfki.duckdns.org^ 
 ||iqqlpxdqna.duckdns.org^ 
@@ -343234,7 +343196,6 @@
 ||ittestok.live^ 
 ||ittestperfumeok.live^ 
 ||ittests-testsok.live^ 
-||itthonfiatalon.hu^ 
 ||ittifakcumhuruygulamamtr55.com^ 
 ||ittnads.advantagegroup.ie^ 
 ||ittopsuvsyes.live^ 
@@ -344319,7 +344280,6 @@
 ||iyikidogdunhalk.com^ 
 ||iyilrliegs.duckdns.org^ 
 ||iyingshi.com^ 
-||iyiqian.com^ 
 ||iyisayfa.net^ 
 ||iyisiburada.name.tr^ 
 ||iyisivardir.name.tr^ 
@@ -367816,7 +367776,6 @@
 ||kyfreepdf.site^ 
 ||kyfunahi.pro^ 
 ||kyfynz.com^ 
-||kyg-cpa.com^ 
 ||kygcxusauhyflytnoylhafjprudwbqfqlgrf-dot-cedar-code-289917.nn.r.appspot.com^ 
 ||kyghaco.org^ 
 ||kygle.com^ 
@@ -373411,7 +373370,6 @@
 ||lena-moda.shop^ 
 ||lenadorlastrancas.cl^ 
 ||lenagruessdich.net^ 
-||lenak513.tumblr.com^ 
 ||lenamasterica.ru^ 
 ||lenanzoseguros.com.br^ 
 ||lenaruss.com^ 
@@ -406177,7 +406135,6 @@
 ||mc-interiorismo.com^ 
 ||mc-meta.yandex.com^ 
 ||mc-meta.yandex.ru^ 
-||mc-node.net^ 
 ||mc-olimp.com^ 
 ||mc-premium.org^ 
 ||mc-sermis.ru^ 
@@ -434753,7 +434710,6 @@
 ||mywondertrip.com^ 
 ||mywoodarts.com^ 
 ||mywoom.com^ 
-||mywordsunspoken.com^ 
 ||mywork.us^ 
 ||mywork003.webredirect.org^ 
 ||myworkathomebiz.com^ 
@@ -445971,7 +445927,6 @@
 ||niceki.cf^ 
 ||niceki.ga^ 
 ||niceknife.000webhostapp.com^ 
-||nicekwfs.000webhostapp.com^ 
 ||nicelime.com^ 
 ||nicelister.net^ 
 ||nicelook.cn^ 
@@ -455837,7 +455792,6 @@
 ||occules-storsary.com^ 
 ||occultcreed.com^ 
 ||occultofest.com^ 
-||occulusblu.com^ 
 ||occupangno.club^ 
 ||occupantrookpurely.com^ 
 ||occupationaltherapyforkids.org^ 
@@ -476121,7 +476075,6 @@
 ||parkwaylab.com.sg^ 
 ||parkwaymotors1autosales.com^ 
 ||parkwaysso.cf^ 
-||parkwood.tech^ 
 ||parkwoodseniorhomes.com^ 
 ||parlaka.com^ 
 ||parlament-destekhibesi.com^ 
@@ -476940,7 +476893,6 @@
 ||pastdatagrid.top^ 
 ||paste.nrecom.net^ 
 ||pastebin-sucks-now.biz^ 
-||pastebin.pl^ 
 ||pastecreate.com^ 
 ||pasteel.com^ 
 ||pasteisdoporto.com.br^ 
@@ -477527,7 +477479,6 @@
 ||pawsitivedogskills.com.au^ 
 ||pawsnewmapitocdo.tk^ 
 ||pawsnponiespetsitting.com^ 
-||pawsthemomentpetphotography.com^ 
 ||pawters.com^ 
 ||pawtyparcels.com^ 
 ||pawunzactjayusyu-dot-millinium.ey.r.appspot.com^ 
@@ -495813,7 +495764,6 @@
 ||pomundayes.ga^ 
 ||pomzy.publicvm.com^ 
 ||pon-vonbohlmannsland.de^ 
-||pon.xyz^ 
 ||ponadkreatywnie.pl^ 
 ||poncecewkd.duckdns.org^ 
 ||poncecrushz.com^ 
@@ -502413,7 +502363,6 @@
 ||prodotgroup.com^ 
 ||prodottiboiron.it^ 
 ||prodownloader.com^ 
-||prodrelease0827b.com^ 
 ||prodrift.ru^ 
 ||prodrivers.ie^ 
 ||prodriy.com^ 
@@ -508160,7 +508109,6 @@
 ||puttrotgob.com^ 
 ||putty-portal.com^ 
 ||putty2.club^ 
-||puttypaw.com^ 
 ||puttyweb.ddns.net^ 
 ||putweightloss.com^ 
 ||putxnpytpd.duckdns.org^ 
@@ -510916,7 +510864,6 @@
 ||qlipe.com^ 
 ||qlisv.siemens6es7.com^ 
 ||qlita.ru^ 
-||qlitepower.com^ 
 ||qlitics.com^ 
 ||qliuxue.net^ 
 ||qliyiokha.pfynobik.maxgrowth.ru^ 
@@ -512608,7 +512555,6 @@
 ||qq360bidu.me^ 
 ||qq3803174.eicp.net^ 
 ||qq399.atcnk.com^ 
-||qq4004.com^ 
 ||qq461677041.f3322.org^ 
 ||qq4g.cn^ 
 ||qq511891965.f3322.org^ 
@@ -524071,7 +524017,6 @@
 ||renovationsincalgary.com^ 
 ||renovatomatic.us^ 
 ||renovavida.com^ 
-||renovialab.com^ 
 ||renovomt.com^ 
 ||renowala.com^ 
 ||renowned.no-ip.biz^ 
@@ -531572,7 +531517,6 @@
 ||rootkitsys.duckdns.org^ 
 ||rootletagio.stream^ 
 ||rootmedia.ws^ 
-||rootmoover.com^ 
 ||rootpanel.inthostingpro.com^ 
 ||rootpass.top^ 
 ||rootqnamebara.com^ 
@@ -533166,7 +533110,6 @@
 ||rsas.szzek.com^ 
 ||rsasolucoes.com.br^ 
 ||rsaupdatr.jumpingcrab.com^ 
-||rsautoluxe.com^ 
 ||rsawada.demdex.net^ 
 ||rsb-digital.com^ 
 ||rsb-hess.de^ 
@@ -554808,7 +554751,6 @@
 ||set2018.my1.ru^ 
 ||setaccess.webflow.io^ 
 ||setadigital.net^ 
-||setadragon.com^ 
 ||setal.com^ 
 ||setalya.com^ 
 ||setamedicamentos.com.br^ 
@@ -557811,7 +557753,6 @@
 ||shinobiwrl.work^ 
 ||shinobz.no-ip.biz^ 
 ||shinola.work^ 
-||shinolocker.com^ 
 ||shinosbeautyzone.com^ 
 ||shinseisecurities.com^ 
 ||shinwoo.com.au^ 
@@ -568235,7 +568176,6 @@
 ||smtp25.us^ 
 ||smtp2go.club^ 
 ||smtp2u.com^ 
-||smtp3.ines.ro^ 
 ||smtpandrho.sendsmtp.com^ 
 ||smtpauths.com^ 
 ||smtpb.mulialand.co.id^ 
@@ -570930,7 +570870,6 @@
 ||softwarean.com^ 
 ||softwareassetmanagementsam.com^ 
 ||softwarebabu.com^ 
-||softwarebeast.live^ 
 ||softwarebizreseller.com^ 
 ||softwarecenterz.com^ 
 ||softwarecloudstoragewaring-securemacinternalalertcode00.info^ 
@@ -581108,7 +581047,6 @@
 ||stanneshospital.net^ 
 ||stannhoboken.com^ 
 ||stanniferous-reject.000webhostapp.com^ 
-||stanntinab.xyz^ 
 ||stannum.stream^ 
 ||stansia.com^ 
 ||stansteadmanagement.com^ 
@@ -585194,7 +585132,6 @@
 ||storage.icorp.ro^ 
 ||storage.mobiniti.com^ 
 ||storage.nett00n.org^ 
-||storage.nsupdate.info^ 
 ||storage.ourmail.tk^ 
 ||storage.outbrain.com^ 
 ||storage.softure.com^ 
@@ -585707,7 +585644,6 @@
 ||strategyanalytics.com^ 
 ||strategycenter.co.ke^ 
 ||strategycode.us^ 
-||strategyonerealty.com^ 
 ||strategyroles.com^ 
 ||stratejibilimi.com^ 
 ||stratergoicour.club^ 
@@ -588268,7 +588204,6 @@
 ||sullendorothy.com^ 
 ||sullivanagency.biz^ 
 ||sullivanitpm.co.uk^ 
-||sullivanpistolpermit.com^ 
 ||sullivanprimary.co.za^ 
 ||sullivanscatering.com^ 
 ||sullivanx.sytes.net^ 
@@ -607513,7 +607448,6 @@
 ||techwaypoint.com^ 
 ||techweblink.com^ 
 ||techwebxxview.gq^ 
-||techwhose.com^ 
 ||techwin.com.pk^ 
 ||techwiper.com^ 
 ||techwirealert.com^ 
@@ -608584,7 +608518,6 @@
 ||telestream.pxf.io^ 
 ||teletalk.com^ 
 ||teletalk.net.br^ 
-||telete.in^ 
 ||teletech-int.email^ 
 ||teleteknoloji.com^ 
 ||teletext.stream^ 
@@ -612768,7 +612701,6 @@
 ||theherpagreens.cam^ 
 ||thehiddengroup.co.uk^ 
 ||thehighhope.com^ 
-||thehighstatusemporium.com^ 
 ||thehilemancollection.com^ 
 ||thehill59.org^ 
 ||thehillhomes.com^ 
@@ -622266,7 +622198,6 @@
 ||totalllyslimnaturallys.us^ 
 ||totallocadoradeveiculos.com.br^ 
 ||totallookup.com^ 
-||totally-seo.com^ 
 ||totally.org^ 
 ||totallyaboutme.com^ 
 ||totallyaboutme2.com^ 
@@ -627809,7 +627740,6 @@
 ||trenched.stream^ 
 ||trenchenious.com^ 
 ||trenchers.stream^ 
-||trenchesrelax.duckdns.org^ 
 ||trenchize.com^ 
 ||trencorused.com^ 
 ||trend-articles.com^ 
@@ -665951,7 +665881,6 @@
 ||waukeetimes.com^ 
 ||waukeshatimes.com^ 
 ||waukutyakozmetika.hu^ 
-||waunake.com^ 
 ||waunnlmckokrluy.ru^ 
 ||waupife.com^ 
 ||wausaueats.com^ 
@@ -677083,7 +677012,6 @@
 ||withawild.tk^ 
 ||withbotox.com^ 
 ||withbusinesskilo.com^ 
-||withcoachmark.com^ 
 ||withcoachmel.com^ 
 ||withcubed.com^ 
 ||withdolt.stream^ 
@@ -678219,7 +678147,6 @@
 ||womenshealth-us.pw^ 
 ||womenshealthaid.com^ 
 ||womenshealthjapan41317services.et.r.appspot.com^ 
-||womenshealthnewyork.com^ 
 ||womenshoesonline.com^ 
 ||womenshygienepro.com^ 
 ||womensjjordans.com^ 
@@ -688342,7 +688269,6 @@
 ||wzcyiddpqy.duckdns.org^ 
 ||wzd5wc.gt.govtax.com^ 
 ||wzdq.cn^ 
-||wzdrmjapu.icu^ 
 ||wzdzht7am5.com^ 
 ||wzefi.duckdns.org^ 
 ||wzexjvkgot.duckdns.org^ 
@@ -701918,7 +701844,6 @@
 ||yhbzjeobly.duckdns.org^ 
 ||yhc.com.au^ 
 ||yhcdnxaybz.duckdns.org^ 
-||yhchen.space^ 
 ||yhdhdhdejeu090.000webhostapp.com^ 
 ||yhdichan.com^ 
 ||yhdncj.biz^ 
@@ -709046,7 +708971,6 @@
 ||zelrasty.net^ 
 ||zelteleeglobalservice.com^ 
 ||zelten.fritz-berger.de^ 
-||zelveu07.top^ 
 ||zelzeesovtwuivpbtuxbemqfdyrtgwemtdek-dot-gl494903049.wl.r.appspot.com^ 
 ||zem-tulun.ru^ 
 ||zem-us-west.outbrain.com^ 
@@ -714009,7 +713933,6 @@
 ||zworld-news.com^ 
 ||zwpjpxvcbc.duckdns.org^ 
 ||zwprdvrprs.duckdns.org^ 
-||zwq.xyz^ 
 ||zwq2p5.polo.hangoutathome.com^ 
 ||zwqgns.bouwhuis.com^ 
 ||zwrj999.cn^ 
