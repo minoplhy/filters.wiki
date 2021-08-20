@@ -3,8 +3,10 @@
 # Source : Resources/Source.txt
 # Rule Counter : 713307 Rules
 # Format : Hosts
+# Type : Blocklist
+# Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-20 00:38:04.254688+00:00
+# Compiled Date : 2021-08-20 08:14:13.814577+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
