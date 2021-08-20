@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 165468 Rules
+# Rule Counter : 165475 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-20 08:14:13.814577+00:00
+# Compiled Date : 2021-08-20 08:29:28.948531+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -22604,6 +22604,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 async-px.dynamicyield.com
 0.0.0.0 async01.admantx.com
 0.0.0.0 asynt.net
+0.0.0.0 aszfaltozas-isaszeg.hu
 0.0.0.0 at-adserver.alltop.com
 0.0.0.0 at-cddc.actu-juridique.fr
 0.0.0.0 at-counter.biz
@@ -32732,6 +32733,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 cgnik.com
 0.0.0.0 cgnl.io
 0.0.0.0 cgp-cdn2.safe-iplay.com
+0.0.0.0 cgpal.cl
 0.0.0.0 cgqkhc.trendyol.com
 0.0.0.0 cguke-9h64o.ads.tremorhub.com
 0.0.0.0 cguke-unxsc.ads.tremorhub.com
@@ -36125,6 +36127,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 community.allhiphop.com
 0.0.0.0 community.joinclubhouse.com
 0.0.0.0 community.linkedin.com
+0.0.0.0 community.reimclub.com
 0.0.0.0 community.service.signalr.net
 0.0.0.0 community.thedailyshow.com
 0.0.0.0 communityadvertising.org
@@ -54023,6 +54026,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 flyhigh.website
 0.0.0.0 flyigouwu.com
 0.0.0.0 flyinads.com
+0.0.0.0 flyingbuddhadesign.com
 0.0.0.0 flyingcars.news
 0.0.0.0 flyingcroc.com
 0.0.0.0 flyingfarleybrothers.com
@@ -64112,6 +64116,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 hungergame.com
 0.0.0.0 hungerundo.com
 0.0.0.0 hungfei.com
+0.0.0.0 hunggiang.vn
 0.0.0.0 hungpol.pl
 0.0.0.0 hungrrybaby.com
 0.0.0.0 hungrygrizzly.com
@@ -70193,7 +70198,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 jawsfixture.com
 0.0.0.0 jaxxenpro.com
 0.0.0.0 jay.andycroll.com
-0.0.0.0 jay.diamondrelationscrm.us
 0.0.0.0 jay.ph
 0.0.0.0 jayde.com
 0.0.0.0 jayhintcull.com
@@ -71796,7 +71800,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 kargovideojstag.s.moatpixel.com
 0.0.0.0 karikubi.com
 0.0.0.0 karinablow.com
-0.0.0.0 karinanoeljewelry.com
 0.0.0.0 karinart.de
 0.0.0.0 karisma.evergage.com
 0.0.0.0 karlsred.site
@@ -77004,7 +77007,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 lp-pressroomvip.online
 0.0.0.0 lp-wip.pl
 0.0.0.0 lp.apac.business.samsung.com
-0.0.0.0 lp.asgavt.pt
 0.0.0.0 lp.babbel.com
 0.0.0.0 lp.cleanmymac.online
 0.0.0.0 lp.clevernetwork.pt
@@ -96213,6 +96215,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 patagonia.122.2o7.net
 0.0.0.0 patagoniaskleppolska.com
 0.0.0.0 patagoniawyprzedaz.com
+0.0.0.0 pataphysics.net.au
 0.0.0.0 pataraha.com
 0.0.0.0 patch-d.openx.net
 0.0.0.0 patch2.51lg.com
@@ -100271,7 +100274,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 pompass.net
 0.0.0.0 pompeyperspire.com
 0.0.0.0 pomposityretainerparish.com
-0.0.0.0 pomu-haha.com
 0.0.0.0 pomyslynazzycie.online
 0.0.0.0 ponakleili.ru
 0.0.0.0 ponchowafesargb.com
@@ -104131,6 +104133,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 quickandeasy.co.za
 0.0.0.0 quickapp.cn
 0.0.0.0 quickaudioconvertertab.com
+0.0.0.0 quickbooks.aeymotors.com
 0.0.0.0 quickbooks.thormobilemanagement.com
 0.0.0.0 quickbookseastafrica.com
 0.0.0.0 quickbrowser.net
@@ -126042,7 +126045,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 tei.ai
 0.0.0.0 teijs.alcampo.es
 0.0.0.0 teja8.kuikr.com
-0.0.0.0 tejanomusicawards.com
 0.0.0.0 tejia.taobao.com
 0.0.0.0 tekaners.com
 0.0.0.0 tekerstreet10.live
@@ -126538,6 +126540,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 testupdate.info
 0.0.0.0 testupgrade.yourforcontentsplaysystems.icu
 0.0.0.0 testus.info
+0.0.0.0 teteaffiche.stephanebillon.com
 0.0.0.0 teterly.site
 0.0.0.0 tetfer.com
 0.0.0.0 tethered-realms.valorbuff.com
@@ -127107,6 +127110,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 thesuperdeliciousnews.com
 0.0.0.0 thesuperficial.us.intellitxt.com
 0.0.0.0 thesurfshield.com
+0.0.0.0 theswimmingplace.com.sg
 0.0.0.0 theswimshop.co.za
 0.0.0.0 theta.sogou.com
 0.0.0.0 theta.sogoucdn.com
@@ -135227,6 +135231,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 vfhkljw5f6ss.com
 0.0.0.0 vflyer.com
 0.0.0.0 vfo.voyage-prive.co.uk
+0.0.0.0 vfocus.net
 0.0.0.0 vfsglobal.fr
 0.0.0.0 vftbnl.com
 0.0.0.0 vfthr.com
@@ -141680,6 +141685,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.adzerk.com
 0.0.0.0 www.adzerk.net
 0.0.0.0 www.adzerk.s3.amazonaws.com
+0.0.0.0 www.aearth.com
 0.0.0.0 www.aederem.site
 0.0.0.0 www.aektschen.de
 0.0.0.0 www.aeqs.com
@@ -143406,7 +143412,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.bulkclicks.com
 0.0.0.0 www.bulkgoo.net
 0.0.0.0 www.bulletads.com
-0.0.0.0 www.bultra.com.br
 0.0.0.0 www.bulux.store
 0.0.0.0 www.bumerang.cc
 0.0.0.0 www.bunclok.pl
@@ -147318,6 +147323,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.farid-nono.blogspot.com
 0.0.0.0 www.farmafit.it
 0.0.0.0 www.farnley.money-for-you-2021.ru
+0.0.0.0 www.farsabeans.com
 0.0.0.0 www.fartuchy-kuchenne.pl
 0.0.0.0 www.faryzeusz.pl
 0.0.0.0 www.fasbox.org
@@ -162389,6 +162395,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 xjp.wagbridge-lazada.alibaba-inc.com
 0.0.0.0 xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com
 0.0.0.0 xjp.wagbridge.taobao.com
+0.0.0.0 xk.996is.com
 0.0.0.0 xk1.996is.com
 0.0.0.0 xkddvf.gigantti.fi
 0.0.0.0 xketil.com

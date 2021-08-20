@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 165468 Rules
+# Rule Counter : 165475 Rules
 # Format : Domains
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-20 08:14:13.813833+00:00
+# Compiled Date : 2021-08-20 08:29:28.947712+00:00
 
 0-0.fr
 0-24bpautomentes.hu
@@ -22589,6 +22589,7 @@ async-px-eu.dynamicyield.com
 async-px.dynamicyield.com
 async01.admantx.com
 asynt.net
+aszfaltozas-isaszeg.hu
 at-adserver.alltop.com
 at-cddc.actu-juridique.fr
 at-counter.biz
@@ -32717,6 +32718,7 @@ cgmt.co.id
 cgnik.com
 cgnl.io
 cgp-cdn2.safe-iplay.com
+cgpal.cl
 cgqkhc.trendyol.com
 cguke-9h64o.ads.tremorhub.com
 cguke-unxsc.ads.tremorhub.com
@@ -36110,6 +36112,7 @@ community.adlandpro.com
 community.allhiphop.com
 community.joinclubhouse.com
 community.linkedin.com
+community.reimclub.com
 community.service.signalr.net
 community.thedailyshow.com
 communityadvertising.org
@@ -54008,6 +54011,7 @@ flygo.ru
 flyhigh.website
 flyigouwu.com
 flyinads.com
+flyingbuddhadesign.com
 flyingcars.news
 flyingcroc.com
 flyingfarleybrothers.com
@@ -64097,6 +64101,7 @@ hunger.xyz
 hungergame.com
 hungerundo.com
 hungfei.com
+hunggiang.vn
 hungpol.pl
 hungrrybaby.com
 hungrygrizzly.com
@@ -70178,7 +70183,6 @@ jawholeminable.com
 jawsfixture.com
 jaxxenpro.com
 jay.andycroll.com
-jay.diamondrelationscrm.us
 jay.ph
 jayde.com
 jayhintcull.com
@@ -71781,7 +71785,6 @@ kargodfpnew803390365855.s.moatpixel.com
 kargovideojstag.s.moatpixel.com
 karikubi.com
 karinablow.com
-karinanoeljewelry.com
 karinart.de
 karisma.evergage.com
 karlsred.site
@@ -76989,7 +76992,6 @@ lp-info.arval.it
 lp-pressroomvip.online
 lp-wip.pl
 lp.apac.business.samsung.com
-lp.asgavt.pt
 lp.babbel.com
 lp.cleanmymac.online
 lp.clevernetwork.pt
@@ -96198,6 +96200,7 @@ pata.ero-advertising.com
 patagonia.122.2o7.net
 patagoniaskleppolska.com
 patagoniawyprzedaz.com
+pataphysics.net.au
 pataraha.com
 patch-d.openx.net
 patch2.51lg.com
@@ -100256,7 +100259,6 @@ pomp-buerotechnik.de
 pompass.net
 pompeyperspire.com
 pomposityretainerparish.com
-pomu-haha.com
 pomyslynazzycie.online
 ponakleili.ru
 ponchowafesargb.com
@@ -104116,6 +104118,7 @@ quick-speedtest.com
 quickandeasy.co.za
 quickapp.cn
 quickaudioconvertertab.com
+quickbooks.aeymotors.com
 quickbooks.thormobilemanagement.com
 quickbookseastafrica.com
 quickbrowser.net
@@ -126027,7 +126030,6 @@ tehrantimes.org
 tei.ai
 teijs.alcampo.es
 teja8.kuikr.com
-tejanomusicawards.com
 tejia.taobao.com
 tekaners.com
 tekerstreet10.live
@@ -126523,6 +126525,7 @@ testtradedeskmve.s.moatpixel.com
 testupdate.info
 testupgrade.yourforcontentsplaysystems.icu
 testus.info
+teteaffiche.stephanebillon.com
 teterly.site
 tetfer.com
 tethered-realms.valorbuff.com
@@ -127092,6 +127095,7 @@ thesunonsunday.com
 thesuperdeliciousnews.com
 thesuperficial.us.intellitxt.com
 thesurfshield.com
+theswimmingplace.com.sg
 theswimshop.co.za
 theta.sogou.com
 theta.sogoucdn.com
@@ -135212,6 +135216,7 @@ vfhdg.milanm.com
 vfhkljw5f6ss.com
 vflyer.com
 vfo.voyage-prive.co.uk
+vfocus.net
 vfsglobal.fr
 vftbnl.com
 vfthr.com
@@ -141665,6 +141670,7 @@ www.adylalahb.ru
 www.adzerk.com
 www.adzerk.net
 www.adzerk.s3.amazonaws.com
+www.aearth.com
 www.aederem.site
 www.aektschen.de
 www.aeqs.com
@@ -143391,7 +143397,6 @@ www.bulgariabg.com
 www.bulkclicks.com
 www.bulkgoo.net
 www.bulletads.com
-www.bultra.com.br
 www.bulux.store
 www.bumerang.cc
 www.bunclok.pl
@@ -147303,6 +147308,7 @@ www.fargonpozyczki.pl
 www.farid-nono.blogspot.com
 www.farmafit.it
 www.farnley.money-for-you-2021.ru
+www.farsabeans.com
 www.fartuchy-kuchenne.pl
 www.faryzeusz.pl
 www.fasbox.org
@@ -162374,6 +162380,7 @@ xjp-msgacs.m.taobao.com
 xjp.wagbridge-lazada.alibaba-inc.com
 xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com
 xjp.wagbridge.taobao.com
+xk.996is.com
 xk1.996is.com
 xkddvf.gigantti.fi
 xketil.com

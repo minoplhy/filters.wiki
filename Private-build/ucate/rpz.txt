@@ -1,12 +1,12 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 165468 Rules
+; Rule Counter : 165475 Rules
 ; Format : RPZ
 ; Type : Blocklist
 ; Version : UCATE
 ; Licenses : MIT
-; Compiled Date : 2021-08-20 08:14:13.812912+00:00
+; Compiled Date : 2021-08-20 08:29:28.946767+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -45174,6 +45174,8 @@ async01.admantx.com CNAME .
 *.async01.admantx.com CNAME .
 asynt.net CNAME .
 *.asynt.net CNAME .
+aszfaltozas-isaszeg.hu CNAME .
+*.aszfaltozas-isaszeg.hu CNAME .
 at-adserver.alltop.com CNAME .
 *.at-adserver.alltop.com CNAME .
 at-cddc.actu-juridique.fr CNAME .
@@ -65430,6 +65432,8 @@ cgnl.io CNAME .
 *.cgnl.io CNAME .
 cgp-cdn2.safe-iplay.com CNAME .
 *.cgp-cdn2.safe-iplay.com CNAME .
+cgpal.cl CNAME .
+*.cgpal.cl CNAME .
 cgqkhc.trendyol.com CNAME .
 *.cgqkhc.trendyol.com CNAME .
 cguke-9h64o.ads.tremorhub.com CNAME .
@@ -72216,6 +72220,8 @@ community.joinclubhouse.com CNAME .
 *.community.joinclubhouse.com CNAME .
 community.linkedin.com CNAME .
 *.community.linkedin.com CNAME .
+community.reimclub.com CNAME .
+*.community.reimclub.com CNAME .
 community.service.signalr.net CNAME .
 *.community.service.signalr.net CNAME .
 community.thedailyshow.com CNAME .
@@ -108012,6 +108018,8 @@ flyigouwu.com CNAME .
 *.flyigouwu.com CNAME .
 flyinads.com CNAME .
 *.flyinads.com CNAME .
+flyingbuddhadesign.com CNAME .
+*.flyingbuddhadesign.com CNAME .
 flyingcars.news CNAME .
 *.flyingcars.news CNAME .
 flyingcroc.com CNAME .
@@ -128190,6 +128198,8 @@ hungerundo.com CNAME .
 *.hungerundo.com CNAME .
 hungfei.com CNAME .
 *.hungfei.com CNAME .
+hunggiang.vn CNAME .
+*.hunggiang.vn CNAME .
 hungpol.pl CNAME .
 *.hungpol.pl CNAME .
 hungrrybaby.com CNAME .
@@ -140352,8 +140362,6 @@ jaxxenpro.com CNAME .
 *.jaxxenpro.com CNAME .
 jay.andycroll.com CNAME .
 *.jay.andycroll.com CNAME .
-jay.diamondrelationscrm.us CNAME .
-*.jay.diamondrelationscrm.us CNAME .
 jay.ph CNAME .
 *.jay.ph CNAME .
 jayde.com CNAME .
@@ -143558,8 +143566,6 @@ karikubi.com CNAME .
 *.karikubi.com CNAME .
 karinablow.com CNAME .
 *.karinablow.com CNAME .
-karinanoeljewelry.com CNAME .
-*.karinanoeljewelry.com CNAME .
 karinart.de CNAME .
 *.karinart.de CNAME .
 karisma.evergage.com CNAME .
@@ -153974,8 +153980,6 @@ lp-wip.pl CNAME .
 *.lp-wip.pl CNAME .
 lp.apac.business.samsung.com CNAME .
 *.lp.apac.business.samsung.com CNAME .
-lp.asgavt.pt CNAME .
-*.lp.asgavt.pt CNAME .
 lp.babbel.com CNAME .
 *.lp.babbel.com CNAME .
 lp.cleanmymac.online CNAME .
@@ -192392,6 +192396,8 @@ patagoniaskleppolska.com CNAME .
 *.patagoniaskleppolska.com CNAME .
 patagoniawyprzedaz.com CNAME .
 *.patagoniawyprzedaz.com CNAME .
+pataphysics.net.au CNAME .
+*.pataphysics.net.au CNAME .
 pataraha.com CNAME .
 *.pataraha.com CNAME .
 patch-d.openx.net CNAME .
@@ -200508,8 +200514,6 @@ pompeyperspire.com CNAME .
 *.pompeyperspire.com CNAME .
 pomposityretainerparish.com CNAME .
 *.pomposityretainerparish.com CNAME .
-pomu-haha.com CNAME .
-*.pomu-haha.com CNAME .
 pomyslynazzycie.online CNAME .
 *.pomyslynazzycie.online CNAME .
 ponakleili.ru CNAME .
@@ -208228,6 +208232,8 @@ quickapp.cn CNAME .
 *.quickapp.cn CNAME .
 quickaudioconvertertab.com CNAME .
 *.quickaudioconvertertab.com CNAME .
+quickbooks.aeymotors.com CNAME .
+*.quickbooks.aeymotors.com CNAME .
 quickbooks.thormobilemanagement.com CNAME .
 *.quickbooks.thormobilemanagement.com CNAME .
 quickbookseastafrica.com CNAME .
@@ -252050,8 +252056,6 @@ teijs.alcampo.es CNAME .
 *.teijs.alcampo.es CNAME .
 teja8.kuikr.com CNAME .
 *.teja8.kuikr.com CNAME .
-tejanomusicawards.com CNAME .
-*.tejanomusicawards.com CNAME .
 tejia.taobao.com CNAME .
 *.tejia.taobao.com CNAME .
 tekaners.com CNAME .
@@ -253042,6 +253046,8 @@ testupgrade.yourforcontentsplaysystems.icu CNAME .
 *.testupgrade.yourforcontentsplaysystems.icu CNAME .
 testus.info CNAME .
 *.testus.info CNAME .
+teteaffiche.stephanebillon.com CNAME .
+*.teteaffiche.stephanebillon.com CNAME .
 teterly.site CNAME .
 *.teterly.site CNAME .
 tetfer.com CNAME .
@@ -254180,6 +254186,8 @@ thesuperficial.us.intellitxt.com CNAME .
 *.thesuperficial.us.intellitxt.com CNAME .
 thesurfshield.com CNAME .
 *.thesurfshield.com CNAME .
+theswimmingplace.com.sg CNAME .
+*.theswimmingplace.com.sg CNAME .
 theswimshop.co.za CNAME .
 *.theswimshop.co.za CNAME .
 theta.sogou.com CNAME .
@@ -270420,6 +270428,8 @@ vflyer.com CNAME .
 *.vflyer.com CNAME .
 vfo.voyage-prive.co.uk CNAME .
 *.vfo.voyage-prive.co.uk CNAME .
+vfocus.net CNAME .
+*.vfocus.net CNAME .
 vfsglobal.fr CNAME .
 *.vfsglobal.fr CNAME .
 vftbnl.com CNAME .
@@ -283326,6 +283336,8 @@ www.adzerk.net CNAME .
 *.www.adzerk.net CNAME .
 www.adzerk.s3.amazonaws.com CNAME .
 *.www.adzerk.s3.amazonaws.com CNAME .
+www.aearth.com CNAME .
+*.www.aearth.com CNAME .
 www.aederem.site CNAME .
 *.www.aederem.site CNAME .
 www.aektschen.de CNAME .
@@ -286778,8 +286790,6 @@ www.bulkgoo.net CNAME .
 *.www.bulkgoo.net CNAME .
 www.bulletads.com CNAME .
 *.www.bulletads.com CNAME .
-www.bultra.com.br CNAME .
-*.www.bultra.com.br CNAME .
 www.bulux.store CNAME .
 *.www.bulux.store CNAME .
 www.bumerang.cc CNAME .
@@ -294602,6 +294612,8 @@ www.farmafit.it CNAME .
 *.www.farmafit.it CNAME .
 www.farnley.money-for-you-2021.ru CNAME .
 *.www.farnley.money-for-you-2021.ru CNAME .
+www.farsabeans.com CNAME .
+*.www.farsabeans.com CNAME .
 www.fartuchy-kuchenne.pl CNAME .
 *.www.fartuchy-kuchenne.pl CNAME .
 www.faryzeusz.pl CNAME .
@@ -324744,6 +324756,8 @@ xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com CNAME .
 *.xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com CNAME .
 xjp.wagbridge.taobao.com CNAME .
 *.xjp.wagbridge.taobao.com CNAME .
+xk.996is.com CNAME .
+*.xk.996is.com CNAME .
 xk1.996is.com CNAME .
 *.xk1.996is.com CNAME .
 xkddvf.gigantti.fi CNAME .
