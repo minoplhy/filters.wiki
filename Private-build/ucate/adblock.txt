@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 165475 Rules
+! Rule Counter : 165493 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-20 08:29:28.949360+00:00
+! Compiled Date : 2021-08-20 12:19:45.647723+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -5403,7 +5403,6 @@
 ||abbeyxxx.com^ 
 ||abbi.io^ 
 ||abblm.com^ 
-||abbmedikal.com^ 
 ||abbot-news3.club^ 
 ||abbp1.pw^ 
 ||abbysfabricsandaccessories.com^ 
@@ -5776,6 +5775,7 @@
 ||abuseewarlock.com^ 
 ||abvghl.udn.com^ 
 ||abyss-news3.club^ 
+||abyssos.eu^ 
 ||abz.com^ 
 ||ac-3.mix.tokyo^ 
 ||ac-feedback.com^ 
@@ -17349,6 +17349,7 @@
 ||amazonairplanecomponents.com^ 
 ||amazonaviationcomponents.com^ 
 ||amazonbusiness.ca^ 
+||amazoncaeers.com^ 
 ||amazonco.uk^ 
 ||amazoncojpurebvhjd.ml^ 
 ||amazoncustomerservice.d2.sc.omtrdc.net^ 
@@ -23118,7 +23119,6 @@
 ||autocomplete.demandbase.com^ 
 ||autocompletepro.com^ 
 ||autocompletify.com^ 
-||autoconfig.umail.uz^ 
 ||autocontext.begun.ru^ 
 ||autocounter.marketgid.com^ 
 ||autocoverquotes.net^ 
@@ -27293,6 +27293,7 @@
 ||blockchainbackedcollebtibles.com^ 
 ||blockchainbinnance.online^ 
 ||blockchaincagi.com^ 
+||blockchaincare.info^ 
 ||blockchaindevel.com^ 
 ||blockchaindeveloperprogram.com^ 
 ||blockchaindevelopmentor.com^ 
@@ -28586,6 +28587,7 @@
 ||british-banners.com^ 
 ||british-laryngology-journal.eu^ 
 ||britishattemptingtrend.com^ 
+||britishlawcentre.co.uk^ 
 ||britishskybroadcasti.tt.omtrdc.net^ 
 ||britney.com.pl^ 
 ||britneyspears.1stOK.com^ 
@@ -33799,6 +33801,7 @@
 ||classicalservicewaistcoat.com^ 
 ||classicalwide.com^ 
 ||classicbf.com^ 
+||classicbuilthomes.info^ 
 ||classicjack.com^ 
 ||classiclimb.com^ 
 ||classicseventsheadphones.com^ 
@@ -38040,6 +38043,7 @@
 ||cpcbroker.com^ 
 ||cpcclick.novanet.vn^ 
 ||cpcmart.com^ 
+||cpcontacts.google-results-head-gasket-repair.com^ 
 ||cpd.admicro.vn^ 
 ||cpd.adsplay.xyz^ 
 ||cpd8.net^ 
@@ -43208,6 +43212,7 @@
 ||dengi-darom.net^ 
 ||dengi-metod.com^ 
 ||dengi-v-kredit.in.ua^ 
+||dengseen.com^ 
 ||denguru.us.intellitxt.com^ 
 ||deniceinm.biz^ 
 ||deninno70.online^ 
@@ -43603,7 +43608,6 @@
 ||dexpredict.com^ 
 ||dextersolutions.actonservice.com^ 
 ||dexum.org^ 
-||dezcom.com^ 
 ||dezf3o8j9jdt6.cloudfront.net^ 
 ||dezisparum.com^ 
 ||df-srv.de^ 
@@ -44675,6 +44679,7 @@
 ||dlvr.t-online.de^ 
 ||dlwarez.in^ 
 ||dlxbrg0zlr5eu.cloudfront.net^ 
+||dlxgm.cn^ 
 ||dlxrlc2ni2.com^ 
 ||dly2224qfzjce.cloudfront.net^ 
 ||dlzm790g.com^ 
@@ -45823,7 +45828,6 @@
 ||drawnperink.com^ 
 ||drawservant.com^ 
 ||draydaisbitch.com^ 
-||drbaby.com.sa^ 
 ||drc-group.net^ 
 ||drda5yf9kgz5p.cloudfront.net^ 
 ||drdavidcoppola.com^ 
@@ -50315,7 +50319,6 @@
 ||etc.atja.jp^ 
 ||etc.lghausysusa.com^ 
 ||etcwmg.instant-gaming.com^ 
-||etechworld.in^ 
 ||etemis.com^ 
 ||eten-users.us.intellitxt.com^ 
 ||eteo9zpsaz.appspot.com^ 
@@ -52875,7 +52878,6 @@
 ||ferrosoft.com.pl^ 
 ||ferrovi.net^ 
 ||ferser.it^ 
-||ferstappen.com^ 
 ||ferte.xyz^ 
 ||fertilitycommand.com^ 
 ||fertilizeranaemiaupcoming.com^ 
@@ -53439,6 +53441,7 @@
 ||finema.net^ 
 ||fineoffer.net^ 
 ||finestramedia.com^ 
+||finewoodframes.com^ 
 ||finexics.com^ 
 ||finfantal.info^ 
 ||fingahvf.top^ 
@@ -54692,6 +54695,7 @@
 ||frame.appsgeyser.com^ 
 ||frame.thestaticvube.com^ 
 ||frameddisplay.com^ 
+||framedphotos.co.uk^ 
 ||framentyder.pro^ 
 ||framespinchambiguous.com^ 
 ||frametv.samsungcloudcdn.com^ 
@@ -59903,6 +59907,11 @@
 ||googie-analitycs.site^ 
 ||googie.host^ 
 ||googlanalyticss.club^ 
+||google-360-virtual-tour-austin.23e2.com^ 
+||google-360-virtual-tour-boston.23e2.com^ 
+||google-360-virtual-tour-houston.23e2.com^ 
+||google-360-virtual-tour-las-vegas.23e2.com^ 
+||google-360-virtual-tour-nashville.23e2.com^ 
 ||google-analyticals.com^ 
 ||google-analytics.bi.owox.com^ 
 ||google-analytics.buzz^ 
@@ -63157,7 +63166,6 @@
 ||holylandnutrition.com^ 
 ||holyroodguide.com^ 
 ||homad-global-configs.schneevonmorgen.com.s3.amazonaws.com^ 
-||hombressinviolencia.org^ 
 ||home-awayh.xyz^ 
 ||home-garden-premiumblvd.com^ 
 ||home-garden-rewardempire.com^ 
@@ -66821,7 +66829,6 @@
 ||indoads.xyz^ 
 ||indochina.mangoads.vn^ 
 ||indoleads.com^ 
-||indonesias.me^ 
 ||indonesias.website^ 
 ||indoprogress.co^ 
 ||indorsetoken.com^ 
@@ -70183,6 +70190,7 @@
 ||jawsfixture.com^ 
 ||jaxxenpro.com^ 
 ||jay.andycroll.com^ 
+||jay.diamondrelationscrm.us^ 
 ||jay.ph^ 
 ||jayde.com^ 
 ||jayhintcull.com^ 
@@ -71785,6 +71793,7 @@
 ||kargovideojstag.s.moatpixel.com^ 
 ||karikubi.com^ 
 ||karinablow.com^ 
+||karinanoeljewelry.com^ 
 ||karinart.de^ 
 ||karisma.evergage.com^ 
 ||karlsred.site^ 
@@ -73208,6 +73217,7 @@
 ||kzsicw.tvspielfilm.de^ 
 ||kzt2afc1rp52.com^ 
 ||kzws02uffs.com^ 
+||kzxsrxf.cn^ 
 ||l-inpost.id-43750.me^ 
 ||l-o-a-d-i-n-g.net^ 
 ||l-partner.net.daraz.com^ 
@@ -75568,7 +75578,6 @@
 ||lmodr.biz^ 
 ||lmolgi47xy78.com^ 
 ||lmqh.ecoencomputer.com^ 
-||lms.cstdevs.com^ 
 ||lms.linkedin.com^ 
 ||lms.login2.in^ 
 ||lmvc1.vivatechnology.com^ 
@@ -76992,6 +77001,7 @@
 ||lp-pressroomvip.online^ 
 ||lp-wip.pl^ 
 ||lp.apac.business.samsung.com^ 
+||lp.asgavt.pt^ 
 ||lp.babbel.com^ 
 ||lp.cleanmymac.online^ 
 ||lp.clevernetwork.pt^ 
@@ -78803,6 +78813,7 @@
 ||marateathe.cam^ 
 ||marathasamrajya.com^ 
 ||marcbuko.blogspot.com^ 
+||marccnovaafitness.com^ 
 ||marcellodamilano.com^ 
 ||march10dom5.com^ 
 ||march262020.com^ 
@@ -83358,7 +83369,6 @@
 ||mintme.ga^ 
 ||mintme.gq^ 
 ||mintme.ml^ 
-||minuevavida.org^ 
 ||minusdumpling.com^ 
 ||minutae.icu^ 
 ||minute.askewmag.co.uk^ 
@@ -85135,6 +85145,7 @@
 ||mongorit.uno^ 
 ||mongosearch.net^ 
 ||monicaiozzi.com^ 
+||moninediy.com^ 
 ||monipla.jp^ 
 ||monit.limehd.tv^ 
 ||monitor-stsdk.vivo.com.cn^ 
@@ -85833,6 +85844,7 @@
 ||mshelp247.weebly.com^ 
 ||mshs.actonservice.com^ 
 ||msi-aci.com^ 
+||msidentityw.biz^ 
 ||msimg.com^ 
 ||msioay.backcountry.com^ 
 ||msite.baidu.com^ 
@@ -86087,6 +86099,7 @@
 ||multi1.rmuk.co.uk^ 
 ||multi2-wdc.youbora.com^ 
 ||multiadblock.com^ 
+||multiaircon.com^ 
 ||multibux.org^ 
 ||multico.5v.pl^ 
 ||multicoinscapitals.com^ 
@@ -89486,7 +89499,6 @@
 ||nictusholdings.com^ 
 ||nicveteroge.club^ 
 ||niddabeilles.com^ 
-||nidoeastchina.org^ 
 ||niebezpieczne-24.dnsrobotuptime.ru^ 
 ||niebla.com^ 
 ||niebojsieryzykowacc.website^ 
@@ -96757,7 +96769,6 @@
 ||pch.122.2o7.net^ 
 ||pch.evergage.com^ 
 ||pchealthcheckup.net^ 
-||pcheapgames.com^ 
 ||pchelpsoft.com^ 
 ||pchelpsupport.us^ 
 ||pcidata.cn^ 
@@ -98769,6 +98780,7 @@
 ||pixellitomedia.com^ 
 ||pixelphysics.com^ 
 ||pixelpop.co^ 
+||pixelpromote.com^ 
 ||pixelprose.fr^ 
 ||pixels-cache.icelandair.com^ 
 ||pixels.ad.gt^ 
@@ -99093,6 +99105,7 @@
 ||pl5102.puhtml.com^ 
 ||pl5318.puhtml.com^ 
 ||pl6429510.puhtml.com^ 
+||pl8la42.cn^ 
 ||pla-tk.flipkart.net^ 
 ||pla.wigglepixel.nl^ 
 ||placebubble.gimbal.com^ 
@@ -100259,6 +100272,7 @@
 ||pompass.net^ 
 ||pompeyperspire.com^ 
 ||pomposityretainerparish.com^ 
+||pomu-haha.com^ 
 ||pomyslynazzycie.online^ 
 ||ponakleili.ru^ 
 ||ponchowafesargb.com^ 
@@ -106106,6 +106120,7 @@
 ||remedyhealth.evergage.com^ 
 ||remekcikkek.com^ 
 ||remembergirl.com^ 
+||remembranceadventurer.com^ 
 ||rementsconce.club^ 
 ||remerge.io^ 
 ||remex-barnas.pl^ 
@@ -109474,7 +109489,6 @@
 ||safety.dupont.com^ 
 ||safety1connection.com^ 
 ||safetytds.com^ 
-||safetywearshop.co.za^ 
 ||safeurl.maxthon.cn^ 
 ||safewarns.com^ 
 ||safewire.com^ 
@@ -112756,6 +112770,7 @@
 ||seillinoisnews.com^ 
 ||seindiananews.com^ 
 ||seiowanews.com^ 
+||seioworks.com^ 
 ||seitenaufruf.com^ 
 ||seitensprung.ag^ 
 ||seitensprungservice.com^ 
@@ -120158,7 +120173,6 @@
 ||starchat.oewabox.at^ 
 ||starcontent.casa^ 
 ||starcontent.site^ 
-||starcountry.net^ 
 ||stardatis.com^ 
 ||stardk.tradedoubler.com^ 
 ||stardoll-konta.blogspot.com^ 
@@ -126030,6 +126044,7 @@
 ||tei.ai^ 
 ||teijs.alcampo.es^ 
 ||teja8.kuikr.com^ 
+||tejanomusicawards.com^ 
 ||tejia.taobao.com^ 
 ||tekaners.com^ 
 ||tekerstreet10.live^ 
@@ -126525,7 +126540,6 @@
 ||testupdate.info^ 
 ||testupgrade.yourforcontentsplaysystems.icu^ 
 ||testus.info^ 
-||teteaffiche.stephanebillon.com^ 
 ||teterly.site^ 
 ||tetfer.com^ 
 ||tethered-realms.valorbuff.com^ 
@@ -134665,6 +134679,7 @@
 ||validclick.com^ 
 ||validclick.net^ 
 ||validus.pro^ 
+||valigia.com.br^ 
 ||valimail.actonservice.com^ 
 ||valinnovat.space^ 
 ||valis-cpx.jp^ 
@@ -136093,6 +136108,7 @@
 ||vivationdesign.com^ 
 ||vivdq.com^ 
 ||viveirodoiscorregos.com.br^ 
+||viverosvila.es^ 
 ||vividcash.com^ 
 ||vividdefinedspiral.com^ 
 ||vividlobster.com^ 
@@ -138396,6 +138412,8 @@
 ||wellnesszap.com^ 
 ||wellphyto.com^ 
 ||wellsfarg0-onllne.net^ 
+||wellsfargo.fanniemae.com^ 
+||wellshop21.com^ 
 ||welmotch.jp^ 
 ||welogapi.bigo.sg^ 
 ||welometous.xyz^ 
@@ -141670,7 +141688,6 @@
 ||www.adzerk.com^ 
 ||www.adzerk.net^ 
 ||www.adzerk.s3.amazonaws.com^ 
-||www.aearth.com^ 
 ||www.aederem.site^ 
 ||www.aektschen.de^ 
 ||www.aeqs.com^ 
@@ -146574,6 +146591,7 @@
 ||www.e-media24.pl^ 
 ||www.e-miasto.eu^ 
 ||www.e-mojemiasto.eu^ 
+||www.e-mudhra.com^ 
 ||www.e-nigmaprof.club^ 
 ||www.e-paczka.info^ 
 ||www.e-poznan.xyz^ 
@@ -147776,6 +147794,7 @@
 ||www.fragrano.pl^ 
 ||www.fraktal-trader.pl^ 
 ||www.framar.plus.com^ 
+||www.framedphotos.co.uk^ 
 ||www.frankkoch.club^ 
 ||www.franklikeme.blogspot.com^ 
 ||www.frant.frantinvest.site^ 
@@ -152898,7 +152917,6 @@
 ||www.nosnore-pl.com^ 
 ||www.nospartenaires.com^ 
 ||www.not-zamosc.pl^ 
-||www.notamuzikaletleri.com^ 
 ||www.notariuszpetrus.pl^ 
 ||www.notariuszursus.pl^ 
 ||www.notatnik-poliglotki.pl^ 
@@ -158202,7 +158220,6 @@
 ||www.szpilki-na-giewoncie.blogspot.com^ 
 ||www.szpital-covid.greendolarbag.com^ 
 ||www.szpital-covid.waw.pl^ 
-||www.szsygs.com^ 
 ||www.sztchr.cn^ 
 ||www.szukajmysie.eu^ 
 ||www.szukammysuckesu.online^ 
@@ -162355,6 +162372,7 @@
 ||xingkead.com^ 
 ||xingnu.site^ 
 ||xingpingmaoyi.cn^ 
+||xingzhu.top^ 
 ||xiniuz.com^ 
 ||xinjscn.oss-cn-hangzhou.aliyuncs.com^ 
 ||xinkuaiyu.com^ 
