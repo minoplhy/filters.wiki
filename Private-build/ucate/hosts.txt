@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 167601 Rules
+# Rule Counter : 167605 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-21 06:23:55.539700+00:00
+# Compiled Date : 2021-08-21 06:54:08.909388+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -5438,6 +5438,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 abbeyxxx.com
 0.0.0.0 abbi.io
 0.0.0.0 abblm.com
+0.0.0.0 abbmedikal.com
 0.0.0.0 abbot-news3.club
 0.0.0.0 abbp1.pw
 0.0.0.0 abbysfabricsandaccessories.com
@@ -8828,6 +8829,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 adit-media.com
 0.0.0.0 aditcreation.com
 0.0.0.0 adithimedia.com
+0.0.0.0 adithimedia.memengers.com
 0.0.0.0 adition.com
 0.0.0.0 adition.de
 0.0.0.0 adition.net
@@ -16169,7 +16171,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 aidsro.ostin.com
 0.0.0.0 aidstirring.com
 0.0.0.0 aiea6gaza.com
-0.0.0.0 aiecons.com
 0.0.0.0 aiegro-lokainle.xyz
 0.0.0.0 aieov.com
 0.0.0.0 aierudkaqwertyuiopski.xyz
@@ -25277,6 +25278,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 bbelements.com
 0.0.0.0 bbg.d1.sc.omtrdc.net
 0.0.0.0 bbg.sc.omtrdc.net
+0.0.0.0 bbia.co.uk
 0.0.0.0 bbin.ru
 0.0.0.0 bbkmby.4camping.cz
 0.0.0.0 bblhusg085sh.com
@@ -31244,7 +31246,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 cbmiocw.com
 0.0.0.0 cbmsn.112.2o7.net
 0.0.0.0 cbn.hb.omtrdc.net
-0.0.0.0 cbn.hypervoizd.com
 0.0.0.0 cbnzop.c-c-j.com
 0.0.0.0 cbola-ads-1-t3.us-east-1.elasticbeanstalk.com
 0.0.0.0 cbola-analytics-c5-6.us-east-1.elasticbeanstalk.com
@@ -43929,6 +43930,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 dexpredict.com
 0.0.0.0 dextersolutions.actonservice.com
 0.0.0.0 dexum.org
+0.0.0.0 dezcom.com
 0.0.0.0 dezf3o8j9jdt6.cloudfront.net
 0.0.0.0 dezisparum.com
 0.0.0.0 dezlbgu7bnlhf.cloudfront.net
@@ -46237,6 +46239,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 drawnperink.com
 0.0.0.0 drawservant.com
 0.0.0.0 draydaisbitch.com
+0.0.0.0 drbaby.com.sa
 0.0.0.0 drc-group.net
 0.0.0.0 drda5yf9kgz5p.cloudfront.net
 0.0.0.0 drdavidcoppola.com
@@ -62331,7 +62334,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 hcharbach.de
 0.0.0.0 hcheckingmyemail.com
 0.0.0.0 hcheckmyemail.co
-0.0.0.0 hchfug.org
 0.0.0.0 hchlqx.ghbass.com
 0.0.0.0 hchrmain.112.2o7.net
 0.0.0.0 hcjpbc.intouchweekly.com
@@ -64716,6 +64718,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 hungergame.com
 0.0.0.0 hungerundo.com
 0.0.0.0 hungfei.com
+0.0.0.0 hunggiang.vn
 0.0.0.0 hungpol.pl
 0.0.0.0 hungrrybaby.com
 0.0.0.0 hungry-tesla.192-210-180-10.plesk.page
@@ -70830,7 +70833,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 jaxubdocesmgxnb.su
 0.0.0.0 jaxxenpro.com
 0.0.0.0 jay.andycroll.com
-0.0.0.0 jay.diamondrelationscrm.us
 0.0.0.0 jay.ph
 0.0.0.0 jayde.com
 0.0.0.0 jayhintcull.com
@@ -72438,6 +72440,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 kargovideojstag.s.moatpixel.com
 0.0.0.0 karikubi.com
 0.0.0.0 karinablow.com
+0.0.0.0 karinanoeljewelry.com
 0.0.0.0 karinart.de
 0.0.0.0 karisma.evergage.com
 0.0.0.0 karlsred.site
@@ -76267,7 +76270,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 lmodr.biz
 0.0.0.0 lmolgi47xy78.com
 0.0.0.0 lmqh.ecoencomputer.com
-0.0.0.0 lms.cstdevs.com
 0.0.0.0 lms.linkedin.com
 0.0.0.0 lms.login2.in
 0.0.0.0 lmvc1.vivatechnology.com
@@ -95327,6 +95329,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 orion.eyereturn.com
 0.0.0.0 orion.iad.appboy.com
 0.0.0.0 orion.platino.gov.ve
+0.0.0.0 orion445.com
 0.0.0.0 oriondigital.ru
 0.0.0.0 orionis.techradar.com
 0.0.0.0 orisapple.top
@@ -96357,6 +96360,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 padsreds.com
 0.0.0.0 padstm.com
 0.0.0.0 padv.co.il
+0.0.0.0 paesuri.eu
 0.0.0.0 pafiilate.byethost32.com
 0.0.0.0 paflibnq.mamiyue.com.cn
 0.0.0.0 pafms.ocbc.com
@@ -97123,6 +97127,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 patagonia.122.2o7.net
 0.0.0.0 patagoniaskleppolska.com
 0.0.0.0 patagoniawyprzedaz.com
+0.0.0.0 pataphysics.net.au
 0.0.0.0 pataraha.com
 0.0.0.0 patch-d.openx.net
 0.0.0.0 patch2.51lg.com
@@ -104487,6 +104492,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 pv60mj.webwave.dev
 0.0.0.0 pvc.zol.com.cn
 0.0.0.0 pvclouds.com
+0.0.0.0 pvcprinting.co.uk
 0.0.0.0 pvd.to
 0.0.0.0 pvipgaj.com
 0.0.0.0 pvjw5q.webwave.dev
@@ -126098,6 +126104,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 t.grtyb.com
 0.0.0.0 t.grtyo.com
 0.0.0.0 t.h5data.com
+0.0.0.0 t.honker.info
 0.0.0.0 t.hrtya.com
 0.0.0.0 t.hrtye.com
 0.0.0.0 t.hrtyj.com
@@ -127016,7 +127023,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 tawuhoju.com
 0.0.0.0 taxbrain.ojrq.net
 0.0.0.0 taxcenternow.com
-0.0.0.0 taxclubpk.com
 0.0.0.0 taxdintcat.com
 0.0.0.0 taxel.jp
 0.0.0.0 taxi-petr.by
@@ -134333,7 +134339,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 ubt.eztravel.dev
 0.0.0.0 ubvsjh.pointtown.com
 0.0.0.0 ubxvdx.accuweather.com
-0.0.0.0 uc-56.ru
 0.0.0.0 uc-ap.yodo1api.com
 0.0.0.0 uc.atwola.com
 0.0.0.0 uc.cmcm.com
@@ -141294,7 +141299,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 wishabi.com
 0.0.0.0 wishdownget.com
 0.0.0.0 wishenger.com
-0.0.0.0 wishesconcierge.com
 0.0.0.0 wishjus.com
 0.0.0.0 wishlifewerebetta.blogspot.com
 0.0.0.0 wishloop.com
@@ -143274,6 +143278,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.8sms.in
 0.0.0.0 www.8sms.pw
 0.0.0.0 www.8sms.xyz
+0.0.0.0 www.8square.my
 0.0.0.0 www.8streams.com
 0.0.0.0 www.8ue9q7i.com
 0.0.0.0 www.8xv8.com
@@ -143784,6 +143789,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.adzerk.com
 0.0.0.0 www.adzerk.net
 0.0.0.0 www.adzerk.s3.amazonaws.com
+0.0.0.0 www.aearth.com
 0.0.0.0 www.aederem.site
 0.0.0.0 www.aektschen.de
 0.0.0.0 www.aeqs.com
@@ -146062,6 +146068,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.clarkswyprzedaz.com
 0.0.0.0 www.clashmediausa.com
 0.0.0.0 www.class.xstarmovie21.com
+0.0.0.0 www.classicbuilthomes.info
 0.0.0.0 www.classicequipment.com
 0.0.0.0 www.classiclimb.com
 0.0.0.0 www.classifieds1000.com
@@ -149896,7 +149903,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.fragrano.pl
 0.0.0.0 www.fraktal-trader.pl
 0.0.0.0 www.framar.plus.com
-0.0.0.0 www.framedphotos.co.uk
 0.0.0.0 www.frankkoch.club
 0.0.0.0 www.franklikeme.blogspot.com
 0.0.0.0 www.frant.frantinvest.site
@@ -155030,7 +155036,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.nosnore-pl.com
 0.0.0.0 www.nospartenaires.com
 0.0.0.0 www.not-zamosc.pl
-0.0.0.0 www.notamuzikaletleri.com
 0.0.0.0 www.notariuszpetrus.pl
 0.0.0.0 www.notariuszursus.pl
 0.0.0.0 www.notatnik-poliglotki.pl
@@ -159566,7 +159571,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.skypeclass.com
 0.0.0.0 www.skypefr.com
 0.0.0.0 www.skyperec.com
-0.0.0.0 www.skyscan.com
 0.0.0.0 www.skyscanner.jp
 0.0.0.0 www.skyway.capital
 0.0.0.0 www.skywin.com.tw

@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 167601 Rules
+! Rule Counter : 167605 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-21 06:23:55.541127+00:00
+! Compiled Date : 2021-08-21 06:54:08.910030+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -5423,6 +5423,7 @@
 ||abbeyxxx.com^ 
 ||abbi.io^ 
 ||abblm.com^ 
+||abbmedikal.com^ 
 ||abbot-news3.club^ 
 ||abbp1.pw^ 
 ||abbysfabricsandaccessories.com^ 
@@ -8813,6 +8814,7 @@
 ||adit-media.com^ 
 ||aditcreation.com^ 
 ||adithimedia.com^ 
+||adithimedia.memengers.com^ 
 ||adition.com^ 
 ||adition.de^ 
 ||adition.net^ 
@@ -16154,7 +16156,6 @@
 ||aidsro.ostin.com^ 
 ||aidstirring.com^ 
 ||aiea6gaza.com^ 
-||aiecons.com^ 
 ||aiegro-lokainle.xyz^ 
 ||aieov.com^ 
 ||aierudkaqwertyuiopski.xyz^ 
@@ -25262,6 +25263,7 @@
 ||bbelements.com^ 
 ||bbg.d1.sc.omtrdc.net^ 
 ||bbg.sc.omtrdc.net^ 
+||bbia.co.uk^ 
 ||bbin.ru^ 
 ||bbkmby.4camping.cz^ 
 ||bblhusg085sh.com^ 
@@ -31229,7 +31231,6 @@
 ||cbmiocw.com^ 
 ||cbmsn.112.2o7.net^ 
 ||cbn.hb.omtrdc.net^ 
-||cbn.hypervoizd.com^ 
 ||cbnzop.c-c-j.com^ 
 ||cbola-ads-1-t3.us-east-1.elasticbeanstalk.com^ 
 ||cbola-analytics-c5-6.us-east-1.elasticbeanstalk.com^ 
@@ -43914,6 +43915,7 @@
 ||dexpredict.com^ 
 ||dextersolutions.actonservice.com^ 
 ||dexum.org^ 
+||dezcom.com^ 
 ||dezf3o8j9jdt6.cloudfront.net^ 
 ||dezisparum.com^ 
 ||dezlbgu7bnlhf.cloudfront.net^ 
@@ -46222,6 +46224,7 @@
 ||drawnperink.com^ 
 ||drawservant.com^ 
 ||draydaisbitch.com^ 
+||drbaby.com.sa^ 
 ||drc-group.net^ 
 ||drda5yf9kgz5p.cloudfront.net^ 
 ||drdavidcoppola.com^ 
@@ -62316,7 +62319,6 @@
 ||hcharbach.de^ 
 ||hcheckingmyemail.com^ 
 ||hcheckmyemail.co^ 
-||hchfug.org^ 
 ||hchlqx.ghbass.com^ 
 ||hchrmain.112.2o7.net^ 
 ||hcjpbc.intouchweekly.com^ 
@@ -64701,6 +64703,7 @@
 ||hungergame.com^ 
 ||hungerundo.com^ 
 ||hungfei.com^ 
+||hunggiang.vn^ 
 ||hungpol.pl^ 
 ||hungrrybaby.com^ 
 ||hungry-tesla.192-210-180-10.plesk.page^ 
@@ -70815,7 +70818,6 @@
 ||jaxubdocesmgxnb.su^ 
 ||jaxxenpro.com^ 
 ||jay.andycroll.com^ 
-||jay.diamondrelationscrm.us^ 
 ||jay.ph^ 
 ||jayde.com^ 
 ||jayhintcull.com^ 
@@ -72423,6 +72425,7 @@
 ||kargovideojstag.s.moatpixel.com^ 
 ||karikubi.com^ 
 ||karinablow.com^ 
+||karinanoeljewelry.com^ 
 ||karinart.de^ 
 ||karisma.evergage.com^ 
 ||karlsred.site^ 
@@ -76252,7 +76255,6 @@
 ||lmodr.biz^ 
 ||lmolgi47xy78.com^ 
 ||lmqh.ecoencomputer.com^ 
-||lms.cstdevs.com^ 
 ||lms.linkedin.com^ 
 ||lms.login2.in^ 
 ||lmvc1.vivatechnology.com^ 
@@ -95312,6 +95314,7 @@
 ||orion.eyereturn.com^ 
 ||orion.iad.appboy.com^ 
 ||orion.platino.gov.ve^ 
+||orion445.com^ 
 ||oriondigital.ru^ 
 ||orionis.techradar.com^ 
 ||orisapple.top^ 
@@ -96342,6 +96345,7 @@
 ||padsreds.com^ 
 ||padstm.com^ 
 ||padv.co.il^ 
+||paesuri.eu^ 
 ||pafiilate.byethost32.com^ 
 ||paflibnq.mamiyue.com.cn^ 
 ||pafms.ocbc.com^ 
@@ -97108,6 +97112,7 @@
 ||patagonia.122.2o7.net^ 
 ||patagoniaskleppolska.com^ 
 ||patagoniawyprzedaz.com^ 
+||pataphysics.net.au^ 
 ||pataraha.com^ 
 ||patch-d.openx.net^ 
 ||patch2.51lg.com^ 
@@ -104472,6 +104477,7 @@
 ||pv60mj.webwave.dev^ 
 ||pvc.zol.com.cn^ 
 ||pvclouds.com^ 
+||pvcprinting.co.uk^ 
 ||pvd.to^ 
 ||pvipgaj.com^ 
 ||pvjw5q.webwave.dev^ 
@@ -126083,6 +126089,7 @@
 ||t.grtyb.com^ 
 ||t.grtyo.com^ 
 ||t.h5data.com^ 
+||t.honker.info^ 
 ||t.hrtya.com^ 
 ||t.hrtye.com^ 
 ||t.hrtyj.com^ 
@@ -127001,7 +127008,6 @@
 ||tawuhoju.com^ 
 ||taxbrain.ojrq.net^ 
 ||taxcenternow.com^ 
-||taxclubpk.com^ 
 ||taxdintcat.com^ 
 ||taxel.jp^ 
 ||taxi-petr.by^ 
@@ -134318,7 +134324,6 @@
 ||ubt.eztravel.dev^ 
 ||ubvsjh.pointtown.com^ 
 ||ubxvdx.accuweather.com^ 
-||uc-56.ru^ 
 ||uc-ap.yodo1api.com^ 
 ||uc.atwola.com^ 
 ||uc.cmcm.com^ 
@@ -141279,7 +141284,6 @@
 ||wishabi.com^ 
 ||wishdownget.com^ 
 ||wishenger.com^ 
-||wishesconcierge.com^ 
 ||wishjus.com^ 
 ||wishlifewerebetta.blogspot.com^ 
 ||wishloop.com^ 
@@ -143259,6 +143263,7 @@
 ||www.8sms.in^ 
 ||www.8sms.pw^ 
 ||www.8sms.xyz^ 
+||www.8square.my^ 
 ||www.8streams.com^ 
 ||www.8ue9q7i.com^ 
 ||www.8xv8.com^ 
@@ -143769,6 +143774,7 @@
 ||www.adzerk.com^ 
 ||www.adzerk.net^ 
 ||www.adzerk.s3.amazonaws.com^ 
+||www.aearth.com^ 
 ||www.aederem.site^ 
 ||www.aektschen.de^ 
 ||www.aeqs.com^ 
@@ -146047,6 +146053,7 @@
 ||www.clarkswyprzedaz.com^ 
 ||www.clashmediausa.com^ 
 ||www.class.xstarmovie21.com^ 
+||www.classicbuilthomes.info^ 
 ||www.classicequipment.com^ 
 ||www.classiclimb.com^ 
 ||www.classifieds1000.com^ 
@@ -149881,7 +149888,6 @@
 ||www.fragrano.pl^ 
 ||www.fraktal-trader.pl^ 
 ||www.framar.plus.com^ 
-||www.framedphotos.co.uk^ 
 ||www.frankkoch.club^ 
 ||www.franklikeme.blogspot.com^ 
 ||www.frant.frantinvest.site^ 
@@ -155015,7 +155021,6 @@
 ||www.nosnore-pl.com^ 
 ||www.nospartenaires.com^ 
 ||www.not-zamosc.pl^ 
-||www.notamuzikaletleri.com^ 
 ||www.notariuszpetrus.pl^ 
 ||www.notariuszursus.pl^ 
 ||www.notatnik-poliglotki.pl^ 
@@ -159551,7 +159556,6 @@
 ||www.skypeclass.com^ 
 ||www.skypefr.com^ 
 ||www.skyperec.com^ 
-||www.skyscan.com^ 
 ||www.skyscanner.jp^ 
 ||www.skyway.capital^ 
 ||www.skywin.com.tw^ 

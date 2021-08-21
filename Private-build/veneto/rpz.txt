@@ -6,7 +6,7 @@
 ; Type : Blocklist
 ; Version : VENETO
 ; Licenses : MIT
-; Compiled Date : 2021-08-21 06:23:55.537649+00:00
+; Compiled Date : 2021-08-21 06:54:08.908036+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
