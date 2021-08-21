@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 167442 Rules
+# Rule Counter : 167459 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-21 15:11:36.583265+00:00
+# Compiled Date : 2021-08-21 15:42:53.983560+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -9191,6 +9191,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 admiredebt.info
 0.0.0.0 admission.iilm.edu
 0.0.0.0 admission.net
+0.0.0.0 admissioncrackers.com
 0.0.0.0 admissions.easterncollege.ca
 0.0.0.0 admissions.setonhill.edu
 0.0.0.0 admissions.taylor.edu
@@ -15949,7 +15950,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 aggregateknowledge.com
 0.0.0.0 aggregator.inquisitr.com
 0.0.0.0 aggregator.lifedaily.com
-0.0.0.0 aggregatoricapaci.com
 0.0.0.0 aggressiveracketscout.com
 0.0.0.0 aghtag.tech
 0.0.0.0 agicalleanor.club
@@ -16592,6 +16592,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 alea6badb.com
 0.0.0.0 aleassbun.site
 0.0.0.0 aleciezko.icu
+0.0.0.0 alecoprodutor.com.br
 0.0.0.0 aledostawa.org
 0.0.0.0 alef.ir
 0.0.0.0 alefrfobkoxbgaf.com
@@ -21119,6 +21120,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 app.yesware.com
 0.0.0.0 app.yesware.com.herokudns.com
 0.0.0.0 app.yieldify.com
+0.0.0.0 app.yuejuzhupai.com
 0.0.0.0 app001.dl.dtiserv2.com
 0.0.0.0 app01.nodes.gslb.mi-idc.com
 0.0.0.0 app02.nodes.gslb.mi-idc.com
@@ -23608,6 +23610,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 azbusinessdaily.com
 0.0.0.0 azcatholictribune.com
 0.0.0.0 azcentra.app.ur.gcion.com
+0.0.0.0 azconstructora.tk
 0.0.0.0 aze0.dmp.leclerc
 0.0.0.0 azera-s014.com
 0.0.0.0 azeriondigital.com
@@ -24345,6 +24348,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 bang-4-buck.com
 0.0.0.0 bang-hotties.com
 0.0.0.0 bangalerts.com
+0.0.0.0 bangalorestrokesupport.com
 0.0.0.0 bangbang521.com
 0.0.0.0 bangdom.com
 0.0.0.0 bangkok-orchids.com
@@ -28091,6 +28095,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 booby.deanyeong.com
 0.0.0.0 boodlewrite.com
 0.0.0.0 book.flnet.org
+0.0.0.0 book.readonbd.com
 0.0.0.0 bookblob.com
 0.0.0.0 bookbudd.com
 0.0.0.0 bookbugg.com
@@ -42184,6 +42189,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 data.bioplanet.be
 0.0.0.0 data.campaign.prenatal.com
 0.0.0.0 data.campaign.toyscenter.it
+0.0.0.0 data.cdevelop.org
 0.0.0.0 data.cdnbasket.net
 0.0.0.0 data.clickocean.io
 0.0.0.0 data.cloudian.com
@@ -52091,6 +52097,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 f18085.privacy4browsers.com
 0.0.0.0 f1f60d2ef1a4ed.com
 0.0.0.0 f1racing.icu
+0.0.0.0 f1sol.com
 0.0.0.0 f2.market.xiaomi.com
 0.0.0.0 f2.novanet.vn
 0.0.0.0 f2.p0y.com
@@ -53525,6 +53532,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 files.freedownloadmanager.org
 0.0.0.0 files.getfishbowl.com
 0.0.0.0 files.pbgiris.com
+0.0.0.0 files.regu.moe
 0.0.0.0 files.tailsweep.com
 0.0.0.0 files.talkative.uk
 0.0.0.0 files.weatherstudio.com
@@ -61340,6 +61348,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 gu.dyntrk.com
 0.0.0.0 gu.twimg.com
 0.0.0.0 gu7socdn.txxx.com
+0.0.0.0 guaikavideo.cn
 0.0.0.0 guan.domainnamesanity.com
 0.0.0.0 guanaco.homeandgardenmakeover.com
 0.0.0.0 guanaco.redpixelthemes.com
@@ -62216,7 +62225,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 hcharbach.de
 0.0.0.0 hcheckingmyemail.com
 0.0.0.0 hcheckmyemail.co
-0.0.0.0 hchfug.org
 0.0.0.0 hchlqx.ghbass.com
 0.0.0.0 hchrmain.112.2o7.net
 0.0.0.0 hcjpbc.intouchweekly.com
@@ -62786,7 +62794,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 hexus.uk.intellitxt.com
 0.0.0.0 hexusads.fluent.ltd.uk
 0.0.0.0 hey-brazil.net
-0.0.0.0 hey-case.com
 0.0.0.0 hey.lt
 0.0.0.0 heyad.xyz
 0.0.0.0 heygamersnort.at
@@ -64597,6 +64604,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 hungergame.com
 0.0.0.0 hungerundo.com
 0.0.0.0 hungfei.com
+0.0.0.0 hunggiang.vn
 0.0.0.0 hungpol.pl
 0.0.0.0 hungrrybaby.com
 0.0.0.0 hungrygrizzly.com
@@ -71351,7 +71359,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 jonpoor.com
 0.0.0.0 jonquilpapered.com
 0.0.0.0 jonsonsbabyy.com
-0.0.0.0 jonstrumpf.com
 0.0.0.0 jonysource.com
 0.0.0.0 jonzos.cashconverters.es
 0.0.0.0 joobuste.com
@@ -74127,7 +74134,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 landsnail.bindle.io
 0.0.0.0 landstar.actonservice.com
 0.0.0.0 landstofree.com
-0.0.0.0 landtech.tw
 0.0.0.0 landwirt.oewabox.at
 0.0.0.0 laneconews.com
 0.0.0.0 langillesmetalrecycling.com
@@ -74732,7 +74738,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 leechiza.net
 0.0.0.0 leeenterprises.112.2o7.net
 0.0.0.0 leefmylife.info
-0.0.0.0 leelakrishnamobiles.com
 0.0.0.0 leenlife.com.pl
 0.0.0.0 leeryabdomencares.com
 0.0.0.0 leerymeasurejam.com
@@ -78369,6 +78374,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 m3.es.2mdn.net
 0.0.0.0 m3.fi.2mdn.net
 0.0.0.0 m3.fr.2mdn.net
+0.0.0.0 m3.hiterima.ru
 0.0.0.0 m3.it.2mdn.net
 0.0.0.0 m3.jp.2mdn.net
 0.0.0.0 m3.net
@@ -78936,6 +78942,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 mail.myiris.com
 0.0.0.0 mail.myspace.com
 0.0.0.0 mail.nsa.co.th
+0.0.0.0 mail.oremyouthcycling.com
 0.0.0.0 mail.partner.net.daraz.com
 0.0.0.0 mail.pmo.ac.cn
 0.0.0.0 mail.poker.cm
@@ -79186,6 +79193,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 mammutpolska.net
 0.0.0.0 mamydirect.com
 0.0.0.0 man-live.ru
+0.0.0.0 man.wpk12.techdigi.dev
 0.0.0.0 man1fest.com
 0.0.0.0 manage-lib-ln-2.net.daraz.com
 0.0.0.0 manage.adtima.vn
@@ -85491,7 +85499,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 moderned.club
 0.0.0.0 modernempire.com
 0.0.0.0 moderningvigil.pro
-0.0.0.0 modernmanna.org
 0.0.0.0 modernpricing.com
 0.0.0.0 modernus.is
 0.0.0.0 modes.taboola.com
@@ -86319,6 +86326,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 mrgugu.com
 0.0.0.0 mrjb7hvcks.com
 0.0.0.0 mrjeweller.us
+0.0.0.0 mrjoeriley.com
 0.0.0.0 mrketinginfopl.com
 0.0.0.0 mrksys.com
 0.0.0.0 mrkt.it
@@ -90143,6 +90151,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 nicsorts-accarade.com
 0.0.0.0 nictelroalps.com
 0.0.0.0 niddabeilles.com
+0.0.0.0 nidoeastchina.org
 0.0.0.0 niebezpieczne-24.dnsrobotuptime.ru
 0.0.0.0 niebojsieryzykowacc.website
 0.0.0.0 niechcesiewymadrrzac.cyou
@@ -92105,6 +92114,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 observare.de
 0.0.0.0 observationtable.com
 0.0.0.0 observativus.com
+0.0.0.0 observatoriofieg.com.br
 0.0.0.0 observe.aniview.com
 0.0.0.0 observer.advertserve.com
 0.0.0.0 observeroffended.com
@@ -96920,7 +96930,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 patagonia.122.2o7.net
 0.0.0.0 patagoniaskleppolska.com
 0.0.0.0 patagoniawyprzedaz.com
-0.0.0.0 pataphysics.net.au
 0.0.0.0 pataraha.com
 0.0.0.0 patch-d.openx.net
 0.0.0.0 patch2.51lg.com
@@ -98680,7 +98689,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 pilkanozna.yolasite.com
 0.0.0.0 pilkgrtf.oaqjwapqdho.com
 0.0.0.0 pillarinvadebroke.com
-0.0.0.0 pillbiz.devprojeto.com.br
 0.0.0.0 pillendienst.com
 0.0.0.0 pillenpalast.com
 0.0.0.0 pilli.com
@@ -103238,6 +103246,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 proxylist.com.ru
 0.0.0.0 proxymedia.woopic.com.poolm.multis.fti.net
 0.0.0.0 proxypious.com
+0.0.0.0 proyectocoder.tk
 0.0.0.0 prp.adtima.vn
 0.0.0.0 prp1.moengage.com
 0.0.0.0 prpops.com
@@ -115132,7 +115141,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 shaftalong.com
 0.0.0.0 shaggan.website
 0.0.0.0 shaggytank.com
-0.0.0.0 shaheentbfoundation.com
 0.0.0.0 shahikhana.cstdevs.com
 0.0.0.0 shahu66.com
 0.0.0.0 shaidolt.com
@@ -115774,6 +115782,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 sickmakes.com
 0.0.0.0 sicksmash.com
 0.0.0.0 sicksparkle.com
+0.0.0.0 sicse.com.co
 0.0.0.0 sictalk.com
 0.0.0.0 sid.nordstrom.com
 0.0.0.0 side.mythiell.com
@@ -124866,6 +124875,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 sureflashelusive.com
 0.0.0.0 suregod77.wixsite.com
 0.0.0.0 surehits.com
+0.0.0.0 surejob.ca
 0.0.0.0 suresafe1.adsovo.com
 0.0.0.0 surf-town.net
 0.0.0.0 surf.nbcuni.com
@@ -125639,7 +125649,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 systracking.admicro.vn
 0.0.0.0 systweak.com
 0.0.0.0 sysune.com
-0.0.0.0 sysven.net
 0.0.0.0 syvah.net
 0.0.0.0 syyycc.com
 0.0.0.0 syzs.qq.com
@@ -128179,6 +128188,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 thelovebucks.com
 0.0.0.0 themacuser.org
 0.0.0.0 themanroom.us.intellitxt.com
+0.0.0.0 themansionkasauli.com
 0.0.0.0 themaplemethod.com
 0.0.0.0 themarketlimited.com
 0.0.0.0 themarshallreport.wordpress.com
@@ -132375,7 +132385,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 training.linkedin.com
 0.0.0.0 training.pardot.com
 0.0.0.0 training.sitegiant.info
-0.0.0.0 trainingcompanysa.co.za
 0.0.0.0 trainingeme.com
 0.0.0.0 trainspersuasiveknitting.com
 0.0.0.0 traintiffs.website
@@ -134062,6 +134071,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 ubloger.com
 0.0.0.0 ublretailerdemo.cstdevs.com
 0.0.0.0 ublrfs.com
+0.0.0.0 ublue.xyz
 0.0.0.0 ubm-us.net
 0.0.0.0 ubm.tt.omtrdc.net
 0.0.0.0 ubmcmm.baidustatic.com
@@ -148420,6 +148430,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.duk4hvro5c2y2.cloudfront.net
 0.0.0.0 www.dulaiduapp.com
 0.0.0.0 www.dulawa.pl
+0.0.0.0 www.dulich360.net
 0.0.0.0 www.dultrasolutions.duckdns.org
 0.0.0.0 www.duniavirtual.com
 0.0.0.0 www.dunlop.force9.co.uk
@@ -149270,6 +149281,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.farid-nono.blogspot.com
 0.0.0.0 www.farmafit.it
 0.0.0.0 www.farnley.money-for-you-2021.ru
+0.0.0.0 www.farsabeans.com
 0.0.0.0 www.fartuchy-kuchenne.pl
 0.0.0.0 www.faryzeusz.pl
 0.0.0.0 www.fasbox.org
@@ -149737,6 +149749,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.fragrano.pl
 0.0.0.0 www.fraktal-trader.pl
 0.0.0.0 www.framar.plus.com
+0.0.0.0 www.framedphotos.co.uk
 0.0.0.0 www.frankkoch.club
 0.0.0.0 www.franklikeme.blogspot.com
 0.0.0.0 www.frant.frantinvest.site
@@ -160174,6 +160187,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.szpilki-na-giewoncie.blogspot.com
 0.0.0.0 www.szpital-covid.greendolarbag.com
 0.0.0.0 www.szpital-covid.waw.pl
+0.0.0.0 www.szsygs.com
 0.0.0.0 www.sztchr.cn
 0.0.0.0 www.szukajmysie.eu
 0.0.0.0 www.szukammysuckesu.online
@@ -160471,6 +160485,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.thebitcoins-pro.financialmarketsworld.com
 0.0.0.0 www.thebitqtapp.com
 0.0.0.0 www.thebugs.ws
+0.0.0.0 www.thecasinobonuscodes.com
 0.0.0.0 www.thecatsmeow-andrea.blogspot.com
 0.0.0.0 www.thecolorofcalm.com
 0.0.0.0 www.thecommonsenseshow.com
@@ -162390,6 +162405,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.xiti.com
 0.0.0.0 www.xl-rank.com
 0.0.0.0 www.xl-trk.com
+0.0.0.0 www.xlevel.com.ec
 0.0.0.0 www.xmeeting.com
 0.0.0.0 www.xmlgrab.com
 0.0.0.0 www.xmtrading.com
@@ -164703,6 +164719,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 xn--ox-xqa.pl
 0.0.0.0 xn--pasaer-spb.pl
 0.0.0.0 xn--plonex-6va6c.com
+0.0.0.0 xn--polimerbizmimarlk-rvc.com
 0.0.0.0 xn--polniex-ex4c.com
 0.0.0.0 xn--polniex-n0a.com
 0.0.0.0 xn--polniex-s1a.com

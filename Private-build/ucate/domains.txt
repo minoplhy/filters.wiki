@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 167442 Rules
+# Rule Counter : 167459 Rules
 # Format : Domains
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-21 15:11:36.582677+00:00
+# Compiled Date : 2021-08-21 15:42:53.982981+00:00
 
 0-0.fr
 0-24bpautomentes.hu
@@ -9176,6 +9176,7 @@ admirationapproximately.com
 admiredebt.info
 admission.iilm.edu
 admission.net
+admissioncrackers.com
 admissions.easterncollege.ca
 admissions.setonhill.edu
 admissions.taylor.edu
@@ -15934,7 +15935,6 @@ aggregateiq.com
 aggregateknowledge.com
 aggregator.inquisitr.com
 aggregator.lifedaily.com
-aggregatoricapaci.com
 aggressiveracketscout.com
 aghtag.tech
 agicalleanor.club
@@ -16577,6 +16577,7 @@ ale-jaja.eu
 alea6badb.com
 aleassbun.site
 aleciezko.icu
+alecoprodutor.com.br
 aledostawa.org
 alef.ir
 alefrfobkoxbgaf.com
@@ -21104,6 +21105,7 @@ app.xizi.com
 app.yesware.com
 app.yesware.com.herokudns.com
 app.yieldify.com
+app.yuejuzhupai.com
 app001.dl.dtiserv2.com
 app01.nodes.gslb.mi-idc.com
 app02.nodes.gslb.mi-idc.com
@@ -23593,6 +23595,7 @@ azbukawpi.com
 azbusinessdaily.com
 azcatholictribune.com
 azcentra.app.ur.gcion.com
+azconstructora.tk
 aze0.dmp.leclerc
 azera-s014.com
 azeriondigital.com
@@ -24330,6 +24333,7 @@ banex.cz
 bang-4-buck.com
 bang-hotties.com
 bangalerts.com
+bangalorestrokesupport.com
 bangbang521.com
 bangdom.com
 bangkok-orchids.com
@@ -28076,6 +28080,7 @@ boobiz.com.br
 booby.deanyeong.com
 boodlewrite.com
 book.flnet.org
+book.readonbd.com
 bookblob.com
 bookbudd.com
 bookbugg.com
@@ -42169,6 +42174,7 @@ data.bilicdn2.com
 data.bioplanet.be
 data.campaign.prenatal.com
 data.campaign.toyscenter.it
+data.cdevelop.org
 data.cdnbasket.net
 data.clickocean.io
 data.cloudian.com
@@ -52076,6 +52082,7 @@ f18.adventori.com
 f18085.privacy4browsers.com
 f1f60d2ef1a4ed.com
 f1racing.icu
+f1sol.com
 f2.market.xiaomi.com
 f2.novanet.vn
 f2.p0y.com
@@ -53510,6 +53517,7 @@ files.dsnetwb.com
 files.freedownloadmanager.org
 files.getfishbowl.com
 files.pbgiris.com
+files.regu.moe
 files.tailsweep.com
 files.talkative.uk
 files.weatherstudio.com
@@ -61325,6 +61333,7 @@ gu.5.p2l.info
 gu.dyntrk.com
 gu.twimg.com
 gu7socdn.txxx.com
+guaikavideo.cn
 guan.domainnamesanity.com
 guanaco.homeandgardenmakeover.com
 guanaco.redpixelthemes.com
@@ -62201,7 +62210,6 @@ hcg82f2b.com
 hcharbach.de
 hcheckingmyemail.com
 hcheckmyemail.co
-hchfug.org
 hchlqx.ghbass.com
 hchrmain.112.2o7.net
 hcjpbc.intouchweekly.com
@@ -62771,7 +62779,6 @@ hexun.com
 hexus.uk.intellitxt.com
 hexusads.fluent.ltd.uk
 hey-brazil.net
-hey-case.com
 hey.lt
 heyad.xyz
 heygamersnort.at
@@ -64582,6 +64589,7 @@ hunger.xyz
 hungergame.com
 hungerundo.com
 hungfei.com
+hunggiang.vn
 hungpol.pl
 hungrrybaby.com
 hungrygrizzly.com
@@ -71336,7 +71344,6 @@ jonnylinks.com
 jonpoor.com
 jonquilpapered.com
 jonsonsbabyy.com
-jonstrumpf.com
 jonysource.com
 jonzos.cashconverters.es
 joobuste.com
@@ -74112,7 +74119,6 @@ landslidechoreloft.com
 landsnail.bindle.io
 landstar.actonservice.com
 landstofree.com
-landtech.tw
 landwirt.oewabox.at
 laneconews.com
 langillesmetalrecycling.com
@@ -74717,7 +74723,6 @@ leech.stargate-project.de
 leechiza.net
 leeenterprises.112.2o7.net
 leefmylife.info
-leelakrishnamobiles.com
 leenlife.com.pl
 leeryabdomencares.com
 leerymeasurejam.com
@@ -78354,6 +78359,7 @@ m3.doubleclick.net
 m3.es.2mdn.net
 m3.fi.2mdn.net
 m3.fr.2mdn.net
+m3.hiterima.ru
 m3.it.2mdn.net
 m3.jp.2mdn.net
 m3.net
@@ -78921,6 +78927,7 @@ mail.moorepay.co.uk
 mail.myiris.com
 mail.myspace.com
 mail.nsa.co.th
+mail.oremyouthcycling.com
 mail.partner.net.daraz.com
 mail.pmo.ac.cn
 mail.poker.cm
@@ -79171,6 +79178,7 @@ mammut-polska.com
 mammutpolska.net
 mamydirect.com
 man-live.ru
+man.wpk12.techdigi.dev
 man1fest.com
 manage-lib-ln-2.net.daraz.com
 manage.adtima.vn
@@ -85476,7 +85484,6 @@ moderka-sklep.pl
 moderned.club
 modernempire.com
 moderningvigil.pro
-modernmanna.org
 modernpricing.com
 modernus.is
 modes.taboola.com
@@ -86304,6 +86311,7 @@ mrfindalot.com
 mrgugu.com
 mrjb7hvcks.com
 mrjeweller.us
+mrjoeriley.com
 mrketinginfopl.com
 mrksys.com
 mrkt.it
@@ -90128,6 +90136,7 @@ nicorette.co.kr
 nicsorts-accarade.com
 nictelroalps.com
 niddabeilles.com
+nidoeastchina.org
 niebezpieczne-24.dnsrobotuptime.ru
 niebojsieryzykowacc.website
 niechcesiewymadrrzac.cyou
@@ -92090,6 +92099,7 @@ observantice.com
 observare.de
 observationtable.com
 observativus.com
+observatoriofieg.com.br
 observe.aniview.com
 observer.advertserve.com
 observeroffended.com
@@ -96905,7 +96915,6 @@ pata.ero-advertising.com
 patagonia.122.2o7.net
 patagoniaskleppolska.com
 patagoniawyprzedaz.com
-pataphysics.net.au
 pataraha.com
 patch-d.openx.net
 patch2.51lg.com
@@ -98665,7 +98674,6 @@ pilgrimarym.club
 pilkanozna.yolasite.com
 pilkgrtf.oaqjwapqdho.com
 pillarinvadebroke.com
-pillbiz.devprojeto.com.br
 pillendienst.com
 pillenpalast.com
 pilli.com
@@ -103223,6 +103231,7 @@ proxyjs.luminatinet.com
 proxylist.com.ru
 proxymedia.woopic.com.poolm.multis.fti.net
 proxypious.com
+proyectocoder.tk
 prp.adtima.vn
 prp1.moengage.com
 prpops.com
@@ -115117,7 +115126,6 @@ shafou.com
 shaftalong.com
 shaggan.website
 shaggytank.com
-shaheentbfoundation.com
 shahikhana.cstdevs.com
 shahu66.com
 shaidolt.com
@@ -115759,6 +115767,7 @@ sicil.info
 sickmakes.com
 sicksmash.com
 sicksparkle.com
+sicse.com.co
 sictalk.com
 sid.nordstrom.com
 side.mythiell.com
@@ -124851,6 +124860,7 @@ surebaby.us.intellitxt.com
 sureflashelusive.com
 suregod77.wixsite.com
 surehits.com
+surejob.ca
 suresafe1.adsovo.com
 surf-town.net
 surf.nbcuni.com
@@ -125624,7 +125634,6 @@ systerwithing.info
 systracking.admicro.vn
 systweak.com
 sysune.com
-sysven.net
 syvah.net
 syyycc.com
 syzs.qq.com
@@ -128164,6 +128173,7 @@ theloungenet.com
 thelovebucks.com
 themacuser.org
 themanroom.us.intellitxt.com
+themansionkasauli.com
 themaplemethod.com
 themarketlimited.com
 themarshallreport.wordpress.com
@@ -132360,7 +132370,6 @@ trainerstorunshoes.uk.com
 training.linkedin.com
 training.pardot.com
 training.sitegiant.info
-trainingcompanysa.co.za
 trainingeme.com
 trainspersuasiveknitting.com
 traintiffs.website
@@ -134047,6 +134056,7 @@ ubjectsandie.biz
 ubloger.com
 ublretailerdemo.cstdevs.com
 ublrfs.com
+ublue.xyz
 ubm-us.net
 ubm.tt.omtrdc.net
 ubmcmm.baidustatic.com
@@ -148405,6 +148415,7 @@ www.duiwt2cohxq6z.cloudfront.net
 www.duk4hvro5c2y2.cloudfront.net
 www.dulaiduapp.com
 www.dulawa.pl
+www.dulich360.net
 www.dultrasolutions.duckdns.org
 www.duniavirtual.com
 www.dunlop.force9.co.uk
@@ -149255,6 +149266,7 @@ www.fargonpozyczki.pl
 www.farid-nono.blogspot.com
 www.farmafit.it
 www.farnley.money-for-you-2021.ru
+www.farsabeans.com
 www.fartuchy-kuchenne.pl
 www.faryzeusz.pl
 www.fasbox.org
@@ -149722,6 +149734,7 @@ www.fra19.plus.com
 www.fragrano.pl
 www.fraktal-trader.pl
 www.framar.plus.com
+www.framedphotos.co.uk
 www.frankkoch.club
 www.franklikeme.blogspot.com
 www.frant.frantinvest.site
@@ -160159,6 +160172,7 @@ www.szpieg.cyou
 www.szpilki-na-giewoncie.blogspot.com
 www.szpital-covid.greendolarbag.com
 www.szpital-covid.waw.pl
+www.szsygs.com
 www.sztchr.cn
 www.szukajmysie.eu
 www.szukammysuckesu.online
@@ -160456,6 +160470,7 @@ www.thebigoutdoors.co.uk
 www.thebitcoins-pro.financialmarketsworld.com
 www.thebitqtapp.com
 www.thebugs.ws
+www.thecasinobonuscodes.com
 www.thecatsmeow-andrea.blogspot.com
 www.thecolorofcalm.com
 www.thecommonsenseshow.com
@@ -162375,6 +162390,7 @@ www.xinpost.id-9436.me
 www.xiti.com
 www.xl-rank.com
 www.xl-trk.com
+www.xlevel.com.ec
 www.xmeeting.com
 www.xmlgrab.com
 www.xmtrading.com
@@ -164688,6 +164704,7 @@ xn--os-g7s.com
 xn--ox-xqa.pl
 xn--pasaer-spb.pl
 xn--plonex-6va6c.com
+xn--polimerbizmimarlk-rvc.com
 xn--polniex-ex4c.com
 xn--polniex-n0a.com
 xn--polniex-s1a.com
