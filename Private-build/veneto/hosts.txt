@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 713306 Rules
+# Rule Counter : 713305 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-20 12:19:45.647056+00:00
+# Compiled Date : 2021-08-21 00:37:21.117542+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -228939,7 +228939,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 err.da.hunantv.com
 0.0.0.0 err.ifengcloud.ifeng.com
 0.0.0.0 err.izooto.com
-0.0.0.0 err.lolipop.jp
 0.0.0.0 err.mmtro.com
 0.0.0.0 err.rambler.ru
 0.0.0.0 err099.tk

@@ -1,12 +1,12 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 713306 Rules
+; Rule Counter : 713305 Rules
 ; Format : RPZ
 ; Type : Blocklist
 ; Version : VENETO
 ; Licenses : MIT
-; Compiled Date : 2021-08-20 12:19:45.645716+00:00
+; Compiled Date : 2021-08-21 00:37:21.116218+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -457844,8 +457844,6 @@ err.ifengcloud.ifeng.com CNAME .
 *.err.ifengcloud.ifeng.com CNAME .
 err.izooto.com CNAME .
 *.err.izooto.com CNAME .
-err.lolipop.jp CNAME .
-*.err.lolipop.jp CNAME .
 err.mmtro.com CNAME .
 *.err.mmtro.com CNAME .
 err.rambler.ru CNAME .

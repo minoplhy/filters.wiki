@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 713306 Rules
+! Rule Counter : 713305 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : VENETO
 ! Licenses : MIT
-! Compiled Date : 2021-08-20 12:19:45.647723+00:00
+! Compiled Date : 2021-08-21 00:37:21.118256+00:00
 
 ||0-0-----------------------------------------------------------0.com^ 
 ||0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info^ 
@@ -228924,7 +228924,6 @@
 ||err.da.hunantv.com^ 
 ||err.ifengcloud.ifeng.com^ 
 ||err.izooto.com^ 
-||err.lolipop.jp^ 
 ||err.mmtro.com^ 
 ||err.rambler.ru^ 
 ||err099.tk^ 

@@ -6,7 +6,7 @@
 # Type : Allowlist
 # Version : Allowlist
 # Licenses : MIT
-# Compiled Date : 2021-08-20 12:19:45.646474+00:00
+# Compiled Date : 2021-08-21 00:37:21.116955+00:00
 
 *.gvt1.com
 *.play.googleapis.com
@@ -1146,7 +1146,7 @@ api-v2.soundcloud.com
 api-widget.soundcloud.com
 api-widget.x.sndcdn.com
 api-x.sonymobile.com
-api..coinmama.com
+api.coinmama.com
 api.account.adobe.com
 api.account.xiaomi
 api.account.xiaomi.com

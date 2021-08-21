@@ -6,7 +6,7 @@
 ; Type : Allowlist
 ; Version : Allowlist
 ; Licenses : MIT
-; Compiled Date : 2021-08-20 12:19:45.645716+00:00
+; Compiled Date : 2021-08-21 00:37:21.116218+00:00
 
 *.gvt1.com CNAME rpz-passthru.
 *.play.googleapis.com CNAME rpz-passthru.
@@ -1146,7 +1146,7 @@ api-v2.soundcloud.com CNAME rpz-passthru.
 api-widget.soundcloud.com CNAME rpz-passthru.
 api-widget.x.sndcdn.com CNAME rpz-passthru.
 api-x.sonymobile.com CNAME rpz-passthru.
-api..coinmama.com CNAME rpz-passthru.
+api.coinmama.com CNAME rpz-passthru.
 api.account.adobe.com CNAME rpz-passthru.
 api.account.xiaomi CNAME rpz-passthru.
 api.account.xiaomi.com CNAME rpz-passthru.
