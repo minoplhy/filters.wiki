@@ -6,7 +6,7 @@
 ; Type : Allowlist
 ; Version : Allowlist
 ; Licenses : MIT
-; Compiled Date : 2021-08-21 00:37:21.116218+00:00
+; Compiled Date : 2021-08-21 05:59:27.515572+00:00
 
 *.gvt1.com CNAME rpz-passthru.
 *.play.googleapis.com CNAME rpz-passthru.
