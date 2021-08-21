@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 167468 Rules
+! Rule Counter : 167442 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-21 13:17:46.114699+00:00
+! Compiled Date : 2021-08-21 15:11:36.583934+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -9176,7 +9176,6 @@
 ||admiredebt.info^ 
 ||admission.iilm.edu^ 
 ||admission.net^ 
-||admissioncrackers.com^ 
 ||admissions.easterncollege.ca^ 
 ||admissions.setonhill.edu^ 
 ||admissions.taylor.edu^ 
@@ -16578,7 +16577,6 @@
 ||alea6badb.com^ 
 ||aleassbun.site^ 
 ||aleciezko.icu^ 
-||alecoprodutor.com.br^ 
 ||aledostawa.org^ 
 ||alef.ir^ 
 ||alefrfobkoxbgaf.com^ 
@@ -21106,7 +21104,6 @@
 ||app.yesware.com^ 
 ||app.yesware.com.herokudns.com^ 
 ||app.yieldify.com^ 
-||app.yuejuzhupai.com^ 
 ||app001.dl.dtiserv2.com^ 
 ||app01.nodes.gslb.mi-idc.com^ 
 ||app02.nodes.gslb.mi-idc.com^ 
@@ -23596,7 +23593,6 @@
 ||azbusinessdaily.com^ 
 ||azcatholictribune.com^ 
 ||azcentra.app.ur.gcion.com^ 
-||azconstructora.tk^ 
 ||aze0.dmp.leclerc^ 
 ||azera-s014.com^ 
 ||azeriondigital.com^ 
@@ -24334,7 +24330,6 @@
 ||bang-4-buck.com^ 
 ||bang-hotties.com^ 
 ||bangalerts.com^ 
-||bangalorestrokesupport.com^ 
 ||bangbang521.com^ 
 ||bangdom.com^ 
 ||bangkok-orchids.com^ 
@@ -25910,7 +25905,6 @@
 ||beringer.actonservice.com^ 
 ||beringmedia.com^ 
 ||berita9.co^ 
-||berkat.co.id^ 
 ||berkeleyleader.com^ 
 ||berkesteermaster.com^ 
 ||berkleynude.ca.tt^ 
@@ -26302,6 +26296,7 @@
 ||betkanyon100.com^ 
 ||betnoctowlor.com^ 
 ||betokendolous.com^ 
+||betolove.kc-art.com^ 
 ||betonpolite.com^ 
 ||betotodilea.com^ 
 ||betotodileon.com^ 
@@ -26635,6 +26630,7 @@
 ||big-hot-men1.com^ 
 ||big-prizes-place7.life^ 
 ||big.bilibili.com^ 
+||big4eg.com^ 
 ||big6q4y2oy.ru^ 
 ||bigabid.com^ 
 ||bigabidserv.com^ 
@@ -28080,7 +28076,6 @@
 ||booby.deanyeong.com^ 
 ||boodlewrite.com^ 
 ||book.flnet.org^ 
-||book.readonbd.com^ 
 ||bookblob.com^ 
 ||bookbudd.com^ 
 ||bookbugg.com^ 
@@ -29160,7 +29155,6 @@
 ||bumblecash.com^ 
 ||bumerang.hurriyet.com.tr^ 
 ||bumerangshowsites.hurriyet.com.tr^ 
-||bumiloka.com^ 
 ||bumlam.com^ 
 ||bumpin.com^ 
 ||bumpshack.us.intellitxt.com^ 
@@ -35074,7 +35068,6 @@
 ||club-of-prize.life^ 
 ||club-search.com^ 
 ||club.cmcm.com^ 
-||club.pobedimautism.ru^ 
 ||club4you.pl^ 
 ||clubedoestudante.net.br^ 
 ||clubesaudedeassinatura.com.br^ 
@@ -36269,6 +36262,7 @@
 ||community.allhiphop.com^ 
 ||community.joinclubhouse.com^ 
 ||community.linkedin.com^ 
+||community.reimclub.com^ 
 ||community.service.signalr.net^ 
 ||community.thedailyshow.com^ 
 ||communityadvertising.org^ 
@@ -42175,7 +42169,6 @@
 ||data.bioplanet.be^ 
 ||data.campaign.prenatal.com^ 
 ||data.campaign.toyscenter.it^ 
-||data.cdevelop.org^ 
 ||data.cdnbasket.net^ 
 ||data.clickocean.io^ 
 ||data.cloudian.com^ 
@@ -50316,7 +50309,6 @@
 ||eriesfrequen.club^ 
 ||erihj.com^ 
 ||eringassumpt.club^ 
-||erinhuangw.com^ 
 ||eriniquep.club^ 
 ||eriodordedl.biz^ 
 ||erisasolutions.com^ 
@@ -53518,7 +53510,6 @@
 ||files.freedownloadmanager.org^ 
 ||files.getfishbowl.com^ 
 ||files.pbgiris.com^ 
-||files.regu.moe^ 
 ||files.tailsweep.com^ 
 ||files.talkative.uk^ 
 ||files.weatherstudio.com^ 
@@ -56046,6 +56037,7 @@
 ||fxmdjr.saita-puls.com^ 
 ||fxmdjr.yogajournal.jp^ 
 ||fxnzw.com^ 
+||fxpercel.com^ 
 ||fxpoint.co^ 
 ||fxreviewsonline.com^ 
 ||fxsmash.xyz^ 
@@ -61333,7 +61325,6 @@
 ||gu.dyntrk.com^ 
 ||gu.twimg.com^ 
 ||gu7socdn.txxx.com^ 
-||guaikavideo.cn^ 
 ||guan.domainnamesanity.com^ 
 ||guanaco.homeandgardenmakeover.com^ 
 ||guanaco.redpixelthemes.com^ 
@@ -64591,7 +64582,6 @@
 ||hungergame.com^ 
 ||hungerundo.com^ 
 ||hungfei.com^ 
-||hunggiang.vn^ 
 ||hungpol.pl^ 
 ||hungrrybaby.com^ 
 ||hungrygrizzly.com^ 
@@ -72272,6 +72262,7 @@
 ||kantarmedia.com^ 
 ||kantartns.lt^ 
 ||kantiwl.com^ 
+||kantor91.test-joon.cz^ 
 ||kantorfrank.pl^ 
 ||kanzlei-borchers.de^ 
 ||kapilary.pl^ 
@@ -78930,7 +78921,6 @@
 ||mail.myiris.com^ 
 ||mail.myspace.com^ 
 ||mail.nsa.co.th^ 
-||mail.oremyouthcycling.com^ 
 ||mail.partner.net.daraz.com^ 
 ||mail.pmo.ac.cn^ 
 ||mail.poker.cm^ 
@@ -79424,7 +79414,6 @@
 ||marginelite.com^ 
 ||margohack.za.pl^ 
 ||mari4norm.com^ 
-||maria.mariakorinthiou.gr^ 
 ||mariacasino.com^ 
 ||mariaharrison1.blogspot.com^ 
 ||marian-wasilewski.pl^ 
@@ -80452,6 +80441,7 @@
 ||material.lionmobi.com^ 
 ||material.mediav.com^ 
 ||materialescantu.com^ 
+||materialesmanzanillo.com^ 
 ||materialexample.com^ 
 ||materialisticfan.com^ 
 ||materialisticinformal.com^ 
@@ -81123,7 +81113,6 @@
 ||mealaddition.com^ 
 ||mealparameter.com^ 
 ||mealrentyard.com^ 
-||meals.pispacetr.com^ 
 ||mean.thinkerwealth.com^ 
 ||meancirclebaptize.com^ 
 ||meanclottedbent.com^ 
@@ -85487,6 +85476,7 @@
 ||moderned.club^ 
 ||modernempire.com^ 
 ||moderningvigil.pro^ 
+||modernmanna.org^ 
 ||modernpricing.com^ 
 ||modernus.is^ 
 ||modes.taboola.com^ 
@@ -86314,7 +86304,6 @@
 ||mrgugu.com^ 
 ||mrjb7hvcks.com^ 
 ||mrjeweller.us^ 
-||mrjoeriley.com^ 
 ||mrketinginfopl.com^ 
 ||mrksys.com^ 
 ||mrkt.it^ 
@@ -90139,7 +90128,6 @@
 ||nicsorts-accarade.com^ 
 ||nictelroalps.com^ 
 ||niddabeilles.com^ 
-||nidoeastchina.org^ 
 ||niebezpieczne-24.dnsrobotuptime.ru^ 
 ||niebojsieryzykowacc.website^ 
 ||niechcesiewymadrrzac.cyou^ 
@@ -92102,7 +92090,6 @@
 ||observare.de^ 
 ||observationtable.com^ 
 ||observativus.com^ 
-||observatoriofieg.com.br^ 
 ||observe.aniview.com^ 
 ||observer.advertserve.com^ 
 ||observeroffended.com^ 
@@ -97504,7 +97491,6 @@
 ||pcper.us.intellitxt.com^ 
 ||pcperformer.com^ 
 ||pcpitstop.com^ 
-||pcpremium.pl^ 
 ||pcprivacysoftware.com^ 
 ||pcpro.uk.intellitxt.com^ 
 ||pcprotect.com^ 
@@ -103237,7 +103223,6 @@
 ||proxylist.com.ru^ 
 ||proxymedia.woopic.com.poolm.multis.fti.net^ 
 ||proxypious.com^ 
-||proyectocoder.tk^ 
 ||prp.adtima.vn^ 
 ||prp1.moengage.com^ 
 ||prpops.com^ 
@@ -124866,7 +124851,6 @@
 ||sureflashelusive.com^ 
 ||suregod77.wixsite.com^ 
 ||surehits.com^ 
-||surejob.ca^ 
 ||suresafe1.adsovo.com^ 
 ||surf-town.net^ 
 ||surf.nbcuni.com^ 
@@ -125844,6 +125828,7 @@
 ||t.grtyb.com^ 
 ||t.grtyo.com^ 
 ||t.h5data.com^ 
+||t.honker.info^ 
 ||t.hrtya.com^ 
 ||t.hrtye.com^ 
 ||t.hrtyj.com^ 
@@ -127486,7 +127471,6 @@
 ||temails.com^ 
 ||teman.com.ua^ 
 ||tematjuzruszony.online^ 
-||tembagaprimaart.id^ 
 ||temelio.com^ 
 ||temp.163.com^ 
 ||temp.adzerver.com^ 
@@ -128180,7 +128164,6 @@
 ||thelovebucks.com^ 
 ||themacuser.org^ 
 ||themanroom.us.intellitxt.com^ 
-||themansionkasauli.com^ 
 ||themaplemethod.com^ 
 ||themarketlimited.com^ 
 ||themarshallreport.wordpress.com^ 
@@ -134064,7 +134047,6 @@
 ||ubloger.com^ 
 ||ublretailerdemo.cstdevs.com^ 
 ||ublrfs.com^ 
-||ublue.xyz^ 
 ||ubm-us.net^ 
 ||ubm.tt.omtrdc.net^ 
 ||ubmcmm.baidustatic.com^ 
@@ -140451,6 +140433,7 @@
 ||whisperingbadge.com^ 
 ||whisperingcrib.com^ 
 ||whisperofisaak.com^ 
+||whispers2reflections.com^ 
 ||whistlemonument.com^ 
 ||whistlingenrapturereprint.com^ 
 ||white-eyes.com^ 
@@ -141145,6 +141128,7 @@
 ||wishabi.com^ 
 ||wishdownget.com^ 
 ||wishenger.com^ 
+||wishesconcierge.com^ 
 ||wishjus.com^ 
 ||wishlifewerebetta.blogspot.com^ 
 ||wishloop.com^ 
@@ -143884,7 +143868,6 @@
 ||www.all-best-prizes2020.com^ 
 ||www.all-in-company.com^ 
 ||www.all-internet-security.com^ 
-||www.all-one-210.com^ 
 ||www.all-player.pl^ 
 ||www.all-prizes-2020.com^ 
 ||www.all-tube.pl^ 
@@ -145362,7 +145345,6 @@
 ||www.bulkclicks.com^ 
 ||www.bulkgoo.net^ 
 ||www.bulletads.com^ 
-||www.bultra.com.br^ 
 ||www.bulux.store^ 
 ||www.bumerang.cc^ 
 ||www.bunclok.pl^ 
@@ -145913,7 +145895,6 @@
 ||www.clarkswyprzedaz.com^ 
 ||www.clashmediausa.com^ 
 ||www.class.xstarmovie21.com^ 
-||www.classicbuilthomes.info^ 
 ||www.classicequipment.com^ 
 ||www.classiclimb.com^ 
 ||www.classifieds1000.com^ 
@@ -148424,7 +148405,6 @@
 ||www.duk4hvro5c2y2.cloudfront.net^ 
 ||www.dulaiduapp.com^ 
 ||www.dulawa.pl^ 
-||www.dulich360.net^ 
 ||www.dultrasolutions.duckdns.org^ 
 ||www.duniavirtual.com^ 
 ||www.dunlop.force9.co.uk^ 
@@ -149275,7 +149255,6 @@
 ||www.farid-nono.blogspot.com^ 
 ||www.farmafit.it^ 
 ||www.farnley.money-for-you-2021.ru^ 
-||www.farsabeans.com^ 
 ||www.fartuchy-kuchenne.pl^ 
 ||www.faryzeusz.pl^ 
 ||www.fasbox.org^ 
@@ -149743,7 +149722,6 @@
 ||www.fragrano.pl^ 
 ||www.fraktal-trader.pl^ 
 ||www.framar.plus.com^ 
-||www.framedphotos.co.uk^ 
 ||www.frankkoch.club^ 
 ||www.franklikeme.blogspot.com^ 
 ||www.frant.frantinvest.site^ 
@@ -151998,7 +151976,6 @@
 ||www.interactivetrade.com^ 
 ||www.interesujacewyddarzenie.cyou^ 
 ||www.interesujsiebiznes24.space^ 
-||www.intergraphics-students.gr^ 
 ||www.intergsm.pl^ 
 ||www.interia-24-pl.livejournal.com^ 
 ||www.interia-ek.ru^ 
@@ -152511,7 +152488,6 @@
 ||www.katieweightlossdiary.blogspot.com^ 
 ||www.katowice.ru^ 
 ||www.katrinathephanter.blogspot.com^ 
-||www.katsadouras.com^ 
 ||www.kavaleto.gr^ 
 ||www.kayastylowetorebki.pl^ 
 ||www.kazaa.com^ 
@@ -153619,6 +153595,7 @@
 ||www.mandatoplac.net^ 
 ||www.mandfs.top^ 
 ||www.mandldental.com^ 
+||www.manebox.co.in^ 
 ||www.manga-news.com^ 
 ||www.mangayhentai.com^ 
 ||www.mangoads.vn^ 
@@ -154878,7 +154855,6 @@
 ||www.nosnore-pl.com^ 
 ||www.nospartenaires.com^ 
 ||www.not-zamosc.pl^ 
-||www.notamuzikaletleri.com^ 
 ||www.notariuszpetrus.pl^ 
 ||www.notariuszursus.pl^ 
 ||www.notatnik-poliglotki.pl^ 
@@ -159359,7 +159335,6 @@
 ||www.skinstrip.net^ 
 ||www.skinsycs.89.pl^ 
 ||www.skippyfile.com^ 
-||www.skkaa.gr^ 
 ||www.sklep-bio.pl^ 
 ||www.sklep-bobas.pl^ 
 ||www.sklep-colway.com^ 
@@ -162400,7 +162375,6 @@
 ||www.xiti.com^ 
 ||www.xl-rank.com^ 
 ||www.xl-trk.com^ 
-||www.xlevel.com.ec^ 
 ||www.xmeeting.com^ 
 ||www.xmlgrab.com^ 
 ||www.xmtrading.com^ 
@@ -164714,7 +164688,6 @@
 ||xn--ox-xqa.pl^ 
 ||xn--pasaer-spb.pl^ 
 ||xn--plonex-6va6c.com^ 
-||xn--polimerbizmimarlk-rvc.com^ 
 ||xn--polniex-ex4c.com^ 
 ||xn--polniex-n0a.com^ 
 ||xn--polniex-s1a.com^ 
@@ -167044,6 +167017,7 @@
 ||zippyzarp.net^ 
 ||zipservice.adalliance.io^ 
 ||zipshift.com^ 
+||zipshipit.com^ 
 ||zipstat.dk^ 
 ||zipzoomfly.122.2o7.net^ 
 ||ziraskunked.com^ 
