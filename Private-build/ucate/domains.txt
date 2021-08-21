@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 167610 Rules
+# Rule Counter : 167601 Rules
 # Format : Domains
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-21 05:59:27.516382+00:00
+# Compiled Date : 2021-08-21 06:23:55.538716+00:00
 
 0-0.fr
 0-24bpautomentes.hu
@@ -5423,7 +5423,6 @@ abbanreddy.com
 abbeyxxx.com
 abbi.io
 abblm.com
-abbmedikal.com
 abbot-news3.club
 abbp1.pw
 abbysfabricsandaccessories.com
@@ -8814,7 +8813,6 @@ adisnet.com
 adit-media.com
 aditcreation.com
 adithimedia.com
-adithimedia.memengers.com
 adition.com
 adition.de
 adition.net
@@ -16156,6 +16154,7 @@ aidspectacle.com
 aidsro.ostin.com
 aidstirring.com
 aiea6gaza.com
+aiecons.com
 aiegro-lokainle.xyz
 aieov.com
 aierudkaqwertyuiopski.xyz
@@ -25263,7 +25262,6 @@ bbcwsy.blacktyres.ru
 bbelements.com
 bbg.d1.sc.omtrdc.net
 bbg.sc.omtrdc.net
-bbia.co.uk
 bbin.ru
 bbkmby.4camping.cz
 bblhusg085sh.com
@@ -43916,7 +43914,6 @@ dexil.ru
 dexpredict.com
 dextersolutions.actonservice.com
 dexum.org
-dezcom.com
 dezf3o8j9jdt6.cloudfront.net
 dezisparum.com
 dezlbgu7bnlhf.cloudfront.net
@@ -46225,7 +46222,6 @@ drawnfrail.com
 drawnperink.com
 drawservant.com
 draydaisbitch.com
-drbaby.com.sa
 drc-group.net
 drda5yf9kgz5p.cloudfront.net
 drdavidcoppola.com
@@ -64705,7 +64701,6 @@ hunger.xyz
 hungergame.com
 hungerundo.com
 hungfei.com
-hunggiang.vn
 hungpol.pl
 hungrrybaby.com
 hungry-tesla.192-210-180-10.plesk.page
@@ -67436,6 +67431,7 @@ indo.autoads.asia
 indoads.xyz
 indochina.mangoads.vn
 indoleads.com
+indonesias.me
 indonesias.website
 indoprogress.co
 indorsetoken.com
@@ -72427,7 +72423,6 @@ kargodfpnew803390365855.s.moatpixel.com
 kargovideojstag.s.moatpixel.com
 karikubi.com
 karinablow.com
-karinanoeljewelry.com
 karinart.de
 karisma.evergage.com
 karlsred.site
@@ -74143,6 +74138,7 @@ lakn.org
 lakomlacen.com
 lakshmiwafered.cam
 lakusdvroa.com
+lalaboreria.com
 lalalove.ru
 lalande.iad-03.braze.com
 lalaping.com
@@ -95316,7 +95312,6 @@ orinks-prence.com
 orion.eyereturn.com
 orion.iad.appboy.com
 orion.platino.gov.ve
-orion445.com
 oriondigital.ru
 orionis.techradar.com
 orisapple.top
@@ -96347,7 +96342,6 @@ padspmz.com
 padsreds.com
 padstm.com
 padv.co.il
-paesuri.eu
 pafiilate.byethost32.com
 paflibnq.mamiyue.com.cn
 pafms.ocbc.com
@@ -97114,7 +97108,6 @@ pata.ero-advertising.com
 patagonia.122.2o7.net
 patagoniaskleppolska.com
 patagoniawyprzedaz.com
-pataphysics.net.au
 pataraha.com
 patch-d.openx.net
 patch2.51lg.com
@@ -104479,7 +104472,6 @@ pv4u.com
 pv60mj.webwave.dev
 pvc.zol.com.cn
 pvclouds.com
-pvcprinting.co.uk
 pvd.to
 pvipgaj.com
 pvjw5q.webwave.dev
@@ -115495,7 +115487,6 @@ sharing-is-caring.info
 shark.popdog.com
 sharkflowing.com
 sharkresist.com
-sharkrigs.com
 sharks.vn
 sharktop1.xyz
 sharoncarlislephotography.com
@@ -126092,7 +126083,6 @@ t.gotporn.com
 t.grtyb.com
 t.grtyo.com
 t.h5data.com
-t.honker.info
 t.hrtya.com
 t.hrtye.com
 t.hrtyj.com
@@ -134328,6 +134318,7 @@ ubrowsesearch.net
 ubt.eztravel.dev
 ubvsjh.pointtown.com
 ubxvdx.accuweather.com
+uc-56.ru
 uc-ap.yodo1api.com
 uc.atwola.com
 uc.cmcm.com
@@ -143268,7 +143259,6 @@ www.8si.ru
 www.8sms.in
 www.8sms.pw
 www.8sms.xyz
-www.8square.my
 www.8streams.com
 www.8ue9q7i.com
 www.8xv8.com
@@ -143779,7 +143769,6 @@ www.adylalahb.ru
 www.adzerk.com
 www.adzerk.net
 www.adzerk.s3.amazonaws.com
-www.aearth.com
 www.aederem.site
 www.aektschen.de
 www.aeqs.com
@@ -145507,6 +145496,7 @@ www.bulgariabg.com
 www.bulkclicks.com
 www.bulkgoo.net
 www.bulletads.com
+www.bultra.com.br
 www.bulux.store
 www.bumerang.cc
 www.bunclok.pl
@@ -146057,7 +146047,6 @@ www.clarkssklep.co
 www.clarkswyprzedaz.com
 www.clashmediausa.com
 www.class.xstarmovie21.com
-www.classicbuilthomes.info
 www.classicequipment.com
 www.classiclimb.com
 www.classifieds1000.com
@@ -148954,6 +148943,7 @@ www.empiresports.co
 www.empirikanet.com
 www.emptierbreak.xyz
 www.emrlogistics.com
+www.enc-tech.com
 www.encoretrade.ltd
 www.endtime.com
 www.enduringvision.com
@@ -149891,6 +149881,7 @@ www.fra19.plus.com
 www.fragrano.pl
 www.fraktal-trader.pl
 www.framar.plus.com
+www.framedphotos.co.uk
 www.frankkoch.club
 www.franklikeme.blogspot.com
 www.frant.frantinvest.site
