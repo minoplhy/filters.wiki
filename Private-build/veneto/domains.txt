@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 713305 Rules
+# Rule Counter : 713304 Rules
 # Format : Domains
 # Type : Blocklist
 # Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-21 07:32:34.274135+00:00
+# Compiled Date : 2021-08-21 13:17:46.113426+00:00
 
 0-0-----------------------------------------------------------0.com
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -531559,7 +531559,6 @@ royaltuna.com
 royalty11.ddns.net
 royaltyautoplaza.com
 royaltystaffing.org
-royalultimate.com
 royalvipcasino.ws
 royalwallpapers.com
 royalways.live

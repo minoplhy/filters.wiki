@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 713305 Rules
+# Rule Counter : 713304 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-21 07:32:34.274881+00:00
+# Compiled Date : 2021-08-21 13:17:46.114033+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -531574,7 +531574,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 royalty11.ddns.net
 0.0.0.0 royaltyautoplaza.com
 0.0.0.0 royaltystaffing.org
-0.0.0.0 royalultimate.com
 0.0.0.0 royalvipcasino.ws
 0.0.0.0 royalwallpapers.com
 0.0.0.0 royalways.live
