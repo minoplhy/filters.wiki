@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 167451 Rules
+! Rule Counter : 167440 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-21 16:48:22.684235+00:00
+! Compiled Date : 2021-08-21 17:09:00.502418+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -7921,7 +7921,6 @@
 ||ad999.biz^ 
 ||ad9digital.checkm8.com^ 
 ||ad_rta.sp.mbga.jp^ 
-||ada-saja.com^ 
 ||ada.baidu.com^ 
 ||adabra.com^ 
 ||adacado.com^ 
@@ -8790,6 +8789,7 @@
 ||adit-media.com^ 
 ||aditcreation.com^ 
 ||adithimedia.com^ 
+||adithimedia.memengers.com^ 
 ||adition.com^ 
 ||adition.de^ 
 ||adition.net^ 
@@ -15934,7 +15934,6 @@
 ||aggregateknowledge.com^ 
 ||aggregator.inquisitr.com^ 
 ||aggregator.lifedaily.com^ 
-||aggregatoricapaci.com^ 
 ||aggressiveracketscout.com^ 
 ||aghtag.tech^ 
 ||agicalleanor.club^ 
@@ -16127,6 +16126,7 @@
 ||aidsro.ostin.com^ 
 ||aidstirring.com^ 
 ||aiea6gaza.com^ 
+||aiecons.com^ 
 ||aiegro-lokainle.xyz^ 
 ||aieov.com^ 
 ||aierudkaqwertyuiopski.xyz^ 
@@ -19441,7 +19441,6 @@
 ||animalsily.com^ 
 ||animaltoplist.com^ 
 ||animatedpopular.com^ 
-||animationinfinity.com^ 
 ||anime-jl.net^ 
 ||anime.flix-share.xyz^ 
 ||animehonpo.com^ 
@@ -19457,7 +19456,6 @@
 ||aniview.com^ 
 ||aniview.com.edgekey.net^ 
 ||anizajohan.blogspot.com^ 
-||anjasmara.xyz^ 
 ||ankaraa.icu^ 
 ||ankenyguide.com^ 
 ||ankexper.fun^ 
@@ -24331,6 +24329,7 @@
 ||bang-4-buck.com^ 
 ||bang-hotties.com^ 
 ||bangalerts.com^ 
+||bangalorestrokesupport.com^ 
 ||bangbang521.com^ 
 ||bangdom.com^ 
 ||bangkok-orchids.com^ 
@@ -26458,7 +26457,6 @@
 ||bh.namequery.com^ 
 ||bh3.net^ 
 ||bhajoo.000webhostapp.com^ 
-||bharathhosting.com^ 
 ||bharattimeslive.com^ 
 ||bhba.org^ 
 ||bhclicks.com^ 
@@ -28077,7 +28075,6 @@
 ||booby.deanyeong.com^ 
 ||boodlewrite.com^ 
 ||book.flnet.org^ 
-||book.readonbd.com^ 
 ||bookblob.com^ 
 ||bookbudd.com^ 
 ||bookbugg.com^ 
@@ -42172,7 +42169,6 @@
 ||data.bioplanet.be^ 
 ||data.campaign.prenatal.com^ 
 ||data.campaign.toyscenter.it^ 
-||data.cdevelop.org^ 
 ||data.cdnbasket.net^ 
 ||data.clickocean.io^ 
 ||data.cloudian.com^ 
@@ -45830,6 +45826,7 @@
 ||down.udashi.com^ 
 ||down.up1.uc.cn^ 
 ||down.us2.mclick.mobi^ 
+||down.webbora.com^ 
 ||down.winads.cn^ 
 ||down.xiazaidc.com^ 
 ||down.znshuru.com^ 
@@ -52079,7 +52076,6 @@
 ||f18085.privacy4browsers.com^ 
 ||f1f60d2ef1a4ed.com^ 
 ||f1racing.icu^ 
-||f1sol.com^ 
 ||f2.market.xiaomi.com^ 
 ||f2.novanet.vn^ 
 ||f2.p0y.com^ 
@@ -53042,6 +53038,7 @@
 ||fearpeaceoversight.com^ 
 ||fearsomeclients.com^ 
 ||feastofdilli.ca^ 
+||feastofdilli.com^ 
 ||feastoffortuna.com^ 
 ||feat-talent.com^ 
 ||feathersoverreact.com^ 
@@ -53905,6 +53902,7 @@
 ||firebrandleft.com^ 
 ||firebulletfan.com^ 
 ||firecash.org^ 
+||firecontrol.com.mx^ 
 ||firecpa.com^ 
 ||firefly-071591.s3.amazonaws.com^ 
 ||fireflyengagement.com^ 
@@ -56582,7 +56580,6 @@
 ||gannettwisconsin.us.intellitxt.com^ 
 ||ganon.yahoo.com^ 
 ||gaoguai.com^ 
-||gaoshenchina.com^ 
 ||gap.112.2o7.net^ 
 ||gapi.learnwithhomer.com^ 
 ||gapl.hit.gemius.pl^ 
@@ -61328,7 +61325,6 @@
 ||gu.dyntrk.com^ 
 ||gu.twimg.com^ 
 ||gu7socdn.txxx.com^ 
-||guaikavideo.cn^ 
 ||guan.domainnamesanity.com^ 
 ||guanaco.homeandgardenmakeover.com^ 
 ||guanaco.redpixelthemes.com^ 
@@ -62205,7 +62201,6 @@
 ||hcharbach.de^ 
 ||hcheckingmyemail.com^ 
 ||hcheckmyemail.co^ 
-||hchfug.org^ 
 ||hchlqx.ghbass.com^ 
 ||hchrmain.112.2o7.net^ 
 ||hcjpbc.intouchweekly.com^ 
@@ -64586,7 +64581,6 @@
 ||hungergame.com^ 
 ||hungerundo.com^ 
 ||hungfei.com^ 
-||hunggiang.vn^ 
 ||hungpol.pl^ 
 ||hungrrybaby.com^ 
 ||hungrygrizzly.com^ 
@@ -67312,6 +67306,7 @@
 ||indoads.xyz^ 
 ||indochina.mangoads.vn^ 
 ||indoleads.com^ 
+||indonesias.me^ 
 ||indonesias.website^ 
 ||indoprogress.co^ 
 ||indorsetoken.com^ 
@@ -74720,7 +74715,6 @@
 ||leechiza.net^ 
 ||leeenterprises.112.2o7.net^ 
 ||leefmylife.info^ 
-||leelakrishnamobiles.com^ 
 ||leenlife.com.pl^ 
 ||leeryabdomencares.com^ 
 ||leerymeasurejam.com^ 
@@ -78940,7 +78934,6 @@
 ||mail.tsinghua.edu.cn^ 
 ||mail.turing.com^ 
 ||mail.twitter.com^ 
-||mail.utahelderlaw.org^ 
 ||mail.wainvcom.duckdns.org^ 
 ||mail.yokogawa.com^ 
 ||mail.youcanoptout.com^ 
@@ -79176,7 +79169,6 @@
 ||mammutpolska.net^ 
 ||mamydirect.com^ 
 ||man-live.ru^ 
-||man.wpk12.techdigi.dev^ 
 ||man1fest.com^ 
 ||manage-lib-ln-2.net.daraz.com^ 
 ||manage.adtima.vn^ 
@@ -80447,7 +80439,6 @@
 ||material.lionmobi.com^ 
 ||material.mediav.com^ 
 ||materialescantu.com^ 
-||materialesmanzanillo.com^ 
 ||materialexample.com^ 
 ||materialisticfan.com^ 
 ||materialisticinformal.com^ 
@@ -88405,6 +88396,7 @@
 ||navegg.com^ 
 ||navek.by^ 
 ||naver-channela-h.smartmediarep.com^ 
+||naverainteriors.com^ 
 ||naveretoolmes.com^ 
 ||naverwebtoon-phinf.pstatic.net^ 
 ||navi-free.org.ru^ 
@@ -88634,7 +88626,6 @@
 ||nearbyad.com^ 
 ||nearbyme.io^ 
 ||nearestaxe.com^ 
-||nearsa.com^ 
 ||nearsales.in^ 
 ||nease.net^ 
 ||neatab.com^ 
@@ -92097,7 +92088,6 @@
 ||observare.de^ 
 ||observationtable.com^ 
 ||observativus.com^ 
-||observatoriofieg.com.br^ 
 ||observe.aniview.com^ 
 ||observer.advertserve.com^ 
 ||observeroffended.com^ 
@@ -94404,6 +94394,7 @@
 ||onomingco.fun^ 
 ||onoztg.ultimate-guitar.com^ 
 ||onplayandroidguncelleme.co.vu^ 
+||onpo-static.moudjib.com^ 
 ||onraltstor.com^ 
 ||onrt-stsdk.vivo.com.cn^ 
 ||onrt-stsdk.vivoglobal.com^ 
@@ -96912,6 +96903,7 @@
 ||patagonia.122.2o7.net^ 
 ||patagoniaskleppolska.com^ 
 ||patagoniawyprzedaz.com^ 
+||pataphysics.net.au^ 
 ||pataraha.com^ 
 ||patch-d.openx.net^ 
 ||patch2.51lg.com^ 
@@ -106529,6 +106521,7 @@
 ||recruit.112.2o7.net^ 
 ||recruitics.com^ 
 ||recruitingteachers.org^ 
+||recruitment.raystechserv.com^ 
 ||recs.engageya.com^ 
 ||recs.richrelevance.com^ 
 ||recs.shareaholic.com^ 
@@ -115274,7 +115267,6 @@
 ||shark.popdog.com^ 
 ||sharkflowing.com^ 
 ||sharkresist.com^ 
-||sharkrigs.com^ 
 ||sharks.vn^ 
 ||sharktop1.xyz^ 
 ||sharoncarlislephotography.com^ 
@@ -115764,6 +115756,7 @@
 ||sickmakes.com^ 
 ||sicksmash.com^ 
 ||sicksparkle.com^ 
+||sicse.com.co^ 
 ||sictalk.com^ 
 ||sid.nordstrom.com^ 
 ||side.mythiell.com^ 
@@ -125360,7 +125353,6 @@
 ||sxjfhh.thetimesherald.com^ 
 ||sxjfhh.usatoday.com^ 
 ||sxjump.uno^ 
-||sxmeichao.com^ 
 ||sxmxpm.nectarsleep.com^ 
 ||sxp.smartclip.net^ 
 ||sxuunews.pro^ 
@@ -127476,7 +127468,6 @@
 ||temails.com^ 
 ||teman.com.ua^ 
 ||tematjuzruszony.online^ 
-||tembagaprimaart.id^ 
 ||temelio.com^ 
 ||temp.163.com^ 
 ||temp.adzerver.com^ 
@@ -127746,7 +127737,6 @@
 ||testupdate.info^ 
 ||testupgrade.yourforcontentsplaysystems.icu^ 
 ||testus.info^ 
-||teteaffiche.stephanebillon.com^ 
 ||teterly.site^ 
 ||tetfer.com^ 
 ||tethered-realms.valorbuff.com^ 
@@ -132367,6 +132357,7 @@
 ||training.linkedin.com^ 
 ||training.pardot.com^ 
 ||training.sitegiant.info^ 
+||trainingcompanysa.co.za^ 
 ||trainingeme.com^ 
 ||trainspersuasiveknitting.com^ 
 ||traintiffs.website^ 
@@ -136565,7 +136556,6 @@
 ||vfhkljw5f6ss.com^ 
 ||vflyer.com^ 
 ||vfo.voyage-prive.co.uk^ 
-||vfocus.net^ 
 ||vfsglobal.fr^ 
 ||vftbnl.com^ 
 ||vfthr.com^ 
@@ -141135,6 +141125,7 @@
 ||wishabi.com^ 
 ||wishdownget.com^ 
 ||wishenger.com^ 
+||wishesconcierge.com^ 
 ||wishjus.com^ 
 ||wishlifewerebetta.blogspot.com^ 
 ||wishloop.com^ 
@@ -143112,7 +143103,6 @@
 ||www.8sms.in^ 
 ||www.8sms.pw^ 
 ||www.8sms.xyz^ 
-||www.8square.my^ 
 ||www.8streams.com^ 
 ||www.8ue9q7i.com^ 
 ||www.8xv8.com^ 
@@ -144602,7 +144592,6 @@
 ||www.balmanent.com^ 
 ||www.balnakiel.plus.com^ 
 ||www.balook.com^ 
-||www.bambooramagro.com^ 
 ||www.bamitrans.pl^ 
 ||www.bamperbolspb.ru^ 
 ||www.ban3ers.ero-advertising.com^ 
@@ -145351,6 +145340,7 @@
 ||www.bulkclicks.com^ 
 ||www.bulkgoo.net^ 
 ||www.bulletads.com^ 
+||www.bultra.com.br^ 
 ||www.bulux.store^ 
 ||www.bumerang.cc^ 
 ||www.bunclok.pl^ 
@@ -148794,6 +148784,7 @@
 ||www.empirikanet.com^ 
 ||www.emptierbreak.xyz^ 
 ||www.emrlogistics.com^ 
+||www.enc-tech.com^ 
 ||www.encoretrade.ltd^ 
 ||www.endtime.com^ 
 ||www.enduringvision.com^ 
@@ -149729,7 +149720,6 @@
 ||www.fragrano.pl^ 
 ||www.fraktal-trader.pl^ 
 ||www.framar.plus.com^ 
-||www.framedphotos.co.uk^ 
 ||www.frankkoch.club^ 
 ||www.franklikeme.blogspot.com^ 
 ||www.frant.frantinvest.site^ 
@@ -151289,6 +151279,7 @@
 ||www.idolight.net^ 
 ||www.idrct.com^ 
 ||www.idspaces.ero-advertising.com^ 
+||www.iedereengelukkig.com^ 
 ||www.ieginc.com^ 
 ||www.ielektronik.pl^ 
 ||www.ieplads.com^ 
@@ -154860,7 +154851,6 @@
 ||www.nosnore-pl.com^ 
 ||www.nospartenaires.com^ 
 ||www.not-zamosc.pl^ 
-||www.notamuzikaletleri.com^ 
 ||www.notariuszpetrus.pl^ 
 ||www.notariuszursus.pl^ 
 ||www.notatnik-poliglotki.pl^ 
@@ -158824,7 +158814,6 @@
 ||www.sapapartamenty.pl^ 
 ||www.sardynka.site^ 
 ||www.sarge05.plus.com^ 
-||www.sarl-entrain.fr^ 
 ||www.sasdiskcleaner.com^ 
 ||www.sasedi.xyz^ 
 ||www.sasiedzkagazeta.pl^ 

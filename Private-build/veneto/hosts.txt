@@ -6,7 +6,7 @@
 # Type : Blocklist
 # Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-21 16:48:22.683448+00:00
+# Compiled Date : 2021-08-21 17:09:00.501637+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
