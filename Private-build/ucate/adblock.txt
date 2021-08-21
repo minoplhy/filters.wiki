@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 167446 Rules
+! Rule Counter : 167448 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-21 15:59:47.553618+00:00
+! Compiled Date : 2021-08-21 16:14:12.566330+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -7921,6 +7921,7 @@
 ||ad999.biz^ 
 ||ad9digital.checkm8.com^ 
 ||ad_rta.sp.mbga.jp^ 
+||ada-saja.com^ 
 ||ada.baidu.com^ 
 ||adabra.com^ 
 ||adacado.com^ 
@@ -8789,7 +8790,6 @@
 ||adit-media.com^ 
 ||aditcreation.com^ 
 ||adithimedia.com^ 
-||adithimedia.memengers.com^ 
 ||adition.com^ 
 ||adition.de^ 
 ||adition.net^ 
@@ -9175,6 +9175,7 @@
 ||admiredebt.info^ 
 ||admission.iilm.edu^ 
 ||admission.net^ 
+||admissioncrackers.com^ 
 ||admissions.easterncollege.ca^ 
 ||admissions.setonhill.edu^ 
 ||admissions.taylor.edu^ 
@@ -19407,7 +19408,6 @@
 ||angerawkwardstricken.com^ 
 ||angiba.112.2o7.net^ 
 ||angielskibelchatow.pl^ 
-||angiesaesthetics.ca^ 
 ||angieslist.tt.omtrdc.net^ 
 ||angieslistpardot.angieslist.com^ 
 ||anglended.club^ 
@@ -19456,6 +19456,7 @@
 ||aniview.com^ 
 ||aniview.com.edgekey.net^ 
 ||anizajohan.blogspot.com^ 
+||anjasmara.xyz^ 
 ||ankaraa.icu^ 
 ||ankenyguide.com^ 
 ||ankexper.fun^ 
@@ -21467,6 +21468,7 @@
 ||apps5.oingo.com^ 
 ||apps9039.super-your-prize33.loan^ 
 ||appsanalytics.appideas.it^ 
+||appsanjorge.com^ 
 ||appsbnet-a.akamaihd.net^ 
 ||appscase.com^ 
 ||appscout.us.intellitxt.com^ 
@@ -24329,6 +24331,7 @@
 ||bang-4-buck.com^ 
 ||bang-hotties.com^ 
 ||bangalerts.com^ 
+||bangalorestrokesupport.com^ 
 ||bangbang521.com^ 
 ||bangdom.com^ 
 ||bangkok-orchids.com^ 
@@ -26456,7 +26459,6 @@
 ||bh.namequery.com^ 
 ||bh3.net^ 
 ||bhajoo.000webhostapp.com^ 
-||bharathhosting.com^ 
 ||bharattimeslive.com^ 
 ||bhba.org^ 
 ||bhclicks.com^ 
@@ -29139,7 +29141,6 @@
 ||bullgame.net^ 
 ||bullhouse.network^ 
 ||bullionyield.com^ 
-||bullpenbullies.org^ 
 ||bullseye-media.net^ 
 ||bullseye.backbeatmedia.com^ 
 ||bullseyemedia.in^ 
@@ -29155,7 +29156,6 @@
 ||bumblecash.com^ 
 ||bumerang.hurriyet.com.tr^ 
 ||bumerangshowsites.hurriyet.com.tr^ 
-||bumiloka.com^ 
 ||bumlam.com^ 
 ||bumpin.com^ 
 ||bumpshack.us.intellitxt.com^ 
@@ -30905,7 +30905,6 @@
 ||casalespinazzella.it^ 
 ||casalmedia.com^ 
 ||casamexicomo.com^ 
-||casavini.com.mt^ 
 ||cascadion.thermofisher.com^ 
 ||cascinamolinodellapaglia.it^ 
 ||case.clmbtech.com^ 
@@ -42170,6 +42169,7 @@
 ||data.bioplanet.be^ 
 ||data.campaign.prenatal.com^ 
 ||data.campaign.toyscenter.it^ 
+||data.cdevelop.org^ 
 ||data.cdnbasket.net^ 
 ||data.clickocean.io^ 
 ||data.cloudian.com^ 
@@ -45827,6 +45827,7 @@
 ||down.udashi.com^ 
 ||down.up1.uc.cn^ 
 ||down.us2.mclick.mobi^ 
+||down.webbora.com^ 
 ||down.winads.cn^ 
 ||down.xiazaidc.com^ 
 ||down.znshuru.com^ 
@@ -46142,7 +46143,6 @@
 ||drawnperink.com^ 
 ||drawservant.com^ 
 ||draydaisbitch.com^ 
-||drbaby.com.sa^ 
 ||drc-group.net^ 
 ||drda5yf9kgz5p.cloudfront.net^ 
 ||drdavidcoppola.com^ 
@@ -52690,6 +52690,7 @@
 ||fastfreeway.com^ 
 ||fastgg.net^ 
 ||fastgraphics.com^ 
+||fasthairregrowth.com^ 
 ||fastidiousenvoy.com^ 
 ||fasting.news^ 
 ||fastinternet.mobi^ 
@@ -53037,6 +53038,7 @@
 ||fearpeaceoversight.com^ 
 ||fearsomeclients.com^ 
 ||feastofdilli.ca^ 
+||feastofdilli.com^ 
 ||feastoffortuna.com^ 
 ||feat-talent.com^ 
 ||feathersoverreact.com^ 
@@ -53508,7 +53510,6 @@
 ||files.freedownloadmanager.org^ 
 ||files.getfishbowl.com^ 
 ||files.pbgiris.com^ 
-||files.regu.moe^ 
 ||files.tailsweep.com^ 
 ||files.talkative.uk^ 
 ||files.weatherstudio.com^ 
@@ -56578,6 +56579,7 @@
 ||gannettwisconsin.us.intellitxt.com^ 
 ||ganon.yahoo.com^ 
 ||gaoguai.com^ 
+||gaoshenchina.com^ 
 ||gap.112.2o7.net^ 
 ||gapi.learnwithhomer.com^ 
 ||gapl.hit.gemius.pl^ 
@@ -61323,7 +61325,6 @@
 ||gu.dyntrk.com^ 
 ||gu.twimg.com^ 
 ||gu7socdn.txxx.com^ 
-||guaikavideo.cn^ 
 ||guan.domainnamesanity.com^ 
 ||guanaco.homeandgardenmakeover.com^ 
 ||guanaco.redpixelthemes.com^ 
@@ -67307,6 +67308,7 @@
 ||indoads.xyz^ 
 ||indochina.mangoads.vn^ 
 ||indoleads.com^ 
+||indonesias.me^ 
 ||indonesias.website^ 
 ||indoprogress.co^ 
 ||indorsetoken.com^ 
@@ -72288,7 +72290,6 @@
 ||kargovideojstag.s.moatpixel.com^ 
 ||karikubi.com^ 
 ||karinablow.com^ 
-||karinanoeljewelry.com^ 
 ||karinart.de^ 
 ||karisma.evergage.com^ 
 ||karlsred.site^ 
@@ -78351,7 +78352,6 @@
 ||m3.es.2mdn.net^ 
 ||m3.fi.2mdn.net^ 
 ||m3.fr.2mdn.net^ 
-||m3.hiterima.ru^ 
 ||m3.it.2mdn.net^ 
 ||m3.jp.2mdn.net^ 
 ||m3.net^ 
@@ -79170,7 +79170,6 @@
 ||mammutpolska.net^ 
 ||mamydirect.com^ 
 ||man-live.ru^ 
-||man.wpk12.techdigi.dev^ 
 ||man1fest.com^ 
 ||manage-lib-ln-2.net.daraz.com^ 
 ||manage.adtima.vn^ 
@@ -80441,6 +80440,7 @@
 ||material.lionmobi.com^ 
 ||material.mediav.com^ 
 ||materialescantu.com^ 
+||materialesmanzanillo.com^ 
 ||materialexample.com^ 
 ||materialisticfan.com^ 
 ||materialisticinformal.com^ 
@@ -86303,7 +86303,6 @@
 ||mrgugu.com^ 
 ||mrjb7hvcks.com^ 
 ||mrjeweller.us^ 
-||mrjoeriley.com^ 
 ||mrketinginfopl.com^ 
 ||mrksys.com^ 
 ||mrkt.it^ 
@@ -88398,6 +88397,7 @@
 ||navegg.com^ 
 ||navek.by^ 
 ||naver-channela-h.smartmediarep.com^ 
+||naverainteriors.com^ 
 ||naveretoolmes.com^ 
 ||naverwebtoon-phinf.pstatic.net^ 
 ||navi-free.org.ru^ 
@@ -102978,6 +102978,7 @@
 ||protawe.com^ 
 ||protechasia.com^ 
 ||protecsee.site^ 
+||protect--your--assets.com^ 
 ||protect-ad.com^ 
 ||protect-ios.com^ 
 ||protect-x.com^ 
@@ -103221,6 +103222,7 @@
 ||proxylist.com.ru^ 
 ||proxymedia.woopic.com.poolm.multis.fti.net^ 
 ||proxypious.com^ 
+||proyectocoder.tk^ 
 ||prp.adtima.vn^ 
 ||prp1.moengage.com^ 
 ||prpops.com^ 
@@ -115437,7 +115439,6 @@
 ||shoesnight.xyz^ 
 ||shoestyle.pl^ 
 ||shoesvalley.cn^ 
-||shoethirst.com^ 
 ||shofteph.com^ 
 ||shokala.com^ 
 ||sholke.com^ 
@@ -125355,7 +125356,6 @@
 ||sxjfhh.thetimesherald.com^ 
 ||sxjfhh.usatoday.com^ 
 ||sxjump.uno^ 
-||sxmeichao.com^ 
 ||sxmxpm.nectarsleep.com^ 
 ||sxp.smartclip.net^ 
 ||sxuunews.pro^ 
@@ -127242,7 +127242,6 @@
 ||tei.ai^ 
 ||teijs.alcampo.es^ 
 ||teja8.kuikr.com^ 
-||tejanomusicawards.com^ 
 ||tejia.taobao.com^ 
 ||tekaners.com^ 
 ||tekerstreet10.live^ 
@@ -134047,6 +134046,7 @@
 ||ubloger.com^ 
 ||ublretailerdemo.cstdevs.com^ 
 ||ublrfs.com^ 
+||ublue.xyz^ 
 ||ubm-us.net^ 
 ||ubm.tt.omtrdc.net^ 
 ||ubmcmm.baidustatic.com^ 
@@ -140433,7 +140433,6 @@
 ||whisperingbadge.com^ 
 ||whisperingcrib.com^ 
 ||whisperofisaak.com^ 
-||whispers2reflections.com^ 
 ||whistlemonument.com^ 
 ||whistlingenrapturereprint.com^ 
 ||white-eyes.com^ 
@@ -147875,6 +147874,7 @@
 ||www.deu30xlzc2by3.cloudfront.net^ 
 ||www.dev.apps.co.pl^ 
 ||www.developer.team1global.com.au^ 
+||www.development.gloriadecor.com.pk^ 
 ||www.devenney.plus.com^ 
 ||www.devis-abri-de-piscine.fr^ 
 ||www.devon38.plus.com^ 
@@ -151286,7 +151286,6 @@
 ||www.idolight.net^ 
 ||www.idrct.com^ 
 ||www.idspaces.ero-advertising.com^ 
-||www.iedereengelukkig.com^ 
 ||www.ieginc.com^ 
 ||www.ielektronik.pl^ 
 ||www.ieplads.com^ 
@@ -152492,7 +152491,6 @@
 ||www.katieweightlossdiary.blogspot.com^ 
 ||www.katowice.ru^ 
 ||www.katrinathephanter.blogspot.com^ 
-||www.kavaleto.gr^ 
 ||www.kayastylowetorebki.pl^ 
 ||www.kazaa.com^ 
 ||www.kazdyjakoszaczyna.online^ 
@@ -160164,6 +160162,7 @@
 ||www.szpilki-na-giewoncie.blogspot.com^ 
 ||www.szpital-covid.greendolarbag.com^ 
 ||www.szpital-covid.waw.pl^ 
+||www.szsygs.com^ 
 ||www.sztchr.cn^ 
 ||www.szukajmysie.eu^ 
 ||www.szukammysuckesu.online^ 
@@ -160461,6 +160460,7 @@
 ||www.thebitcoins-pro.financialmarketsworld.com^ 
 ||www.thebitqtapp.com^ 
 ||www.thebugs.ws^ 
+||www.thecasinobonuscodes.com^ 
 ||www.thecatsmeow-andrea.blogspot.com^ 
 ||www.thecolorofcalm.com^ 
 ||www.thecommonsenseshow.com^ 
@@ -166135,6 +166135,7 @@
 ||yyu-news2.club^ 
 ||yz.4399fz.com^ 
 ||yzcpqa.gumtree.com^ 
+||yzkzixun.com^ 
 ||yzsnw.com^ 
 ||yzvpco.hfashionmall.com^ 
 ||yzxls.com^ 
@@ -167022,6 +167023,7 @@
 ||zippyzarp.net^ 
 ||zipservice.adalliance.io^ 
 ||zipshift.com^ 
+||zipshipit.com^ 
 ||zipstat.dk^ 
 ||zipzoomfly.122.2o7.net^ 
 ||ziraskunked.com^ 
