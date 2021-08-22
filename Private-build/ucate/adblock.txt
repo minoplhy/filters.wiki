@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 168956 Rules
+! Rule Counter : 168951 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-22 04:39:00.896857+00:00
+! Compiled Date : 2021-08-22 05:01:51.249659+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -218,7 +218,6 @@
 ||03p.info^ 
 ||03sms.in^ 
 ||03sms.xyz^ 
-||03y.cn^ 
 ||04-f-bmf.com^ 
 ||04.smsinformativo.com^ 
 ||04.static.xsf.ximxim.com^ 
@@ -16149,7 +16148,6 @@
 ||aidsro.ostin.com^ 
 ||aidstirring.com^ 
 ||aiea6gaza.com^ 
-||aiecons.com^ 
 ||aiegro-lokainle.xyz^ 
 ||aieov.com^ 
 ||aierudkaqwertyuiopski.xyz^ 
@@ -35782,6 +35780,7 @@
 ||coderoute.ma^ 
 ||coderturk.com^ 
 ||codertw.com^ 
+||codesignshirt.com^ 
 ||codesoftchina.com^ 
 ||codesour.com^ 
 ||codevexillium.org^ 
@@ -63865,7 +63864,6 @@
 ||henhaokanq.com^ 
 ||henhemnatorstold.pro^ 
 ||hennydemoed.nl^ 
-||henok.org^ 
 ||henricotimes.com^ 
 ||henryford.hrm.healthgrades.com^ 
 ||henrymakow.com^ 
@@ -66635,7 +66633,6 @@
 ||icloudcenter.online^ 
 ||icloudserv.com^ 
 ||iclsas.com^ 
-||icmarkets-zhg.cn^ 
 ||icmserver.net^ 
 ||icnlandings.ir^ 
 ||ico-bluzelle.com^ 
@@ -68541,7 +68538,6 @@
 ||indoads.xyz^ 
 ||indochina.mangoads.vn^ 
 ||indoleads.com^ 
-||indonesias.me^ 
 ||indonesias.website^ 
 ||indoprogress.co^ 
 ||indorsetoken.com^ 
@@ -71268,7 +71264,6 @@
 ||is.snssdk.com^ 
 ||is.snssdk.com.w.alikunlun.com^ 
 ||is2.websearch.com^ 
-||isaac.mikhailmotoringschool.com^ 
 ||isabelhumpert.de^ 
 ||isabellstudio.com.pl^ 
 ||isaca.sc.omtrdc.net^ 
@@ -74656,6 +74651,7 @@
 ||kreplytomy.fun^ 
 ||krill.jorijn.com^ 
 ||kriptoparatron.com^ 
+||krisbadminton.com^ 
 ||krishetrk.com^ 
 ||krishnapowers.com^ 
 ||krishnaw223.alphonso.tv^ 
@@ -77378,7 +77374,6 @@
 ||lmodr.biz^ 
 ||lmolgi47xy78.com^ 
 ||lmqh.ecoencomputer.com^ 
-||lms.cstdevs.com^ 
 ||lms.linkedin.com^ 
 ||lms.login2.in^ 
 ||lmvc1.vivatechnology.com^ 
@@ -86769,7 +86764,6 @@
 ||moderned.club^ 
 ||modernempire.com^ 
 ||moderningvigil.pro^ 
-||modernmanna.org^ 
 ||modernpricing.com^ 
 ||modernus.is^ 
 ||modes.taboola.com^ 
@@ -128675,6 +128669,7 @@
 ||tei.ai^ 
 ||teijs.alcampo.es^ 
 ||teja8.kuikr.com^ 
+||tejanomusicawards.com^ 
 ||tejia.taobao.com^ 
 ||tekaners.com^ 
 ||tekerstreet10.live^ 
@@ -129174,7 +129169,6 @@
 ||testupdate.info^ 
 ||testupgrade.yourforcontentsplaysystems.icu^ 
 ||testus.info^ 
-||teteaffiche.stephanebillon.com^ 
 ||teterly.site^ 
 ||tetfer.com^ 
 ||tethered-realms.valorbuff.com^ 
@@ -135267,7 +135261,6 @@
 ||txfryh.terra.com.br^ 
 ||txn.ingest.crittercism.com^ 
 ||txt2017.com^ 
-||txtheatreproductions.co.za^ 
 ||txtimpact.com^ 
 ||txtrek.net^ 
 ||txtrk.com^ 
@@ -142330,6 +142323,7 @@
 ||wildmatch.com^ 
 ||wildmaturesex.com^ 
 ||wildmistress.com^ 
+||wildnights.co.uk^ 
 ||wildoncam.com^ 
 ||wildtrust.mediadevstaging.com^ 
 ||wildxxxparties.com^ 
@@ -142590,7 +142584,6 @@
 ||wishabi.com^ 
 ||wishdownget.com^ 
 ||wishenger.com^ 
-||wishesconcierge.com^ 
 ||wishjus.com^ 
 ||wishlifewerebetta.blogspot.com^ 
 ||wishloop.com^ 
@@ -144569,7 +144562,6 @@
 ||www.8sms.in^ 
 ||www.8sms.pw^ 
 ||www.8sms.xyz^ 
-||www.8square.my^ 
 ||www.8streams.com^ 
 ||www.8ue9q7i.com^ 
 ||www.8xv8.com^ 
@@ -147365,6 +147357,7 @@
 ||www.clarkswyprzedaz.com^ 
 ||www.clashmediausa.com^ 
 ||www.class.xstarmovie21.com^ 
+||www.classicbuilthomes.info^ 
 ||www.classicequipment.com^ 
 ||www.classiclimb.com^ 
 ||www.classifieds1000.com^ 
@@ -151196,6 +151189,7 @@
 ||www.fragrano.pl^ 
 ||www.fraktal-trader.pl^ 
 ||www.framar.plus.com^ 
+||www.framedphotos.co.uk^ 
 ||www.frankkoch.club^ 
 ||www.franklikeme.blogspot.com^ 
 ||www.frant.frantinvest.site^ 
@@ -165826,6 +165820,7 @@
 ||xjp.wagbridge-lazada.alibaba-inc.com^ 
 ||xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com^ 
 ||xjp.wagbridge.taobao.com^ 
+||xk.996is.com^ 
 ||xk1.996is.com^ 
 ||xkddvf.gigantti.fi^ 
 ||xketil.com^ 

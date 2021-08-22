@@ -1,12 +1,12 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 168956 Rules
+; Rule Counter : 168951 Rules
 ; Format : RPZ
 ; Type : Blocklist
 ; Version : UCATE
 ; Licenses : MIT
-; Compiled Date : 2021-08-22 04:39:00.894041+00:00
+; Compiled Date : 2021-08-22 05:01:51.247402+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -432,8 +432,6 @@ $TTL 30
 *.03sms.in CNAME .
 03sms.xyz CNAME .
 *.03sms.xyz CNAME .
-03y.cn CNAME .
-*.03y.cn CNAME .
 04-f-bmf.com CNAME .
 *.04-f-bmf.com CNAME .
 04.smsinformativo.com CNAME .
@@ -32294,8 +32292,6 @@ aidstirring.com CNAME .
 *.aidstirring.com CNAME .
 aiea6gaza.com CNAME .
 *.aiea6gaza.com CNAME .
-aiecons.com CNAME .
-*.aiecons.com CNAME .
 aiegro-lokainle.xyz CNAME .
 *.aiegro-lokainle.xyz CNAME .
 aieov.com CNAME .
@@ -71560,6 +71556,8 @@ coderturk.com CNAME .
 *.coderturk.com CNAME .
 codertw.com CNAME .
 *.codertw.com CNAME .
+codesignshirt.com CNAME .
+*.codesignshirt.com CNAME .
 codesoftchina.com CNAME .
 *.codesoftchina.com CNAME .
 codesour.com CNAME .
@@ -127726,8 +127724,6 @@ henhemnatorstold.pro CNAME .
 *.henhemnatorstold.pro CNAME .
 hennydemoed.nl CNAME .
 *.hennydemoed.nl CNAME .
-henok.org CNAME .
-*.henok.org CNAME .
 henricotimes.com CNAME .
 *.henricotimes.com CNAME .
 henryford.hrm.healthgrades.com CNAME .
@@ -133266,8 +133262,6 @@ icloudserv.com CNAME .
 *.icloudserv.com CNAME .
 iclsas.com CNAME .
 *.iclsas.com CNAME .
-icmarkets-zhg.cn CNAME .
-*.icmarkets-zhg.cn CNAME .
 icmserver.net CNAME .
 *.icmserver.net CNAME .
 icnlandings.ir CNAME .
@@ -137078,8 +137072,6 @@ indochina.mangoads.vn CNAME .
 *.indochina.mangoads.vn CNAME .
 indoleads.com CNAME .
 *.indoleads.com CNAME .
-indonesias.me CNAME .
-*.indonesias.me CNAME .
 indonesias.website CNAME .
 *.indonesias.website CNAME .
 indoprogress.co CNAME .
@@ -142532,8 +142524,6 @@ is.snssdk.com.w.alikunlun.com CNAME .
 *.is.snssdk.com.w.alikunlun.com CNAME .
 is2.websearch.com CNAME .
 *.is2.websearch.com CNAME .
-isaac.mikhailmotoringschool.com CNAME .
-*.isaac.mikhailmotoringschool.com CNAME .
 isabelhumpert.de CNAME .
 *.isabelhumpert.de CNAME .
 isabellstudio.com.pl CNAME .
@@ -149308,6 +149298,8 @@ krill.jorijn.com CNAME .
 *.krill.jorijn.com CNAME .
 kriptoparatron.com CNAME .
 *.kriptoparatron.com CNAME .
+krisbadminton.com CNAME .
+*.krisbadminton.com CNAME .
 krishetrk.com CNAME .
 *.krishetrk.com CNAME .
 krishnapowers.com CNAME .
@@ -154752,8 +154744,6 @@ lmolgi47xy78.com CNAME .
 *.lmolgi47xy78.com CNAME .
 lmqh.ecoencomputer.com CNAME .
 *.lmqh.ecoencomputer.com CNAME .
-lms.cstdevs.com CNAME .
-*.lms.cstdevs.com CNAME .
 lms.linkedin.com CNAME .
 *.lms.linkedin.com CNAME .
 lms.login2.in CNAME .
@@ -173534,8 +173524,6 @@ modernempire.com CNAME .
 *.modernempire.com CNAME .
 moderningvigil.pro CNAME .
 *.moderningvigil.pro CNAME .
-modernmanna.org CNAME .
-*.modernmanna.org CNAME .
 modernpricing.com CNAME .
 *.modernpricing.com CNAME .
 modernus.is CNAME .
@@ -257346,6 +257334,8 @@ teijs.alcampo.es CNAME .
 *.teijs.alcampo.es CNAME .
 teja8.kuikr.com CNAME .
 *.teja8.kuikr.com CNAME .
+tejanomusicawards.com CNAME .
+*.tejanomusicawards.com CNAME .
 tejia.taobao.com CNAME .
 *.tejia.taobao.com CNAME .
 tekaners.com CNAME .
@@ -258344,8 +258334,6 @@ testupgrade.yourforcontentsplaysystems.icu CNAME .
 *.testupgrade.yourforcontentsplaysystems.icu CNAME .
 testus.info CNAME .
 *.testus.info CNAME .
-teteaffiche.stephanebillon.com CNAME .
-*.teteaffiche.stephanebillon.com CNAME .
 teterly.site CNAME .
 *.teterly.site CNAME .
 tetfer.com CNAME .
@@ -270530,8 +270518,6 @@ txn.ingest.crittercism.com CNAME .
 *.txn.ingest.crittercism.com CNAME .
 txt2017.com CNAME .
 *.txt2017.com CNAME .
-txtheatreproductions.co.za CNAME .
-*.txtheatreproductions.co.za CNAME .
 txtimpact.com CNAME .
 *.txtimpact.com CNAME .
 txtrek.net CNAME .
@@ -284656,6 +284642,8 @@ wildmaturesex.com CNAME .
 *.wildmaturesex.com CNAME .
 wildmistress.com CNAME .
 *.wildmistress.com CNAME .
+wildnights.co.uk CNAME .
+*.wildnights.co.uk CNAME .
 wildoncam.com CNAME .
 *.wildoncam.com CNAME .
 wildtrust.mediadevstaging.com CNAME .
@@ -285176,8 +285164,6 @@ wishdownget.com CNAME .
 *.wishdownget.com CNAME .
 wishenger.com CNAME .
 *.wishenger.com CNAME .
-wishesconcierge.com CNAME .
-*.wishesconcierge.com CNAME .
 wishjus.com CNAME .
 *.wishjus.com CNAME .
 wishlifewerebetta.blogspot.com CNAME .
@@ -289134,8 +289120,6 @@ www.8sms.pw CNAME .
 *.www.8sms.pw CNAME .
 www.8sms.xyz CNAME .
 *.www.8sms.xyz CNAME .
-www.8square.my CNAME .
-*.www.8square.my CNAME .
 www.8streams.com CNAME .
 *.www.8streams.com CNAME .
 www.8ue9q7i.com CNAME .
@@ -294726,6 +294710,8 @@ www.clashmediausa.com CNAME .
 *.www.clashmediausa.com CNAME .
 www.class.xstarmovie21.com CNAME .
 *.www.class.xstarmovie21.com CNAME .
+www.classicbuilthomes.info CNAME .
+*.www.classicbuilthomes.info CNAME .
 www.classicequipment.com CNAME .
 *.www.classicequipment.com CNAME .
 www.classiclimb.com CNAME .
@@ -302388,6 +302374,8 @@ www.fraktal-trader.pl CNAME .
 *.www.fraktal-trader.pl CNAME .
 www.framar.plus.com CNAME .
 *.www.framar.plus.com CNAME .
+www.framedphotos.co.uk CNAME .
+*.www.framedphotos.co.uk CNAME .
 www.frankkoch.club CNAME .
 *.www.frankkoch.club CNAME .
 www.franklikeme.blogspot.com CNAME .
@@ -331648,6 +331636,8 @@ xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com CNAME .
 *.xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com CNAME .
 xjp.wagbridge.taobao.com CNAME .
 *.xjp.wagbridge.taobao.com CNAME .
+xk.996is.com CNAME .
+*.xk.996is.com CNAME .
 xk1.996is.com CNAME .
 *.xk1.996is.com CNAME .
 xkddvf.gigantti.fi CNAME .
