@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 168951 Rules
+# Rule Counter : 168949 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-22 05:01:51.248898+00:00
+# Compiled Date : 2021-08-22 05:44:25.235099+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -233,6 +233,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 03p.info
 0.0.0.0 03sms.in
 0.0.0.0 03sms.xyz
+0.0.0.0 03y.cn
 0.0.0.0 04-f-bmf.com
 0.0.0.0 04.smsinformativo.com
 0.0.0.0 04.static.xsf.ximxim.com
@@ -8823,7 +8824,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 adit-media.com
 0.0.0.0 aditcreation.com
 0.0.0.0 adithimedia.com
-0.0.0.0 adithimedia.memengers.com
 0.0.0.0 adition.com
 0.0.0.0 adition.de
 0.0.0.0 adition.net
@@ -16163,6 +16163,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 aidsro.ostin.com
 0.0.0.0 aidstirring.com
 0.0.0.0 aiea6gaza.com
+0.0.0.0 aiecons.com
 0.0.0.0 aiegro-lokainle.xyz
 0.0.0.0 aieov.com
 0.0.0.0 aierudkaqwertyuiopski.xyz
@@ -44947,7 +44948,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 dk9tjsq16j5cl.cloudfront.net
 0.0.0.0 dkb01.webtrekk.net
 0.0.0.0 dkbl5clksl9lz.cloudfront.net
-0.0.0.0 dkcos.com
 0.0.0.0 dkg8xa0s66kk8.cloudfront.net
 0.0.0.0 dkhhesmp29qwr.cloudfront.net
 0.0.0.0 dkhvvvstvgett.cloudfront.net
@@ -49262,7 +49262,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 elgas.actonservice.com
 0.0.0.0 elherdelta.io
 0.0.0.0 elicitapp.com
-0.0.0.0 eliconstruct.be
 0.0.0.0 eligibility.wootric.com
 0.0.0.0 eliittikumppani.fi
 0.0.0.0 eliminateadjust.com
@@ -63879,6 +63878,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 henhaokanq.com
 0.0.0.0 henhemnatorstold.pro
 0.0.0.0 hennydemoed.nl
+0.0.0.0 henok.org
 0.0.0.0 henricotimes.com
 0.0.0.0 henryford.hrm.healthgrades.com
 0.0.0.0 henrymakow.com
@@ -68553,6 +68553,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 indoads.xyz
 0.0.0.0 indochina.mangoads.vn
 0.0.0.0 indoleads.com
+0.0.0.0 indonesias.me
 0.0.0.0 indonesias.website
 0.0.0.0 indoprogress.co
 0.0.0.0 indorsetoken.com
@@ -71279,6 +71280,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 is.snssdk.com
 0.0.0.0 is.snssdk.com.w.alikunlun.com
 0.0.0.0 is2.websearch.com
+0.0.0.0 isaac.mikhailmotoringschool.com
 0.0.0.0 isabelhumpert.de
 0.0.0.0 isabellstudio.com.pl
 0.0.0.0 isaca.sc.omtrdc.net
@@ -86779,6 +86781,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 moderned.club
 0.0.0.0 modernempire.com
 0.0.0.0 moderningvigil.pro
+0.0.0.0 modernmanna.org
 0.0.0.0 modernpricing.com
 0.0.0.0 modernus.is
 0.0.0.0 modes.taboola.com
@@ -91454,7 +91457,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 nicsorts-accarade.com
 0.0.0.0 nictelroalps.com
 0.0.0.0 niddabeilles.com
-0.0.0.0 nidoeastchina.org
 0.0.0.0 niebezpieczne-24.dnsrobotuptime.ru
 0.0.0.0 niebojsieryzykowacc.website
 0.0.0.0 niechcesiewymadrrzac.cyou
@@ -91816,7 +91818,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 nobius.org
 0.0.0.0 noblebart.de
 0.0.0.0 noblefun.net
-0.0.0.0 noblel.cn
 0.0.0.0 nobodyinfinity.site
 0.0.0.0 nobrain.dk
 0.0.0.0 nobroker.moengage.com
@@ -117767,7 +117768,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 skill2win.net
 0.0.0.0 skillfuldrop.com
 0.0.0.0 skilljam.com
-0.0.0.0 skillpro.my.id
 0.0.0.0 skillpropulsion.com
 0.0.0.0 skillsforest.net
 0.0.0.0 skillsoft.evergage.com
@@ -120829,7 +120829,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 sotuktraffic.com
 0.0.0.0 soua.com
 0.0.0.0 soufeel.de
-0.0.0.0 souibi.com
 0.0.0.0 soul.doctortoken.co.in
 0.0.0.0 soulate.com
 0.0.0.0 soulless.aa.net.uk
@@ -129184,6 +129183,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 testupdate.info
 0.0.0.0 testupgrade.yourforcontentsplaysystems.icu
 0.0.0.0 testus.info
+0.0.0.0 teteaffiche.stephanebillon.com
 0.0.0.0 teterly.site
 0.0.0.0 tetfer.com
 0.0.0.0 tethered-realms.valorbuff.com
@@ -135276,6 +135276,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 txfryh.terra.com.br
 0.0.0.0 txn.ingest.crittercism.com
 0.0.0.0 txt2017.com
+0.0.0.0 txtheatreproductions.co.za
 0.0.0.0 txtimpact.com
 0.0.0.0 txtrek.net
 0.0.0.0 txtrk.com
@@ -160474,7 +160475,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.seewhochecked.com
 0.0.0.0 www.seguro-ibercaja.com
 0.0.0.0 www.sehiba.com
-0.0.0.0 www.seioworks.com
 0.0.0.0 www.sekel.ch
 0.0.0.0 www.sekolahalmunasemarang.sch.id
 0.0.0.0 www.sekretfotki.pl
@@ -160752,7 +160752,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.shuqw.com
 0.0.0.0 www.shutadds.w.of.pl
 0.0.0.0 www.shuterc.com
-0.0.0.0 www.shxzit.com
 0.0.0.0 www.siara230.wixsite.com
 0.0.0.0 www.siasefi.com
 0.0.0.0 www.siec34.pl
@@ -167651,7 +167650,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 yyu-news2.club
 0.0.0.0 yz.4399fz.com
 0.0.0.0 yzcpqa.gumtree.com
-0.0.0.0 yzkzixun.com
 0.0.0.0 yzvpco.hfashionmall.com
 0.0.0.0 yzxls.com
 0.0.0.0 z-1-external.fsea1-1.fna.fbcdn.net

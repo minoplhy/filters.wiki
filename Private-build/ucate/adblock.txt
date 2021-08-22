@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 168951 Rules
+! Rule Counter : 168949 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-22 05:01:51.249659+00:00
+! Compiled Date : 2021-08-22 05:44:25.235994+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -218,6 +218,7 @@
 ||03p.info^ 
 ||03sms.in^ 
 ||03sms.xyz^ 
+||03y.cn^ 
 ||04-f-bmf.com^ 
 ||04.smsinformativo.com^ 
 ||04.static.xsf.ximxim.com^ 
@@ -8808,7 +8809,6 @@
 ||adit-media.com^ 
 ||aditcreation.com^ 
 ||adithimedia.com^ 
-||adithimedia.memengers.com^ 
 ||adition.com^ 
 ||adition.de^ 
 ||adition.net^ 
@@ -16148,6 +16148,7 @@
 ||aidsro.ostin.com^ 
 ||aidstirring.com^ 
 ||aiea6gaza.com^ 
+||aiecons.com^ 
 ||aiegro-lokainle.xyz^ 
 ||aieov.com^ 
 ||aierudkaqwertyuiopski.xyz^ 
@@ -44932,7 +44933,6 @@
 ||dk9tjsq16j5cl.cloudfront.net^ 
 ||dkb01.webtrekk.net^ 
 ||dkbl5clksl9lz.cloudfront.net^ 
-||dkcos.com^ 
 ||dkg8xa0s66kk8.cloudfront.net^ 
 ||dkhhesmp29qwr.cloudfront.net^ 
 ||dkhvvvstvgett.cloudfront.net^ 
@@ -49247,7 +49247,6 @@
 ||elgas.actonservice.com^ 
 ||elherdelta.io^ 
 ||elicitapp.com^ 
-||eliconstruct.be^ 
 ||eligibility.wootric.com^ 
 ||eliittikumppani.fi^ 
 ||eliminateadjust.com^ 
@@ -63864,6 +63863,7 @@
 ||henhaokanq.com^ 
 ||henhemnatorstold.pro^ 
 ||hennydemoed.nl^ 
+||henok.org^ 
 ||henricotimes.com^ 
 ||henryford.hrm.healthgrades.com^ 
 ||henrymakow.com^ 
@@ -68538,6 +68538,7 @@
 ||indoads.xyz^ 
 ||indochina.mangoads.vn^ 
 ||indoleads.com^ 
+||indonesias.me^ 
 ||indonesias.website^ 
 ||indoprogress.co^ 
 ||indorsetoken.com^ 
@@ -71264,6 +71265,7 @@
 ||is.snssdk.com^ 
 ||is.snssdk.com.w.alikunlun.com^ 
 ||is2.websearch.com^ 
+||isaac.mikhailmotoringschool.com^ 
 ||isabelhumpert.de^ 
 ||isabellstudio.com.pl^ 
 ||isaca.sc.omtrdc.net^ 
@@ -86764,6 +86766,7 @@
 ||moderned.club^ 
 ||modernempire.com^ 
 ||moderningvigil.pro^ 
+||modernmanna.org^ 
 ||modernpricing.com^ 
 ||modernus.is^ 
 ||modes.taboola.com^ 
@@ -91439,7 +91442,6 @@
 ||nicsorts-accarade.com^ 
 ||nictelroalps.com^ 
 ||niddabeilles.com^ 
-||nidoeastchina.org^ 
 ||niebezpieczne-24.dnsrobotuptime.ru^ 
 ||niebojsieryzykowacc.website^ 
 ||niechcesiewymadrrzac.cyou^ 
@@ -91801,7 +91803,6 @@
 ||nobius.org^ 
 ||noblebart.de^ 
 ||noblefun.net^ 
-||noblel.cn^ 
 ||nobodyinfinity.site^ 
 ||nobrain.dk^ 
 ||nobroker.moengage.com^ 
@@ -117752,7 +117753,6 @@
 ||skill2win.net^ 
 ||skillfuldrop.com^ 
 ||skilljam.com^ 
-||skillpro.my.id^ 
 ||skillpropulsion.com^ 
 ||skillsforest.net^ 
 ||skillsoft.evergage.com^ 
@@ -120814,7 +120814,6 @@
 ||sotuktraffic.com^ 
 ||soua.com^ 
 ||soufeel.de^ 
-||souibi.com^ 
 ||soul.doctortoken.co.in^ 
 ||soulate.com^ 
 ||soulless.aa.net.uk^ 
@@ -129169,6 +129168,7 @@
 ||testupdate.info^ 
 ||testupgrade.yourforcontentsplaysystems.icu^ 
 ||testus.info^ 
+||teteaffiche.stephanebillon.com^ 
 ||teterly.site^ 
 ||tetfer.com^ 
 ||tethered-realms.valorbuff.com^ 
@@ -135261,6 +135261,7 @@
 ||txfryh.terra.com.br^ 
 ||txn.ingest.crittercism.com^ 
 ||txt2017.com^ 
+||txtheatreproductions.co.za^ 
 ||txtimpact.com^ 
 ||txtrek.net^ 
 ||txtrk.com^ 
@@ -160459,7 +160460,6 @@
 ||www.seewhochecked.com^ 
 ||www.seguro-ibercaja.com^ 
 ||www.sehiba.com^ 
-||www.seioworks.com^ 
 ||www.sekel.ch^ 
 ||www.sekolahalmunasemarang.sch.id^ 
 ||www.sekretfotki.pl^ 
@@ -160737,7 +160737,6 @@
 ||www.shuqw.com^ 
 ||www.shutadds.w.of.pl^ 
 ||www.shuterc.com^ 
-||www.shxzit.com^ 
 ||www.siara230.wixsite.com^ 
 ||www.siasefi.com^ 
 ||www.siec34.pl^ 
@@ -167636,7 +167635,6 @@
 ||yyu-news2.club^ 
 ||yz.4399fz.com^ 
 ||yzcpqa.gumtree.com^ 
-||yzkzixun.com^ 
 ||yzvpco.hfashionmall.com^ 
 ||yzxls.com^ 
 ||z-1-external.fsea1-1.fna.fbcdn.net^ 
