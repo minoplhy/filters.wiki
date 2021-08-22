@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 168943 Rules
+! Rule Counter : 168949 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : UCATE
 ! Licenses : MIT
-! Compiled Date : 2021-08-22 06:08:08.091781+00:00
+! Compiled Date : 2021-08-22 06:27:24.537350+00:00
 
 ||0-0.fr^ 
 ||0-24bpautomentes.hu^ 
@@ -27091,6 +27091,7 @@
 ||bitcoinseraappl.co^ 
 ||bitcoinset.pl^ 
 ||bitcoinsilver.io^ 
+||bitcoinsociety.sfactechz.in^ 
 ||bitcoinsports.org^ 
 ||bitcoinsunrise.com^ 
 ||bitcointime.pw^ 
@@ -31295,6 +31296,7 @@
 ||cbmiocw.com^ 
 ||cbmsn.112.2o7.net^ 
 ||cbn.hb.omtrdc.net^ 
+||cbn.hypervoizd.com^ 
 ||cbnzop.c-c-j.com^ 
 ||cbola-ads-1-t3.us-east-1.elasticbeanstalk.com^ 
 ||cbola-analytics-c5-6.us-east-1.elasticbeanstalk.com^ 
@@ -35780,7 +35782,6 @@
 ||coderoute.ma^ 
 ||coderturk.com^ 
 ||codertw.com^ 
-||codesignshirt.com^ 
 ||codesoftchina.com^ 
 ||codesour.com^ 
 ||codevexillium.org^ 
@@ -42306,6 +42307,7 @@
 ||data.bioplanet.be^ 
 ||data.campaign.prenatal.com^ 
 ||data.campaign.toyscenter.it^ 
+||data.cdevelop.org^ 
 ||data.cdnbasket.net^ 
 ||data.clickocean.io^ 
 ||data.cloudian.com^ 
@@ -42677,6 +42679,7 @@
 ||davidcandy.website.pl^ 
 ||davidduke.com^ 
 ||davidgorski.news^ 
+||davidmcguinness.info^ 
 ||davidweekley.evergage.com^ 
 ||davidyurman.evergage.com^ 
 ||daviik.iad-03.braze.com^ 
@@ -44929,7 +44932,6 @@
 ||dk9tjsq16j5cl.cloudfront.net^ 
 ||dkb01.webtrekk.net^ 
 ||dkbl5clksl9lz.cloudfront.net^ 
-||dkcos.com^ 
 ||dkg8xa0s66kk8.cloudfront.net^ 
 ||dkhhesmp29qwr.cloudfront.net^ 
 ||dkhvvvstvgett.cloudfront.net^ 
@@ -64372,6 +64374,7 @@
 ||histioned-modgerous.icu^ 
 ||histlingklakson.site^ 
 ||histock.info^ 
+||histojam.com^ 
 ||historiajestkobieta.pl^ 
 ||historiaktorychmalo.space^ 
 ||historiaszczepienie.co.pl^ 
@@ -65800,6 +65803,7 @@
 ||hungergame.com^ 
 ||hungerundo.com^ 
 ||hungfei.com^ 
+||hunggiang.vn^ 
 ||hungpol.pl^ 
 ||hungrrybaby.com^ 
 ||hungrygrizzly.com^ 
@@ -66629,7 +66633,6 @@
 ||icloudcenter.online^ 
 ||icloudserv.com^ 
 ||iclsas.com^ 
-||icmarkets-zhg.cn^ 
 ||icmserver.net^ 
 ||icnlandings.ir^ 
 ||ico-bluzelle.com^ 
@@ -71927,7 +71930,6 @@
 ||jawsfixture.com^ 
 ||jaxxenpro.com^ 
 ||jay.andycroll.com^ 
-||jay.diamondrelationscrm.us^ 
 ||jay.ph^ 
 ||jayde.com^ 
 ||jayhintcull.com^ 
@@ -74650,7 +74652,9 @@
 ||kreplytomy.fun^ 
 ||krill.jorijn.com^ 
 ||kriptoparatron.com^ 
+||krisbadminton.com^ 
 ||krishetrk.com^ 
+||krishnapowers.com^ 
 ||krishnaw223.alphonso.tv^ 
 ||krishnaw224.alphonso.tv^ 
 ||krista-carpediem.blogspot.com^ 
@@ -75909,6 +75913,7 @@
 ||learn.uwindsor.ca^ 
 ||learnabout.insideview.com^ 
 ||learnedmarket.com^ 
+||learnfastearn.com^ 
 ||learning-offer.com^ 
 ||learning.admicro.vn^ 
 ||learning.linkedin.com^ 
@@ -91437,7 +91442,6 @@
 ||nicsorts-accarade.com^ 
 ||nictelroalps.com^ 
 ||niddabeilles.com^ 
-||nidoeastchina.org^ 
 ||niebezpieczne-24.dnsrobotuptime.ru^ 
 ||niebojsieryzykowacc.website^ 
 ||niechcesiewymadrrzac.cyou^ 
@@ -98237,6 +98241,7 @@
 ||patagonia.122.2o7.net^ 
 ||patagoniaskleppolska.com^ 
 ||patagoniawyprzedaz.com^ 
+||pataphysics.net.au^ 
 ||pataraha.com^ 
 ||patch-d.openx.net^ 
 ||patch2.51lg.com^ 
@@ -120156,6 +120161,7 @@
 ||snltte.promod.fr^ 
 ||snmg.swift-ads.com^ 
 ||snmi.cn^ 
+||snmm.ir^ 
 ||snmmd.nl^ 
 ||snoads.com^ 
 ||snodlycaccias.com^ 
@@ -120809,7 +120815,6 @@
 ||sotuktraffic.com^ 
 ||soua.com^ 
 ||soufeel.de^ 
-||souibi.com^ 
 ||soul.doctortoken.co.in^ 
 ||soulate.com^ 
 ||soulless.aa.net.uk^ 
@@ -134764,6 +134769,7 @@
 ||tubgirl.org^ 
 ||tubies.com^ 
 ||tubroaffs.org^ 
+||tucaneca.com^ 
 ||tucsonstandard.com^ 
 ||tudap.ru^ 
 ||tudasfaja.com^ 
@@ -142579,7 +142585,6 @@
 ||wishabi.com^ 
 ||wishdownget.com^ 
 ||wishenger.com^ 
-||wishesconcierge.com^ 
 ||wishjus.com^ 
 ||wishlifewerebetta.blogspot.com^ 
 ||wishloop.com^ 
@@ -145084,6 +145089,7 @@
 ||www.aeviqgkiwre.fun^ 
 ||www.af-mark.jp^ 
 ||www.afantispy.com^ 
+||www.afavoritapizzaria.com.br^ 
 ||www.afcebook.com^ 
 ||www.afcyhf.com^ 
 ||www.afe72a731a.natrasiekorzysci.pl^ 
@@ -147353,7 +147359,6 @@
 ||www.clarkswyprzedaz.com^ 
 ||www.clashmediausa.com^ 
 ||www.class.xstarmovie21.com^ 
-||www.classicbuilthomes.info^ 
 ||www.classicequipment.com^ 
 ||www.classiclimb.com^ 
 ||www.classifieds1000.com^ 
@@ -150716,7 +150721,6 @@
 ||www.farid-nono.blogspot.com^ 
 ||www.farmafit.it^ 
 ||www.farnley.money-for-you-2021.ru^ 
-||www.farsabeans.com^ 
 ||www.fartuchy-kuchenne.pl^ 
 ||www.faryzeusz.pl^ 
 ||www.fasbox.org^ 
@@ -151185,7 +151189,6 @@
 ||www.fragrano.pl^ 
 ||www.fraktal-trader.pl^ 
 ||www.framar.plus.com^ 
-||www.framedphotos.co.uk^ 
 ||www.frankkoch.club^ 
 ||www.franklikeme.blogspot.com^ 
 ||www.frant.frantinvest.site^ 
@@ -160293,6 +160296,7 @@
 ||www.sapapartamenty.pl^ 
 ||www.sardynka.site^ 
 ||www.sarge05.plus.com^ 
+||www.sarl-entrain.fr^ 
 ||www.sasdiskcleaner.com^ 
 ||www.sasedi.xyz^ 
 ||www.sasiedzkagazeta.pl^ 
@@ -165814,6 +165818,7 @@
 ||xjp.wagbridge-lazada.alibaba-inc.com^ 
 ||xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com^ 
 ||xjp.wagbridge.taobao.com^ 
+||xk.996is.com^ 
 ||xk1.996is.com^ 
 ||xkddvf.gigantti.fi^ 
 ||xketil.com^ 
@@ -167030,6 +167035,7 @@
 ||ynrenai.com^ 
 ||ynsoj.com^ 
 ||ynudoo.shoeby.nl^ 
+||ynw0871.com^ 
 ||ynyy83za4i.ru^ 
 ||yo.acmetoy.com^ 
 ||yo88.win^ 

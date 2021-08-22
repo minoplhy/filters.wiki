@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 168943 Rules
+# Rule Counter : 168949 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-22 06:08:08.090945+00:00
+# Compiled Date : 2021-08-22 06:27:24.536656+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -27106,6 +27106,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 bitcoinseraappl.co
 0.0.0.0 bitcoinset.pl
 0.0.0.0 bitcoinsilver.io
+0.0.0.0 bitcoinsociety.sfactechz.in
 0.0.0.0 bitcoinsports.org
 0.0.0.0 bitcoinsunrise.com
 0.0.0.0 bitcointime.pw
@@ -31310,6 +31311,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 cbmiocw.com
 0.0.0.0 cbmsn.112.2o7.net
 0.0.0.0 cbn.hb.omtrdc.net
+0.0.0.0 cbn.hypervoizd.com
 0.0.0.0 cbnzop.c-c-j.com
 0.0.0.0 cbola-ads-1-t3.us-east-1.elasticbeanstalk.com
 0.0.0.0 cbola-analytics-c5-6.us-east-1.elasticbeanstalk.com
@@ -35795,7 +35797,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 coderoute.ma
 0.0.0.0 coderturk.com
 0.0.0.0 codertw.com
-0.0.0.0 codesignshirt.com
 0.0.0.0 codesoftchina.com
 0.0.0.0 codesour.com
 0.0.0.0 codevexillium.org
@@ -42321,6 +42322,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 data.bioplanet.be
 0.0.0.0 data.campaign.prenatal.com
 0.0.0.0 data.campaign.toyscenter.it
+0.0.0.0 data.cdevelop.org
 0.0.0.0 data.cdnbasket.net
 0.0.0.0 data.clickocean.io
 0.0.0.0 data.cloudian.com
@@ -42692,6 +42694,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 davidcandy.website.pl
 0.0.0.0 davidduke.com
 0.0.0.0 davidgorski.news
+0.0.0.0 davidmcguinness.info
 0.0.0.0 davidweekley.evergage.com
 0.0.0.0 davidyurman.evergage.com
 0.0.0.0 daviik.iad-03.braze.com
@@ -44944,7 +44947,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 dk9tjsq16j5cl.cloudfront.net
 0.0.0.0 dkb01.webtrekk.net
 0.0.0.0 dkbl5clksl9lz.cloudfront.net
-0.0.0.0 dkcos.com
 0.0.0.0 dkg8xa0s66kk8.cloudfront.net
 0.0.0.0 dkhhesmp29qwr.cloudfront.net
 0.0.0.0 dkhvvvstvgett.cloudfront.net
@@ -64387,6 +64389,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 histioned-modgerous.icu
 0.0.0.0 histlingklakson.site
 0.0.0.0 histock.info
+0.0.0.0 histojam.com
 0.0.0.0 historiajestkobieta.pl
 0.0.0.0 historiaktorychmalo.space
 0.0.0.0 historiaszczepienie.co.pl
@@ -65815,6 +65818,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 hungergame.com
 0.0.0.0 hungerundo.com
 0.0.0.0 hungfei.com
+0.0.0.0 hunggiang.vn
 0.0.0.0 hungpol.pl
 0.0.0.0 hungrrybaby.com
 0.0.0.0 hungrygrizzly.com
@@ -66644,7 +66648,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 icloudcenter.online
 0.0.0.0 icloudserv.com
 0.0.0.0 iclsas.com
-0.0.0.0 icmarkets-zhg.cn
 0.0.0.0 icmserver.net
 0.0.0.0 icnlandings.ir
 0.0.0.0 ico-bluzelle.com
@@ -71942,7 +71945,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 jawsfixture.com
 0.0.0.0 jaxxenpro.com
 0.0.0.0 jay.andycroll.com
-0.0.0.0 jay.diamondrelationscrm.us
 0.0.0.0 jay.ph
 0.0.0.0 jayde.com
 0.0.0.0 jayhintcull.com
@@ -74665,7 +74667,9 @@ ff02::3 ip6-allhosts
 0.0.0.0 kreplytomy.fun
 0.0.0.0 krill.jorijn.com
 0.0.0.0 kriptoparatron.com
+0.0.0.0 krisbadminton.com
 0.0.0.0 krishetrk.com
+0.0.0.0 krishnapowers.com
 0.0.0.0 krishnaw223.alphonso.tv
 0.0.0.0 krishnaw224.alphonso.tv
 0.0.0.0 krista-carpediem.blogspot.com
@@ -75924,6 +75928,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 learn.uwindsor.ca
 0.0.0.0 learnabout.insideview.com
 0.0.0.0 learnedmarket.com
+0.0.0.0 learnfastearn.com
 0.0.0.0 learning-offer.com
 0.0.0.0 learning.admicro.vn
 0.0.0.0 learning.linkedin.com
@@ -91452,7 +91457,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 nicsorts-accarade.com
 0.0.0.0 nictelroalps.com
 0.0.0.0 niddabeilles.com
-0.0.0.0 nidoeastchina.org
 0.0.0.0 niebezpieczne-24.dnsrobotuptime.ru
 0.0.0.0 niebojsieryzykowacc.website
 0.0.0.0 niechcesiewymadrrzac.cyou
@@ -98252,6 +98256,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 patagonia.122.2o7.net
 0.0.0.0 patagoniaskleppolska.com
 0.0.0.0 patagoniawyprzedaz.com
+0.0.0.0 pataphysics.net.au
 0.0.0.0 pataraha.com
 0.0.0.0 patch-d.openx.net
 0.0.0.0 patch2.51lg.com
@@ -120171,6 +120176,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 snltte.promod.fr
 0.0.0.0 snmg.swift-ads.com
 0.0.0.0 snmi.cn
+0.0.0.0 snmm.ir
 0.0.0.0 snmmd.nl
 0.0.0.0 snoads.com
 0.0.0.0 snodlycaccias.com
@@ -120824,7 +120830,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 sotuktraffic.com
 0.0.0.0 soua.com
 0.0.0.0 soufeel.de
-0.0.0.0 souibi.com
 0.0.0.0 soul.doctortoken.co.in
 0.0.0.0 soulate.com
 0.0.0.0 soulless.aa.net.uk
@@ -134779,6 +134784,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 tubgirl.org
 0.0.0.0 tubies.com
 0.0.0.0 tubroaffs.org
+0.0.0.0 tucaneca.com
 0.0.0.0 tucsonstandard.com
 0.0.0.0 tudap.ru
 0.0.0.0 tudasfaja.com
@@ -142594,7 +142600,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 wishabi.com
 0.0.0.0 wishdownget.com
 0.0.0.0 wishenger.com
-0.0.0.0 wishesconcierge.com
 0.0.0.0 wishjus.com
 0.0.0.0 wishlifewerebetta.blogspot.com
 0.0.0.0 wishloop.com
@@ -145099,6 +145104,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.aeviqgkiwre.fun
 0.0.0.0 www.af-mark.jp
 0.0.0.0 www.afantispy.com
+0.0.0.0 www.afavoritapizzaria.com.br
 0.0.0.0 www.afcebook.com
 0.0.0.0 www.afcyhf.com
 0.0.0.0 www.afe72a731a.natrasiekorzysci.pl
@@ -147368,7 +147374,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.clarkswyprzedaz.com
 0.0.0.0 www.clashmediausa.com
 0.0.0.0 www.class.xstarmovie21.com
-0.0.0.0 www.classicbuilthomes.info
 0.0.0.0 www.classicequipment.com
 0.0.0.0 www.classiclimb.com
 0.0.0.0 www.classifieds1000.com
@@ -150731,7 +150736,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.farid-nono.blogspot.com
 0.0.0.0 www.farmafit.it
 0.0.0.0 www.farnley.money-for-you-2021.ru
-0.0.0.0 www.farsabeans.com
 0.0.0.0 www.fartuchy-kuchenne.pl
 0.0.0.0 www.faryzeusz.pl
 0.0.0.0 www.fasbox.org
@@ -151200,7 +151204,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.fragrano.pl
 0.0.0.0 www.fraktal-trader.pl
 0.0.0.0 www.framar.plus.com
-0.0.0.0 www.framedphotos.co.uk
 0.0.0.0 www.frankkoch.club
 0.0.0.0 www.franklikeme.blogspot.com
 0.0.0.0 www.frant.frantinvest.site
@@ -160308,6 +160311,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 www.sapapartamenty.pl
 0.0.0.0 www.sardynka.site
 0.0.0.0 www.sarge05.plus.com
+0.0.0.0 www.sarl-entrain.fr
 0.0.0.0 www.sasdiskcleaner.com
 0.0.0.0 www.sasedi.xyz
 0.0.0.0 www.sasiedzkagazeta.pl
@@ -165829,6 +165833,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 xjp.wagbridge-lazada.alibaba-inc.com
 0.0.0.0 xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com
 0.0.0.0 xjp.wagbridge.taobao.com
+0.0.0.0 xk.996is.com
 0.0.0.0 xk1.996is.com
 0.0.0.0 xkddvf.gigantti.fi
 0.0.0.0 xketil.com
@@ -167045,6 +167050,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 ynrenai.com
 0.0.0.0 ynsoj.com
 0.0.0.0 ynudoo.shoeby.nl
+0.0.0.0 ynw0871.com
 0.0.0.0 ynyy83za4i.ru
 0.0.0.0 yo.acmetoy.com
 0.0.0.0 yo88.win
