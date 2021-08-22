@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 168929 Rules
+# Rule Counter : 168956 Rules
 # Format : Domains
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-22 03:00:53.186548+00:00
+# Compiled Date : 2021-08-22 04:39:00.895018+00:00
 
 0-0.fr
 0-24bpautomentes.hu
@@ -137,6 +137,7 @@
 007.free-counter.co.uk
 007angels.com
 007arcadegames.com
+007realty.com
 008.free-counter.co.uk
 008.free-counters.co.uk
 008753331120.com
@@ -217,6 +218,7 @@
 03p.info
 03sms.in
 03sms.xyz
+03y.cn
 04-f-bmf.com
 04.smsinformativo.com
 04.static.xsf.ximxim.com
@@ -25943,6 +25945,7 @@ benjamin-taganga.info
 benk-ir.com
 benk.logging.admicro.vn
 benlandscaping.co.uk
+benmoj.com
 bennyaflickgotit.ga
 benonblkd.xyz
 benrie.stream
@@ -27088,6 +27091,7 @@ bitcoinscodepro.financialmarketsworld.com
 bitcoinseraappl.co
 bitcoinset.pl
 bitcoinsilver.io
+bitcoinsociety.sfactechz.in
 bitcoinsports.org
 bitcoinsunrise.com
 bitcointime.pw
@@ -44929,6 +44933,7 @@ dk9ps7goqoeef.cloudfront.net
 dk9tjsq16j5cl.cloudfront.net
 dkb01.webtrekk.net
 dkbl5clksl9lz.cloudfront.net
+dkcos.com
 dkg8xa0s66kk8.cloudfront.net
 dkhhesmp29qwr.cloudfront.net
 dkhvvvstvgett.cloudfront.net
@@ -63860,6 +63865,7 @@ henghost.com
 henhaokanq.com
 henhemnatorstold.pro
 hennydemoed.nl
+henok.org
 henricotimes.com
 henryford.hrm.healthgrades.com
 henrymakow.com
@@ -63877,6 +63883,7 @@ hentaigold.net
 hentaipornos.eu
 hep.tucm.site
 hepbizden.com
+heracleumpro.ru
 heraldintimidatestipulate.com
 heraldm.com
 heraldstore.com
@@ -66628,6 +66635,7 @@ icloudcacher.com
 icloudcenter.online
 icloudserv.com
 iclsas.com
+icmarkets-zhg.cn
 icmserver.net
 icnlandings.ir
 ico-bluzelle.com
@@ -71260,6 +71268,7 @@ is.sh
 is.snssdk.com
 is.snssdk.com.w.alikunlun.com
 is2.websearch.com
+isaac.mikhailmotoringschool.com
 isabelhumpert.de
 isabellstudio.com.pl
 isaca.sc.omtrdc.net
@@ -74647,7 +74656,6 @@ kreisfeuerwehrverband-wittmund.de
 kreplytomy.fun
 krill.jorijn.com
 kriptoparatron.com
-krisbadminton.com
 krishetrk.com
 krishnapowers.com
 krishnaw223.alphonso.tv
@@ -77370,6 +77378,7 @@ lmnqof.littletoncoin.com
 lmodr.biz
 lmolgi47xy78.com
 lmqh.ecoencomputer.com
+lms.cstdevs.com
 lms.linkedin.com
 lms.login2.in
 lmvc1.vivatechnology.com
@@ -86760,6 +86769,7 @@ moderka-sklep.pl
 moderned.club
 modernempire.com
 moderningvigil.pro
+modernmanna.org
 modernpricing.com
 modernus.is
 modes.taboola.com
@@ -87978,6 +87988,7 @@ mujilora.com
 mujjrh.stylenanda.com
 mujweb.cz
 mukis.ru
+mukitechnologies.in
 mukunth.com
 mulan.cloud
 mulato.info
@@ -91796,6 +91807,7 @@ nobhere.com
 nobius.org
 noblebart.de
 noblefun.net
+noblel.cn
 nobodyinfinity.site
 nobrain.dk
 nobroker.moengage.com
@@ -105618,6 +105630,7 @@ pv4u.com
 pv60mj.webwave.dev
 pvc.zol.com.cn
 pvclouds.com
+pvcprinting.co.uk
 pvd.to
 pvipgaj.com
 pvjw5q.webwave.dev
@@ -107311,6 +107324,7 @@ rbmods.se.intellitxt.com
 rbnt.org
 rborbaimoveis.com.br
 rbqip.pochta.ru
+rbreviews.in
 rbt.runtastic.com
 rbth.com
 rbwtech.net
@@ -117744,6 +117758,7 @@ skill.skilljam.com
 skill2win.net
 skillfuldrop.com
 skilljam.com
+skillpro.my.id
 skillpropulsion.com
 skillsforest.net
 skillsoft.evergage.com
@@ -120151,6 +120166,7 @@ snjsearch.com
 snltte.promod.fr
 snmg.swift-ads.com
 snmi.cn
+snmm.ir
 snmmd.nl
 snoads.com
 snodlycaccias.com
@@ -120804,6 +120820,7 @@ sotetahe.pro
 sotuktraffic.com
 soua.com
 soufeel.de
+souibi.com
 soul.doctortoken.co.in
 soulate.com
 soulless.aa.net.uk
@@ -128658,7 +128675,6 @@ tehrantimes.org
 tei.ai
 teijs.alcampo.es
 teja8.kuikr.com
-tejanomusicawards.com
 tejia.taobao.com
 tekaners.com
 tekerstreet10.live
@@ -129586,6 +129602,7 @@ theloungenet.com
 thelovebucks.com
 themacuser.org
 themanroom.us.intellitxt.com
+themansionkasauli.com
 themaplemethod.com
 themarketlimited.com
 themarshallreport.wordpress.com
@@ -142313,7 +142330,6 @@ wildlogic.com
 wildmatch.com
 wildmaturesex.com
 wildmistress.com
-wildnights.co.uk
 wildoncam.com
 wildtrust.mediadevstaging.com
 wildxxxparties.com
@@ -145079,6 +145095,7 @@ www.aesshipping.com
 www.aeviqgkiwre.fun
 www.af-mark.jp
 www.afantispy.com
+www.afavoritapizzaria.com.br
 www.afcebook.com
 www.afcyhf.com
 www.afe72a731a.natrasiekorzysci.pl
@@ -146797,6 +146814,7 @@ www.bulgariabg.com
 www.bulkclicks.com
 www.bulkgoo.net
 www.bulletads.com
+www.bultra.com.br
 www.bulux.store
 www.bumerang.cc
 www.bunclok.pl
@@ -147347,7 +147365,6 @@ www.clarkssklep.co
 www.clarkswyprzedaz.com
 www.clashmediausa.com
 www.class.xstarmovie21.com
-www.classicbuilthomes.info
 www.classicequipment.com
 www.classiclimb.com
 www.classifieds1000.com
@@ -151179,7 +151196,6 @@ www.fra19.plus.com
 www.fragrano.pl
 www.fraktal-trader.pl
 www.framar.plus.com
-www.framedphotos.co.uk
 www.frankkoch.club
 www.franklikeme.blogspot.com
 www.frant.frantinvest.site
@@ -155693,6 +155709,7 @@ www.mrcblog.com
 www.mrgugu.com
 www.mrketinginfopl.com
 www.mrs-charming4.com
+www.ms-logistics.us
 www.ms-mvp.org
 www.ms.hotu.xyz
 www.ms10be.be
@@ -156207,6 +156224,7 @@ www.nice3aiea.com
 www.nicebonusbooi7.com
 www.nicemice.cf
 www.nickles.de
+www.nicknellie.com
 www.nicniemusiszalemozesz.website
 www.nicolosi.pl
 www.nicolyn.art
@@ -156318,6 +156336,7 @@ www.noseangerspend8.live
 www.nosnore-pl.com
 www.nospartenaires.com
 www.not-zamosc.pl
+www.notamuzikaletleri.com
 www.notariuszpetrus.pl
 www.notariuszursus.pl
 www.notatnik-poliglotki.pl
@@ -159751,6 +159770,7 @@ www.razor-blade.pl
 www.rbc.ua
 www.rbebe.com
 www.rborbaimoveis.com.br
+www.rbtech.co.za
 www.rbxfree.com
 www.rcabaj.com.pl
 www.rcsmagazines.net
@@ -160723,6 +160743,7 @@ www.shunan.com.vn
 www.shuqw.com
 www.shutadds.w.of.pl
 www.shuterc.com
+www.shxzit.com
 www.siara230.wixsite.com
 www.siasefi.com
 www.siec34.pl
@@ -161628,6 +161649,7 @@ www.szpieg.cyou
 www.szpilki-na-giewoncie.blogspot.com
 www.szpital-covid.greendolarbag.com
 www.szpital-covid.waw.pl
+www.szsygs.com
 www.sztchr.cn
 www.szukajmysie.eu
 www.szukammysuckesu.online
@@ -162164,6 +162186,7 @@ www.tonapewnowyjdzie.space
 www.tonicnoweego.online
 www.toniejjesjtnonsens.club
 www.toniemusibycsen.club
+www.tonji.cn
 www.tons-to-see.com
 www.toolbarcounter.com
 www.toon-families.com
@@ -162388,6 +162411,7 @@ www.trfmxt.com
 www.tribalfusion.com
 www.tribdss.com
 www.tribunemirror.com
+www.trickedouttrains.com
 www.tricker.vn
 www.triggerinstalls.com
 www.trikwindows.com
@@ -163260,6 +163284,7 @@ www.webpartition.com
 www.webpaypal.com
 www.webpostzz.000webhostapp.com
 www.webpushr.com
+www.webresourcesource.com
 www.webrobi.pl
 www.websecurityguard.com
 www.webseek.cz
@@ -165772,6 +165797,7 @@ ximad.com
 ximupea.ru
 xineday.com
 xingchenjia.com
+xingjiejiancai.com
 xingkead.com
 xingnu.site
 xingpingmaoyi.cn
@@ -165800,7 +165826,6 @@ xjp-msgacs.m.taobao.com
 xjp.wagbridge-lazada.alibaba-inc.com
 xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com
 xjp.wagbridge.taobao.com
-xk.996is.com
 xk1.996is.com
 xkddvf.gigantti.fi
 xketil.com
@@ -167017,6 +167042,7 @@ ynr-news3.club
 ynrenai.com
 ynsoj.com
 ynudoo.shoeby.nl
+ynw0871.com
 ynyy83za4i.ru
 yo.acmetoy.com
 yo88.win
@@ -168474,6 +168500,7 @@ zillionnetuk.info
 zim-zim-zam.com
 zimbramail1111.000webhostapp.com
 zimg.jp
+zimicaijing.com
 zina-boutique.com
 zincdatawipe.com
 zincx.com
