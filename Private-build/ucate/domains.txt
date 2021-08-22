@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 168924 Rules
+# Rule Counter : 168929 Rules
 # Format : Domains
 # Type : Blocklist
 # Version : UCATE
 # Licenses : MIT
-# Compiled Date : 2021-08-22 02:39:26.686188+00:00
+# Compiled Date : 2021-08-22 03:00:53.186548+00:00
 
 0-0.fr
 0-24bpautomentes.hu
@@ -31292,6 +31292,7 @@ cbmetrics.clickbank.com
 cbmiocw.com
 cbmsn.112.2o7.net
 cbn.hb.omtrdc.net
+cbn.hypervoizd.com
 cbnzop.c-c-j.com
 cbola-ads-1-t3.us-east-1.elasticbeanstalk.com
 cbola-analytics-c5-6.us-east-1.elasticbeanstalk.com
@@ -63406,6 +63407,7 @@ hcg82f2b.com
 hcharbach.de
 hcheckingmyemail.com
 hcheckmyemail.co
+hchfug.org
 hchlqx.ghbass.com
 hchrmain.112.2o7.net
 hcjpbc.intouchweekly.com
@@ -63874,6 +63876,7 @@ hentaifap.land
 hentaigold.net
 hentaipornos.eu
 hep.tucm.site
+hepbizden.com
 heraldintimidatestipulate.com
 heraldm.com
 heraldstore.com
@@ -71257,7 +71260,6 @@ is.sh
 is.snssdk.com
 is.snssdk.com.w.alikunlun.com
 is2.websearch.com
-isaac.mikhailmotoringschool.com
 isabelhumpert.de
 isabellstudio.com.pl
 isaca.sc.omtrdc.net
@@ -77368,7 +77370,6 @@ lmnqof.littletoncoin.com
 lmodr.biz
 lmolgi47xy78.com
 lmqh.ecoencomputer.com
-lms.cstdevs.com
 lms.linkedin.com
 lms.login2.in
 lmvc1.vivatechnology.com
@@ -86759,7 +86760,6 @@ moderka-sklep.pl
 moderned.club
 modernempire.com
 moderningvigil.pro
-modernmanna.org
 modernpricing.com
 modernus.is
 modes.taboola.com
@@ -98233,6 +98233,7 @@ pata.ero-advertising.com
 patagonia.122.2o7.net
 patagoniaskleppolska.com
 patagoniawyprzedaz.com
+pataphysics.net.au
 pataraha.com
 patch-d.openx.net
 patch2.51lg.com
@@ -135487,6 +135488,7 @@ ubrowsesearch.net
 ubt.eztravel.dev
 ubvsjh.pointtown.com
 ubxvdx.accuweather.com
+uc-56.ru
 uc-ap.yodo1api.com
 uc.atwola.com
 uc.cmcm.com
@@ -137996,6 +137998,7 @@ vfhdg.milanm.com
 vfhkljw5f6ss.com
 vflyer.com
 vfo.voyage-prive.co.uk
+vfocus.net
 vfsglobal.fr
 vftbnl.com
 vfthr.com
@@ -142310,6 +142313,7 @@ wildlogic.com
 wildmatch.com
 wildmaturesex.com
 wildmistress.com
+wildnights.co.uk
 wildoncam.com
 wildtrust.mediadevstaging.com
 wildxxxparties.com
@@ -142570,6 +142574,7 @@ wishabi.ca
 wishabi.com
 wishdownget.com
 wishenger.com
+wishesconcierge.com
 wishjus.com
 wishlifewerebetta.blogspot.com
 wishloop.com
@@ -146792,7 +146797,6 @@ www.bulgariabg.com
 www.bulkclicks.com
 www.bulkgoo.net
 www.bulletads.com
-www.bultra.com.br
 www.bulux.store
 www.bumerang.cc
 www.bunclok.pl
@@ -156314,7 +156318,6 @@ www.noseangerspend8.live
 www.nosnore-pl.com
 www.nospartenaires.com
 www.not-zamosc.pl
-www.notamuzikaletleri.com
 www.notariuszpetrus.pl
 www.notariuszursus.pl
 www.notatnik-poliglotki.pl
@@ -160281,6 +160284,7 @@ www.saon6harz.com
 www.sapapartamenty.pl
 www.sardynka.site
 www.sarge05.plus.com
+www.sarl-entrain.fr
 www.sasdiskcleaner.com
 www.sasedi.xyz
 www.sasiedzkagazeta.pl
@@ -160441,6 +160445,7 @@ www.seerpiu002.com
 www.seewhochecked.com
 www.seguro-ibercaja.com
 www.sehiba.com
+www.seioworks.com
 www.sekel.ch
 www.sekolahalmunasemarang.sch.id
 www.sekretfotki.pl
@@ -161623,7 +161628,6 @@ www.szpieg.cyou
 www.szpilki-na-giewoncie.blogspot.com
 www.szpital-covid.greendolarbag.com
 www.szpital-covid.waw.pl
-www.szsygs.com
 www.sztchr.cn
 www.szukajmysie.eu
 www.szukammysuckesu.online
@@ -165796,6 +165800,7 @@ xjp-msgacs.m.taobao.com
 xjp.wagbridge-lazada.alibaba-inc.com
 xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com
 xjp.wagbridge.taobao.com
+xk.996is.com
 xk1.996is.com
 xkddvf.gigantti.fi
 xketil.com

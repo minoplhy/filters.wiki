@@ -1,12 +1,12 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 168924 Rules
+; Rule Counter : 168929 Rules
 ; Format : RPZ
 ; Type : Blocklist
 ; Version : UCATE
 ; Licenses : MIT
-; Compiled Date : 2021-08-22 02:39:26.685376+00:00
+; Compiled Date : 2021-08-22 03:00:53.185853+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -62580,6 +62580,8 @@ cbmsn.112.2o7.net CNAME .
 *.cbmsn.112.2o7.net CNAME .
 cbn.hb.omtrdc.net CNAME .
 *.cbn.hb.omtrdc.net CNAME .
+cbn.hypervoizd.com CNAME .
+*.cbn.hypervoizd.com CNAME .
 cbnzop.c-c-j.com CNAME .
 *.cbnzop.c-c-j.com CNAME .
 cbola-ads-1-t3.us-east-1.elasticbeanstalk.com CNAME .
@@ -126808,6 +126810,8 @@ hcheckingmyemail.com CNAME .
 *.hcheckingmyemail.com CNAME .
 hcheckmyemail.co CNAME .
 *.hcheckmyemail.co CNAME .
+hchfug.org CNAME .
+*.hchfug.org CNAME .
 hchlqx.ghbass.com CNAME .
 *.hchlqx.ghbass.com CNAME .
 hchrmain.112.2o7.net CNAME .
@@ -127744,6 +127748,8 @@ hentaipornos.eu CNAME .
 *.hentaipornos.eu CNAME .
 hep.tucm.site CNAME .
 *.hep.tucm.site CNAME .
+hepbizden.com CNAME .
+*.hepbizden.com CNAME .
 heraldintimidatestipulate.com CNAME .
 *.heraldintimidatestipulate.com CNAME .
 heraldm.com CNAME .
@@ -142510,8 +142516,6 @@ is.snssdk.com.w.alikunlun.com CNAME .
 *.is.snssdk.com.w.alikunlun.com CNAME .
 is2.websearch.com CNAME .
 *.is2.websearch.com CNAME .
-isaac.mikhailmotoringschool.com CNAME .
-*.isaac.mikhailmotoringschool.com CNAME .
 isabelhumpert.de CNAME .
 *.isabelhumpert.de CNAME .
 isabellstudio.com.pl CNAME .
@@ -154732,8 +154736,6 @@ lmolgi47xy78.com CNAME .
 *.lmolgi47xy78.com CNAME .
 lmqh.ecoencomputer.com CNAME .
 *.lmqh.ecoencomputer.com CNAME .
-lms.cstdevs.com CNAME .
-*.lms.cstdevs.com CNAME .
 lms.linkedin.com CNAME .
 *.lms.linkedin.com CNAME .
 lms.login2.in CNAME .
@@ -173514,8 +173516,6 @@ modernempire.com CNAME .
 *.modernempire.com CNAME .
 moderningvigil.pro CNAME .
 *.moderningvigil.pro CNAME .
-modernmanna.org CNAME .
-*.modernmanna.org CNAME .
 modernpricing.com CNAME .
 *.modernpricing.com CNAME .
 modernus.is CNAME .
@@ -196462,6 +196462,8 @@ patagoniaskleppolska.com CNAME .
 *.patagoniaskleppolska.com CNAME .
 patagoniawyprzedaz.com CNAME .
 *.patagoniawyprzedaz.com CNAME .
+pataphysics.net.au CNAME .
+*.pataphysics.net.au CNAME .
 pataraha.com CNAME .
 *.pataraha.com CNAME .
 patch-d.openx.net CNAME .
@@ -270970,6 +270972,8 @@ ubvsjh.pointtown.com CNAME .
 *.ubvsjh.pointtown.com CNAME .
 ubxvdx.accuweather.com CNAME .
 *.ubxvdx.accuweather.com CNAME .
+uc-56.ru CNAME .
+*.uc-56.ru CNAME .
 uc-ap.yodo1api.com CNAME .
 *.uc-ap.yodo1api.com CNAME .
 uc.atwola.com CNAME .
@@ -275988,6 +275992,8 @@ vflyer.com CNAME .
 *.vflyer.com CNAME .
 vfo.voyage-prive.co.uk CNAME .
 *.vfo.voyage-prive.co.uk CNAME .
+vfocus.net CNAME .
+*.vfocus.net CNAME .
 vfsglobal.fr CNAME .
 *.vfsglobal.fr CNAME .
 vftbnl.com CNAME .
@@ -284616,6 +284622,8 @@ wildmaturesex.com CNAME .
 *.wildmaturesex.com CNAME .
 wildmistress.com CNAME .
 *.wildmistress.com CNAME .
+wildnights.co.uk CNAME .
+*.wildnights.co.uk CNAME .
 wildoncam.com CNAME .
 *.wildoncam.com CNAME .
 wildtrust.mediadevstaging.com CNAME .
@@ -285136,6 +285144,8 @@ wishdownget.com CNAME .
 *.wishdownget.com CNAME .
 wishenger.com CNAME .
 *.wishenger.com CNAME .
+wishesconcierge.com CNAME .
+*.wishesconcierge.com CNAME .
 wishjus.com CNAME .
 *.wishjus.com CNAME .
 wishlifewerebetta.blogspot.com CNAME .
@@ -293580,8 +293590,6 @@ www.bulkgoo.net CNAME .
 *.www.bulkgoo.net CNAME .
 www.bulletads.com CNAME .
 *.www.bulletads.com CNAME .
-www.bultra.com.br CNAME .
-*.www.bultra.com.br CNAME .
 www.bulux.store CNAME .
 *.www.bulux.store CNAME .
 www.bumerang.cc CNAME .
@@ -312624,8 +312632,6 @@ www.nospartenaires.com CNAME .
 *.www.nospartenaires.com CNAME .
 www.not-zamosc.pl CNAME .
 *.www.not-zamosc.pl CNAME .
-www.notamuzikaletleri.com CNAME .
-*.www.notamuzikaletleri.com CNAME .
 www.notariuszpetrus.pl CNAME .
 *.www.notariuszpetrus.pl CNAME .
 www.notariuszursus.pl CNAME .
@@ -320558,6 +320564,8 @@ www.sardynka.site CNAME .
 *.www.sardynka.site CNAME .
 www.sarge05.plus.com CNAME .
 *.www.sarge05.plus.com CNAME .
+www.sarl-entrain.fr CNAME .
+*.www.sarl-entrain.fr CNAME .
 www.sasdiskcleaner.com CNAME .
 *.www.sasdiskcleaner.com CNAME .
 www.sasedi.xyz CNAME .
@@ -320878,6 +320886,8 @@ www.seguro-ibercaja.com CNAME .
 *.www.seguro-ibercaja.com CNAME .
 www.sehiba.com CNAME .
 *.www.sehiba.com CNAME .
+www.seioworks.com CNAME .
+*.www.seioworks.com CNAME .
 www.sekel.ch CNAME .
 *.www.sekel.ch CNAME .
 www.sekolahalmunasemarang.sch.id CNAME .
@@ -323242,8 +323252,6 @@ www.szpital-covid.greendolarbag.com CNAME .
 *.www.szpital-covid.greendolarbag.com CNAME .
 www.szpital-covid.waw.pl CNAME .
 *.www.szpital-covid.waw.pl CNAME .
-www.szsygs.com CNAME .
-*.www.szsygs.com CNAME .
 www.sztchr.cn CNAME .
 *.www.sztchr.cn CNAME .
 www.szukajmysie.eu CNAME .
@@ -331588,6 +331596,8 @@ xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com CNAME .
 *.xjp.wagbridge-lazada.alibaba-inc.com.gds.alibabadns.com CNAME .
 xjp.wagbridge.taobao.com CNAME .
 *.xjp.wagbridge.taobao.com CNAME .
+xk.996is.com CNAME .
+*.xk.996is.com CNAME .
 xk1.996is.com CNAME .
 *.xk1.996is.com CNAME .
 xkddvf.gigantti.fi CNAME .

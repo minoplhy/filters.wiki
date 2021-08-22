@@ -6,7 +6,7 @@
 # Type : Allowlist
 # Version : Allowlist
 # Licenses : MIT
-# Compiled Date : 2021-08-22 02:39:26.686188+00:00
+# Compiled Date : 2021-08-22 03:00:53.186548+00:00
 
 *.gvt1.com
 *.play.googleapis.com
