@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 701909 Rules
+# Rule Counter : 701907 Rules
 # Format : Domains
 # Type : Blocklist
 # Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-22 12:18:49.689864+00:00
+# Compiled Date : 2021-08-23 00:36:04.067479+00:00
 
 0-0-----------------------------------------------------------0.com
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -179191,7 +179191,6 @@ data.ads.heytapmobi.com
 data.ads.oppomobile.com
 data.adsrvr.org
 data.adwombat.com
-data.alexa.com
 data.all-in.de
 data.altbeacon.org
 data.api.kaffnet.com
@@ -515206,7 +515205,6 @@ rep-76732293.roenneberg.com
 rep-99016970.roenneberg.com
 rep-search.com
 rep.exblog.jp
-rep.logentries.com
 rep.privatesearch.club
 rep0pkgr.com
 rep20.com

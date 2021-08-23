@@ -1,12 +1,12 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 701909 Rules
+; Rule Counter : 701907 Rules
 ; Format : RPZ
 ; Type : Blocklist
 ; Version : VENETO
 ; Licenses : MIT
-; Compiled Date : 2021-08-22 12:18:49.688960+00:00
+; Compiled Date : 2021-08-23 00:36:04.066524+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -358378,8 +358378,6 @@ data.adsrvr.org CNAME .
 *.data.adsrvr.org CNAME .
 data.adwombat.com CNAME .
 *.data.adwombat.com CNAME .
-data.alexa.com CNAME .
-*.data.alexa.com CNAME .
 data.all-in.de CNAME .
 *.data.all-in.de CNAME .
 data.altbeacon.org CNAME .
@@ -1030408,8 +1030406,6 @@ rep-search.com CNAME .
 *.rep-search.com CNAME .
 rep.exblog.jp CNAME .
 *.rep.exblog.jp CNAME .
-rep.logentries.com CNAME .
-*.rep.logentries.com CNAME .
 rep.privatesearch.club CNAME .
 *.rep.privatesearch.club CNAME .
 rep0pkgr.com CNAME .
