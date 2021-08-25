@@ -1,12 +1,12 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 702611 Rules
+; Rule Counter : 702610 Rules
 ; Format : RPZ
 ; Type : Blocklist
 ; Version : VENETO
 ; Licenses : MIT
-; Compiled Date : 2021-08-25 00:38:53.575878+00:00
+; Compiled Date : 2021-08-25 12:19:43.217357+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -224262,8 +224262,6 @@ bliovnarnce.com CNAME .
 *.bliovnarnce.com CNAME .
 blip.bizrate.com CNAME .
 *.blip.bizrate.com CNAME .
-blipblop.net CNAME .
-*.blipblop.net CNAME .
 blippintshirts.com CNAME .
 *.blippintshirts.com CNAME .
 blipsdpxpxfwecdijaeohnnbpu-dot-gleowayel400503.uc.r.appspot.com CNAME .

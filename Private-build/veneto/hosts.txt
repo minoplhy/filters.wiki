@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 702611 Rules
+# Rule Counter : 702610 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-25 00:38:53.577481+00:00
+# Compiled Date : 2021-08-25 12:19:43.218705+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -112148,7 +112148,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 blinks.mindoktor.se
 0.0.0.0 bliovnarnce.com
 0.0.0.0 blip.bizrate.com
-0.0.0.0 blipblop.net
 0.0.0.0 blippintshirts.com
 0.0.0.0 blipsdpxpxfwecdijaeohnnbpu-dot-gleowayel400503.uc.r.appspot.com
 0.0.0.0 blis.com
