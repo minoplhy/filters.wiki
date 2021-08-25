@@ -1,12 +1,12 @@
 ; Title : Minoplhy Personal Blocklist
 ; Description : My Very Personal DNS Blocklist plus crawling from the source
 ; Source : Resources/Source.txt
-; Rule Counter : 702622 Rules
+; Rule Counter : 702611 Rules
 ; Format : RPZ
 ; Type : Blocklist
 ; Version : VENETO
 ; Licenses : MIT
-; Compiled Date : 2021-08-24 12:19:34.881230+00:00
+; Compiled Date : 2021-08-25 00:38:53.575878+00:00
 ;
 $TTL 30
 @ IN SOA localhost. root.localhost. (1 6h 1h 1w 2h)
@@ -10020,8 +10020,6 @@ $TTL 30
 *.1stcut-short.tk CNAME .
 1stdrugstore.com CNAME .
 *.1stdrugstore.com CNAME .
-1stepdownload.com CNAME .
-*.1stepdownload.com CNAME .
 1stepp.com CNAME .
 *.1stepp.com CNAME .
 1stessays.com CNAME .
@@ -157250,8 +157248,6 @@ arc-tv.com CNAME .
 *.arc-tv.com CNAME .
 arc.applause.com CNAME .
 *.arc.applause.com CNAME .
-arc.epoq.de CNAME .
-*.arc.epoq.de CNAME .
 arc.lol CNAME .
 *.arc.lol CNAME .
 arc1.msn.com CNAME .
@@ -173188,8 +173184,6 @@ ausjeepspares.com.au CNAME .
 *.ausjeepspares.com.au CNAME .
 auskalo.net CNAME .
 *.auskalo.net CNAME .
-auskunft.de CNAME .
-*.auskunft.de CNAME .
 auskyline.com CNAME .
 *.auskyline.com CNAME .
 ausliandns.ddns.net CNAME .
@@ -182288,8 +182282,6 @@ b.medtronic.com CNAME .
 *.b.medtronic.com CNAME .
 b.moatads.com CNAME .
 *.b.moatads.com CNAME .
-b.montangop.top CNAME .
-*.b.montangop.top CNAME .
 b.myspace.com CNAME .
 *.b.myspace.com CNAME .
 b.netall.ru CNAME .
@@ -208988,8 +208980,6 @@ bf2back.sinip.es CNAME .
 *.bf2back.sinip.es CNAME .
 bf338.com CNAME .
 *.bf338.com CNAME .
-bf35f69f2c6f6bcda64064b1f5b49218.domain.com.au CNAME .
-*.bf35f69f2c6f6bcda64064b1f5b49218.domain.com.au CNAME .
 bf4chinarising.dlcodes.com CNAME .
 *.bf4chinarising.dlcodes.com CNAME .
 bf4codes.dlcodes.com CNAME .
@@ -695452,8 +695442,6 @@ jsm.9939.com CNAME .
 *.jsm.9939.com CNAME .
 jsmaeseaqo.duckdns.org CNAME .
 *.jsmaeseaqo.duckdns.org CNAME .
-jsmcrptjmp.com CNAME .
-*.jsmcrptjmp.com CNAME .
 jsmentry.com CNAME .
 *.jsmentry.com CNAME .
 jsmgaxfmehmrvtmuv.net CNAME .
@@ -699126,6 +699114,8 @@ jynsrklhmaqirhjrtygjx.biz CNAME .
 *.jynsrklhmaqirhjrtygjx.biz CNAME .
 jynwelconsulting.cn CNAME .
 *.jynwelconsulting.cn CNAME .
+jynwlg.veromoda.com CNAME .
+*.jynwlg.veromoda.com CNAME .
 jyoacabadosl.com CNAME .
 *.jyoacabadosl.com CNAME .
 jyocmrbidhdt.com CNAME .
@@ -712346,8 +712336,6 @@ kingbet86.info CNAME .
 *.kingbet86.info CNAME .
 kingbets.xyz CNAME .
 *.kingbets.xyz CNAME .
-kingbillycasino.com CNAME .
-*.kingbillycasino.com CNAME .
 kingbookie.com CNAME .
 *.kingbookie.com CNAME .
 kingbookvn.com CNAME .
@@ -769890,8 +769878,6 @@ lp.infomart.co.jp CNAME .
 *.lp.infomart.co.jp CNAME .
 lp.institutnlpspb.ru CNAME .
 *.lp.institutnlpspb.ru CNAME .
-lp.interwetten.de CNAME .
-*.lp.interwetten.de CNAME .
 lp.kelim.co.il CNAME .
 *.lp.kelim.co.il CNAME .
 lp.kenshoku-bank.com CNAME .
@@ -840518,8 +840504,6 @@ moyivcpkqz.duckdns.org CNAME .
 *.moyivcpkqz.duckdns.org CNAME .
 moyka66.ru CNAME .
 *.moyka66.ru CNAME .
-moymednogorsk.ru CNAME .
-*.moymednogorsk.ru CNAME .
 moyna.cn CNAME .
 *.moyna.cn CNAME .
 moyo.iad-03.braze.com CNAME .
@@ -1270576,8 +1270560,6 @@ v.tranzistor-harakteristiki.ru CNAME .
 *.v.tranzistor-harakteristiki.ru CNAME .
 v.u22l.cc CNAME .
 *.v.u22l.cc CNAME .
-v.vfgte.com CNAME .
-*.v.vfgte.com CNAME .
 v.vsimasd.pw CNAME .
 *.v.vsimasd.pw CNAME .
 v.vungle.com CNAME .
@@ -1281142,8 +1281124,6 @@ verolending.com CNAME .
 *.verolending.com CNAME .
 veroman.site CNAME .
 *.veroman.site CNAME .
-veromoda.com CNAME .
-*.veromoda.com CNAME .
 verona-tm.ru CNAME .
 *.verona-tm.ru CNAME .
 veronadonna.it CNAME .
@@ -1296532,8 +1296512,6 @@ vulcan-bit.com CNAME .
 *.vulcan-bit.com CNAME .
 vulcan.branch.io CNAME .
 *.vulcan.branch.io CNAME .
-vulcanbets.pro CNAME .
-*.vulcanbets.pro CNAME .
 vulcancomponents.com CNAME .
 *.vulcancomponents.com CNAME .
 vulcanier-ig.de CNAME .

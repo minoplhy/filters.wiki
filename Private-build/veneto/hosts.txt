@@ -1,12 +1,12 @@
 # Title : Minoplhy Personal Blocklist
 # Description : My Very Personal DNS Blocklist plus crawling from the source
 # Source : Resources/Source.txt
-# Rule Counter : 702622 Rules
+# Rule Counter : 702611 Rules
 # Format : Hosts
 # Type : Blocklist
 # Version : VENETO
 # Licenses : MIT
-# Compiled Date : 2021-08-24 12:19:34.882885+00:00
+# Compiled Date : 2021-08-25 00:38:53.577481+00:00
 
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
@@ -5027,7 +5027,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 1stconsidering.tk
 0.0.0.0 1stcut-short.tk
 0.0.0.0 1stdrugstore.com
-0.0.0.0 1stepdownload.com
 0.0.0.0 1stepp.com
 0.0.0.0 1stessays.com
 0.0.0.0 1steveryday.tk
@@ -78642,7 +78641,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 arc-sec.net
 0.0.0.0 arc-tv.com
 0.0.0.0 arc.applause.com
-0.0.0.0 arc.epoq.de
 0.0.0.0 arc.lol
 0.0.0.0 arc1.msn.com
 0.0.0.0 arc1szewski.club
@@ -86611,7 +86609,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 aushka.biz
 0.0.0.0 ausjeepspares.com.au
 0.0.0.0 auskalo.net
-0.0.0.0 auskunft.de
 0.0.0.0 auskyline.com
 0.0.0.0 ausliandns.ddns.net
 0.0.0.0 ausloadshifting.com.au
@@ -91161,7 +91158,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 b.marfeel.com
 0.0.0.0 b.medtronic.com
 0.0.0.0 b.moatads.com
-0.0.0.0 b.montangop.top
 0.0.0.0 b.myspace.com
 0.0.0.0 b.netall.ru
 0.0.0.0 b.nevadaprivateoffice.com
@@ -104511,7 +104507,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 bf27c0e913f609e090e5750252e3c132.cz.cc
 0.0.0.0 bf2back.sinip.es
 0.0.0.0 bf338.com
-0.0.0.0 bf35f69f2c6f6bcda64064b1f5b49218.domain.com.au
 0.0.0.0 bf4chinarising.dlcodes.com
 0.0.0.0 bf4codes.dlcodes.com
 0.0.0.0 bf4secondassault.dlcodes.com
@@ -347743,7 +347738,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 jsm.39yst.com
 0.0.0.0 jsm.9939.com
 0.0.0.0 jsmaeseaqo.duckdns.org
-0.0.0.0 jsmcrptjmp.com
 0.0.0.0 jsmentry.com
 0.0.0.0 jsmgaxfmehmrvtmuv.net
 0.0.0.0 jsmindia.org
@@ -349580,6 +349574,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 jynp9m209p.com
 0.0.0.0 jynsrklhmaqirhjrtygjx.biz
 0.0.0.0 jynwelconsulting.cn
+0.0.0.0 jynwlg.veromoda.com
 0.0.0.0 jyoacabadosl.com
 0.0.0.0 jyocmrbidhdt.com
 0.0.0.0 jyocmrbidhdt.in
@@ -356190,7 +356185,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 kingbarn.com
 0.0.0.0 kingbet86.info
 0.0.0.0 kingbets.xyz
-0.0.0.0 kingbillycasino.com
 0.0.0.0 kingbookie.com
 0.0.0.0 kingbookvn.com
 0.0.0.0 kingboots.net
@@ -384962,7 +384956,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 lp.imsider.ru
 0.0.0.0 lp.infomart.co.jp
 0.0.0.0 lp.institutnlpspb.ru
-0.0.0.0 lp.interwetten.de
 0.0.0.0 lp.kelim.co.il
 0.0.0.0 lp.kenshoku-bank.com
 0.0.0.0 lp.konstantinopekun.com
@@ -420276,7 +420269,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 moygorod-online.ru
 0.0.0.0 moyivcpkqz.duckdns.org
 0.0.0.0 moyka66.ru
-0.0.0.0 moymednogorsk.ru
 0.0.0.0 moyna.cn
 0.0.0.0 moyo.iad-03.braze.com
 0.0.0.0 moyoxamples.com
@@ -635305,7 +635297,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 v.szpaopao.com
 0.0.0.0 v.tranzistor-harakteristiki.ru
 0.0.0.0 v.u22l.cc
-0.0.0.0 v.vfgte.com
 0.0.0.0 v.vsimasd.pw
 0.0.0.0 v.vungle.com
 0.0.0.0 v.wurthmotorsports.com
@@ -640588,7 +640579,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 veroflfbi-gov.000webhostapp.com
 0.0.0.0 verolending.com
 0.0.0.0 veroman.site
-0.0.0.0 veromoda.com
 0.0.0.0 verona-tm.ru
 0.0.0.0 veronadonna.it
 0.0.0.0 verondivug.com
@@ -648283,7 +648273,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 vulasafety.co.za
 0.0.0.0 vulcan-bit.com
 0.0.0.0 vulcan.branch.io
-0.0.0.0 vulcanbets.pro
 0.0.0.0 vulcancomponents.com
 0.0.0.0 vulcanier-ig.de
 0.0.0.0 vulcanomarket.com

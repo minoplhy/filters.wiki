@@ -1,12 +1,12 @@
 ! Title : Minoplhy Personal Blocklist
 ! Description : My Very Personal DNS Blocklist plus crawling from the source
 ! Source : Resources/Source.txt
-! Rule Counter : 702622 Rules
+! Rule Counter : 702611 Rules
 ! Format : AdblockPlus
 ! Type : Blocklist
 ! Version : VENETO
 ! Licenses : MIT
-! Compiled Date : 2021-08-24 12:19:34.883721+00:00
+! Compiled Date : 2021-08-25 00:38:53.578269+00:00
 
 ||0-0-----------------------------------------------------------0.com^ 
 ||0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info^ 
@@ -5012,7 +5012,6 @@
 ||1stconsidering.tk^ 
 ||1stcut-short.tk^ 
 ||1stdrugstore.com^ 
-||1stepdownload.com^ 
 ||1stepp.com^ 
 ||1stessays.com^ 
 ||1steveryday.tk^ 
@@ -78627,7 +78626,6 @@
 ||arc-sec.net^ 
 ||arc-tv.com^ 
 ||arc.applause.com^ 
-||arc.epoq.de^ 
 ||arc.lol^ 
 ||arc1.msn.com^ 
 ||arc1szewski.club^ 
@@ -86596,7 +86594,6 @@
 ||aushka.biz^ 
 ||ausjeepspares.com.au^ 
 ||auskalo.net^ 
-||auskunft.de^ 
 ||auskyline.com^ 
 ||ausliandns.ddns.net^ 
 ||ausloadshifting.com.au^ 
@@ -91146,7 +91143,6 @@
 ||b.marfeel.com^ 
 ||b.medtronic.com^ 
 ||b.moatads.com^ 
-||b.montangop.top^ 
 ||b.myspace.com^ 
 ||b.netall.ru^ 
 ||b.nevadaprivateoffice.com^ 
@@ -104496,7 +104492,6 @@
 ||bf27c0e913f609e090e5750252e3c132.cz.cc^ 
 ||bf2back.sinip.es^ 
 ||bf338.com^ 
-||bf35f69f2c6f6bcda64064b1f5b49218.domain.com.au^ 
 ||bf4chinarising.dlcodes.com^ 
 ||bf4codes.dlcodes.com^ 
 ||bf4secondassault.dlcodes.com^ 
@@ -347728,7 +347723,6 @@
 ||jsm.39yst.com^ 
 ||jsm.9939.com^ 
 ||jsmaeseaqo.duckdns.org^ 
-||jsmcrptjmp.com^ 
 ||jsmentry.com^ 
 ||jsmgaxfmehmrvtmuv.net^ 
 ||jsmindia.org^ 
@@ -349565,6 +349559,7 @@
 ||jynp9m209p.com^ 
 ||jynsrklhmaqirhjrtygjx.biz^ 
 ||jynwelconsulting.cn^ 
+||jynwlg.veromoda.com^ 
 ||jyoacabadosl.com^ 
 ||jyocmrbidhdt.com^ 
 ||jyocmrbidhdt.in^ 
@@ -356175,7 +356170,6 @@
 ||kingbarn.com^ 
 ||kingbet86.info^ 
 ||kingbets.xyz^ 
-||kingbillycasino.com^ 
 ||kingbookie.com^ 
 ||kingbookvn.com^ 
 ||kingboots.net^ 
@@ -384947,7 +384941,6 @@
 ||lp.imsider.ru^ 
 ||lp.infomart.co.jp^ 
 ||lp.institutnlpspb.ru^ 
-||lp.interwetten.de^ 
 ||lp.kelim.co.il^ 
 ||lp.kenshoku-bank.com^ 
 ||lp.konstantinopekun.com^ 
@@ -420261,7 +420254,6 @@
 ||moygorod-online.ru^ 
 ||moyivcpkqz.duckdns.org^ 
 ||moyka66.ru^ 
-||moymednogorsk.ru^ 
 ||moyna.cn^ 
 ||moyo.iad-03.braze.com^ 
 ||moyoxamples.com^ 
@@ -635290,7 +635282,6 @@
 ||v.szpaopao.com^ 
 ||v.tranzistor-harakteristiki.ru^ 
 ||v.u22l.cc^ 
-||v.vfgte.com^ 
 ||v.vsimasd.pw^ 
 ||v.vungle.com^ 
 ||v.wurthmotorsports.com^ 
@@ -640573,7 +640564,6 @@
 ||veroflfbi-gov.000webhostapp.com^ 
 ||verolending.com^ 
 ||veroman.site^ 
-||veromoda.com^ 
 ||verona-tm.ru^ 
 ||veronadonna.it^ 
 ||verondivug.com^ 
@@ -648268,7 +648258,6 @@
 ||vulasafety.co.za^ 
 ||vulcan-bit.com^ 
 ||vulcan.branch.io^ 
-||vulcanbets.pro^ 
 ||vulcancomponents.com^ 
 ||vulcanier-ig.de^ 
 ||vulcanomarket.com^ 
