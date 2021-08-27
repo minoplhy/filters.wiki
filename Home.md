@@ -1,4 +1,1 @@
-## Available Filters
-### Allowlist : [domains](https://github.com/minoplhy/filters/wiki/Private-build/Allowlist/domains.txt) ,[rpz](https://github.com/minoplhy/filters/wiki/Private-build/Allowlist/rpz.txt) ,[Adblock](https://github.com/minoplhy/filters/wiki/Private-build/Allowlist/adblock.txt)
-### ucate : [domains](https://github.com/minoplhy/filters/wiki/Private-build/ucate/domains.txt) ,[rpz](https://github.com/minoplhy/filters/wiki/Private-build/ucate/rpz.txt) ,[Hosts](https://github.com/minoplhy/filters/wiki/Private-build/ucate/hosts.txt) ,[Adblock](https://github.com/minoplhy/filters/wiki/Private-build/ucate/adblock.txt)
-### veneto : [domains](https://github.com/minoplhy/filters/wiki/Private-build/veneto/domains.txt) ,[rpz](https://github.com/minoplhy/filters/wiki/Private-build/veneto/rpz.txt) ,[Hosts](https://github.com/minoplhy/filters/wiki/Private-build/veneto/hosts.txt)  ,[Adblock](https://github.com/minoplhy/filters/wiki/Private-build/veneto/adblock.txt)
+## Wat R U looking for?
